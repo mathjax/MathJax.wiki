@@ -1,3 +1,3 @@
 This is public
 
-\[ \Beta = \frac{\partial ln P}{\partial ln T}
+\[ \Beta = \frac{\partial ln P}{\partial ln T} \]
