@@ -1,4 +1,6 @@
-# Work Plan
+# Testing
+
+## Work Plan
 
 * Maintain Selenium up-to-date and support more platforms.
 * Maintain documentation of the testing framework.
