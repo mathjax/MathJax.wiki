@@ -25,7 +25,7 @@
 5. Tests covering most of the UI. **Done**
 6. Web User Interface to control the testing instances. **Done** (see taskViewer.png in attachment)
 7. Allow scheduling testing instances.  **Done**
-8. Upgrade Selenium and support more platforms. **Done** (see Migration from Selenium 1 to Selenium 2 and Platforms Supported)
+8. Upgrade Selenium and support more platforms. **Done** (see [[Migration from Selenium 1 to Selenium 2]] and [[Platforms Supported]])
 9. Interface to choose/update a version of MathJax (stable, development, developer's branches etc). **Done**
 10. Set up the webfactional machine to store the test suite, the development branches, the test runner and the QA web interface. **Done**
 11. Set up test machines to run automated tests. **In Progress**
