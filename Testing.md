@@ -1,6 +1,32 @@
 # Work Plan
 
-## Phase 1 (from the end of January 2011 to the end of April 2011) **Done**
+* Maintain Selenium up-to-date and support more platforms.
+* Maintain documentation of the testing framework.
+* Report browser bugs upstream.
+* Maintain the testsuite:
+  * Ensure that the tests work correctly on all platforms.
+  * Add tests for new MathJax issues.
+  * Find a way to improve simulation of user interaction via Selenium 2's "native events". Improve/Complete UI and Configuration tests that require this feature.
+* Continue to improve the testing framework interface, including:
+  * Interface to choose/update a browser version (stable, beta, nightly etc). For the moment this is possible with Selenium 1 by installing the programs somewhere on a test machine and setting the browserPath configuration option accordingly.
+  * Set up machines to run tests and report errors regularly.
+
+## From May 2011 to the end of December 2011
+
+1. Tests covering most of the LaTeX support. **Done**
+2. Tests covering most of the MathML support. **Done**
+3. Tests covering most of the public API. **Done**
+4. Tests covering most of the Configuration options. **Done**
+5. Tests covering most of the UI. **Done**
+6. Web User Interface to control the testing instances. **Done** (see taskViewer.png in attachment)
+7. Allow scheduling testing instances.  **Done**
+8. Upgrade Selenium and support more platforms. **Done** (see [[Migration from Selenium 1 to Selenium 2]] and [[Platforms Supported]])
+9. Interface to choose/update a version of MathJax (stable, development, developer's branches etc). **Done**
+10. Set up the webfactional machine to store the test suite, the development branches, the test runner and the QA web interface. **Done**
+11. Set up DSI test machines to run automated tests. **Done**
+12. <del>Connect the webfactional machine with the test machines.</del>
+
+## From the end of January 2011 to the end of April 2011
 
 1. Analyze areas of functionality to be tested, strategy for testing them, and identifying test cases to be created.
    * See [[TestSuite]]
@@ -15,31 +41,3 @@
    * <del>Robert will find people to try Selenium and the automated testing from MathJax-test github repository.</del>
    * Frédéric will start writing reftests for LaTeXToMathML and MathMLToDisplay covering the main features.
    * Frédéric will check the issue trackers for sensitive parts of the implementation that should be tested in priority (marked with QA tags).
-
-## Phase 2 (from May 2011 to the end of December 2011)
-
-1. Tests covering most of the LaTeX support. **Done**
-2. Tests covering most of the MathML support. **Done**
-3. Tests covering most of the public API. **Done**
-4. Tests covering most of the Configuration options. **Done**
-5. Tests covering most of the UI. **Done**
-6. Web User Interface to control the testing instances. **Done** (see taskViewer.png in attachment)
-7. Allow scheduling testing instances.  **Done**
-8. Upgrade Selenium and support more platforms. **Done** (see [[Migration from Selenium 1 to Selenium 2]] and [[Platforms Supported]])
-9. Interface to choose/update a version of MathJax (stable, development, developer's branches etc). **Done**
-10. Set up the webfactional machine to store the test suite, the development branches, the test runner and the QA web interface. **Done**
-11. Set up test machines to run automated tests. **In Progress**
-12. Connect the webfactional machine with the test machines. **In Progress**
-
-## Other work
-
-* Maintain Selenium up-to-date and support more platforms.
-* Complete documentation of the testing framework.
-* Report browser bugs upstream.
-* Maintain the testsuite:
-  * Ensure that the tests work correctly on all platforms.
-  * Add tests for new MathJax issues.
-  * Find a way to improve simulation of user interaction via Selenium 2's "native events". Improve/Complete UI and Configuration tests that require this feature.
-* Continue to improve the testing framework interface, including:
-  * Interface to choose/update a browser version (stable, beta, nightly etc). For the moment this is possible with Selenium 1 by installing the programs somewhere on a test machine and setting the browserPath configuration option accordingly.
-  * Set up machines to run tests and report errors regularly.
