@@ -2,7 +2,7 @@
 
 * generate profile of content (fonts, chars, TeXcommands)
 * Feedback to MJ so that we know limitations, can add new features
-* offer as a web service
+* offer as a web service (will present cross-domain issues)
 * platform testing (desktop, mobile)
 * configuration checker
 
@@ -14,9 +14,11 @@
 
 ### Fonts & Characters
 
+* Ability to extend coverage to additional characters
 * Make font switching easier (sansserif, different fonts, cf. mailing group requests)
 * font detection can always be improved...
 * STIX fonts future
+* data for local fonts other than STIX
 
 ### MathML support
 
@@ -27,8 +29,8 @@
 
 ### CSS
 
-* problem: browser limitations of 32 stylesheets → make MathJax combine its CSS’s into one
-* SVG-CSS should respect/adapt page-CSS
+* problem: IE limitations of 32 stylesheets → make MathJax combine its CSS’s into one
+* SVG-CSS should respect/adapt more page-CSS
 
 ### Latest Browser Versions and their bugs
 
@@ -52,7 +54,7 @@
 
 ### User Interface
 
-* move-over effects to indicate MathJax content & abilities
+* move-over effects to indicate MathJax content & abilities ("discoverability")
 * Zoom // menu-trigger improvements
 * Accessibility for screen readers
 
