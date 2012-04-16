@@ -142,8 +142,9 @@ in our issue tracker.
 * Chrome 18 messes up the Show As window
   See [issue 221](https://github.com/mathjax/MathJax/issues/221)
 
-* -webkit-column-count crashes Mathjax in Chrome
-  See [issue 45](https://github.com/mathjax/MathJax/issues/45).
+* <del>-webkit-column-count crashes Mathjax in Chrome
+  See [issue 45](https://github.com/mathjax/MathJax/issues/45) and
+  [bug 48983](https://bugs.webkit.org/show_bug.cgi?id=48983)</del>
 
 * Positioning error in dynamically inserted content.
   See [issue 24](https://github.com/mathjax/MathJax/issues/24),
