@@ -44,12 +44,24 @@ in our issue tracker.
   of 0 for loading web fonts.
   Upstream bug report?
 
+* In IE10, use of the contextual menu blanks out the background
+  See [issue 204] https://github.com/mathjax/MathJax/issues/204
+
+* IE10 beta errors on document.namespaces.add
+  See [issue 203](https://github.com/mathjax/MathJax/issues/203)
+
+* Brackets can be cut off in IE7 when STIX 1.0 fonts are used
+  See [issue 207](https://github.com/mathjax/MathJax/issues/207)
+  
 ## Firefox
 
 [MathJax Tracking Bug](https://bugzilla.mozilla.org/show_bug.cgi?id=745687)
 
 * Firefox rendering problems following full-width math
   See [issue 231](https://github.com/mathjax/MathJax/issues/231)
+
+* Firefox 11 does not render first menclose correctly
+  See [issue 212](https://github.com/mathjax/MathJax/issues/212)
 
 * printing pages with downloadable fonts doesn't render all fonts on the page
   See [bug 468568](https://bugzilla.mozilla.org/show_bug.cgi?id=468568)
@@ -124,6 +136,9 @@ in our issue tracker.
   [bug 43949](https://bugs.webkit.org/show_bug.cgi?id=43949#c39). Not tested
   with Konqueror yet.
 
+* Chrome on XP can't access some web-font characters
+  See [issue 202](https://github.com/mathjax/MathJax/issues/202)
+
 * Chrome 18 messes up the Show As window
   See [issue 221](https://github.com/mathjax/MathJax/issues/221)
 
@@ -142,6 +157,10 @@ in our issue tracker.
   [issue 179](https://github.com/mathjax/MathJax/issues/179) and
   [bug 67604](https://bugs.webkit.org/show_bug.cgi?id=67604).
   MathJax workaround: Use the names *-Regular or *-Italic as the font family.
+
+* [MathML bugs](https://bugs.webkit.org/show_bug.cgi?id=84019)
+  Webkit MathML support is still in development and has never be used by default
+  in MathJax. So let's wait a bit before listing the details here.
 
 ## Opera
 
