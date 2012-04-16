@@ -131,10 +131,9 @@ in our issue tracker.
 
 [MathJax Tracking Bug](https://bugs.webkit.org/show_bug.cgi?id=84012)
 
-* Safari/Chrome: &notinE; and &notindot; are not supported.
+* <del>Safari/Chrome: &notinE; and &notindot; are not supported.
   See [bug 62187](https://bugs.webkit.org/show_bug.cgi?id=62187) and
-  [bug 43949](https://bugs.webkit.org/show_bug.cgi?id=43949#c39). Not tested
-  with Konqueror yet.
+  [bug 43949](https://bugs.webkit.org/show_bug.cgi?id=43949#c39).</del> Fixed in the latest release of Chrome. Should probably come soon in Safari.
 
 * Chrome on XP can't access some web-font characters
   See [issue 202](https://github.com/mathjax/MathJax/issues/202)
