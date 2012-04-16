@@ -87,8 +87,7 @@ browser vendors documentation.
 <td>Accents (\acute, \grave, \bar, \overline, \underline, \vec, \dot, \ddot,
 \dddot, \ddddot, \tilde, \widetilde, \check, \hat, \widehat, \mathring, \breve)</td>
 <td>
-[LaTeXToMathML/above-below/accents-1.html]
-(http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/above-below/accents-1.html)
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/above-below/accents-1.html">LaTeXToMathML/above-below/accents-1.html</a>
 </td>
 <td>?</td>
 <td>Yes</td>
@@ -99,11 +98,12 @@ browser vendors documentation.
 <tr>
 <td>\skew</td>
 <td>
-[LaTeXToMathML/above-below/accents-2.html]
-(http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/above-below/accents-2.html)
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/above-below/accents-2.html">LaTeXToMathML/above-below/accents-2.html</a>
 </td>
 <td>?</td>
-<td>[Bug 656429](https://bugzilla.mozilla.org/show_bug.cgi?id=656429)</td>
+<td>
+<a href="https://bugzilla.mozilla.org/show_bug.cgi?id=656429">Bug 656429</a>
+</td>
 <td>?</td>
 <td>?</td>
 </tr>
@@ -111,8 +111,8 @@ browser vendors documentation.
 <tr>
 <td>\sqrt</td>
 <td>
-[LaTeXToMathML/roots/sqrt-1.html](http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/sqrt-1.html),
-[LaTeXToMathML/roots/sqrt-2.html](http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/sqrt-2.html)
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/sqrt-1.html">LaTeXToMathML/roots/sqrt-1.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/sqrt-2.html">LaTeXToMathML/roots/sqrt-2.html</a>
 </td>
 <td>?</td>
 <td>Yes</td>
