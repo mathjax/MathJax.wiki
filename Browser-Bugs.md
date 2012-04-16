@@ -45,7 +45,7 @@ in our issue tracker.
   Upstream bug report?
 
 * In IE10, use of the contextual menu blanks out the background
-  See [issue 204] https://github.com/mathjax/MathJax/issues/204
+  See [issue 204](https://github.com/mathjax/MathJax/issues/204)
 
 * IE10 beta errors on document.namespaces.add
   See [issue 203](https://github.com/mathjax/MathJax/issues/203)
