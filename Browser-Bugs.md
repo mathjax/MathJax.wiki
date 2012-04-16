@@ -10,7 +10,8 @@ be fixed upstream.
 
 This page lists some bugs that the MathJax team found in browsers as well as
 the corresponding report entries. The main goal is to keep track of these
-issues so that we can eventually remove them once the bugs are fixed in the
+issues so that we can eventually remove the workarounds and/or close the issues
+in our tracker once the bugs are fixed in the
 browsers. This can also help us to answer questions about possible bugs on the
 MathJax user mailing list. Finally, this may also be an interesting resource for
 browser vendors and users.
