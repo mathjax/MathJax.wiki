@@ -165,8 +165,8 @@ in our issue tracker.
 
 ## Opera
 
-* On Opera the MathMenu triggering region only partially covers the math
-  See [issues 48](https://github.com/mathjax/MathJax/issues/48).
+* <del>On Opera the MathMenu triggering region only partially covers the math
+  See [issues 48](https://github.com/mathjax/MathJax/issues/48).</del>
 
-* &amp;lang; and &amp;rang; are not mapped to the right unicode characters.
-  Bug report ID is DSK-343994.
+* <del>&amp;lang; and &amp;rang; are not mapped to the right unicode characters.
+  Bug report ID is DSK-343994.</del>
