@@ -2,7 +2,7 @@
 
 Browsers have several issues related to rendering of mathematical expressions
 or other features provided by MathJax. The most obvious one is the lack of a
-good [MathML support](MathML-Support-In-Browsers.md) but there are many other
+good [MathML support](MathML-Support-In-Browsers) but there are many other
 problems that MathJax tries to fix. However, adding specific workaround for each
 of the browser issue makes the MathJax code more complex and sometimes it may
 even not be possible to write such a workaround. Ideally all these bugs should
