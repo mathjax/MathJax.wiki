@@ -1,3 +1,5 @@
+> This will require an update as soon as the CDN is moved to Rackspace.
+ 
 This is the process for releasing a hotfix to the CDN:
 
 1. Prepare and test a branch with the fixes as per our regular development process
