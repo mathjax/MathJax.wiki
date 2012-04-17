@@ -1,3 +1,3 @@
-[[Suggested Contributions]]
+[[Contributing]]
 
 [[Development]]
