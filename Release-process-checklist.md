@@ -5,6 +5,11 @@
 3. The release is tagged in GitHub.  This causes a labeled distribution to be created (with the tag name) in the GitHub download manager.
 4. The download distribution should then be downloaded and smoke tested.
 
+### At CDN
+
+1. Upload the new version to the CDN
+2. Update all older releases of the version (i.e., update beta with release, update beta, release with latest etc) 
+
 ### At mathjax.org
 
 1. The download page should be updated to point to the new release.
