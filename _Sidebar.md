@@ -1,3 +1,3 @@
-[[Tutorials]]
+[[Suggested Contributions]]
 
 [[Development]]
