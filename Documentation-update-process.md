@@ -1,3 +1,5 @@
+> This will require an update/simplification as soon as the documentation is hosted on github-pages.
+
 The MathJax documentation is stored in the docs directory of the MathJax GitHub repository.  The docs/source directory contains the master .rst files, and there is a makefile in docs that allows you to convert these to the various formats needed by MathJax.
 
 ### To rebuild the html directory that is part of the repository
