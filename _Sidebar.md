@@ -14,6 +14,6 @@
             * [[Initial CDN investigation]]
         * [[Performance Discussion]]
         * [[Profiling and Diagnostics Tools]]
-        * [[Congfiguration Options]]
+        * [[Configuration Options]]
         * [[Documentation Guide]]
         * [[Testing]]
