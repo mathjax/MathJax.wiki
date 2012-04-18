@@ -15,5 +15,5 @@
         * [[Performance Discussion]]
         * [[Profiling and Diagnostics Tools]]
         * [[Configuration Options]]
-        * [[Documentation Guide]]
+        * [[Documentation generation guide]]
         * [[Testing]]
