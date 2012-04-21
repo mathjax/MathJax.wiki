@@ -83,8 +83,9 @@ browser vendors documentation.
 <table>
 
 <tr>
-  <th>Command</th>
-  <th>Test</th>
+  <th>Commands</th>
+  <th>Test pages</th>
+  <th>Comments</th>
   <th>MathPlayer</th>
   <th>Firefox</th>
   <th>Webkit</th>
@@ -92,11 +93,13 @@ browser vendors documentation.
 </tr>
 
 <tr>
-<td>Accents (\acute, \grave, \bar, \overline, \underline, \vec, \dot, \ddot,
-\dddot, \ddddot, \tilde, \widetilde, \check, \hat, \widehat, \mathring, \breve)</td>
+<td>\acute, \grave, \bar, \overline, \underline, \vec, \dot, \ddot,
+\dddot, \ddddot, \tilde, \widetilde, \check, \hat, \widehat, \mathring,
+\breve</td>
 <td>
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/above-below/accents-1.html">LaTeXToMathML/above-below/accents-1.html</a>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/above-below/accents-1.html">accents-1.html</a>
 </td>
+<td></td>
 <td>?</td>
 <td>Yes</td>
 <td>?</td>
@@ -106,12 +109,233 @@ browser vendors documentation.
 <tr>
 <td>\skew</td>
 <td>
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/above-below/accents-2.html">LaTeXToMathML/above-below/accents-2.html</a>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/above-below/accents-2.html">accents-2.html</a>
 </td>
+<td></td>
 <td>?</td>
 <td>
 <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=656429">Bug 656429</a>
 </td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>\buildrel, \overbrace, \overset, \sideset, \stackrel, \subarray, \substack,
+\underbrace, \underset
+</td>
+<td>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/above-below/buildrel-1.html">buildrel-1.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/above-below/overbrace-1.html">overbrace-1.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/above-below/overset-1.html">overset-1.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/above-below/sideset-1.html">sideset-1.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/above-below/stackrel-1.html">stackrel-1.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/above-below/subarray-1.html">subarray-1.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/above-below/underbrace-1.html">underbrace-1.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/above-below/underset-1.html">underset-1.html</a>
+</td>
+<td></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>\Arrowvert, \arrowvert, \Downarrow, \downarrow, \hookleftarrow,
+\hookrightarrow, \Leftarrow, \leftarrow, \Leftrightarrow, \leftrightarrow,
+\Longleftarrow, \longleftarrow, \Longleftrightarrow, \longleftrightarrow,
+\Longrightarrow, \longrightarrow, \nearrow, \nwarrow, \overleftarrow,
+\overleftrightarrow, \overrightarrow, \Rightarrow, \rightarrow, \searrow,
+\swarrow, \underleftarrow, \underleftrightarrow, \underrightarrow, \Uparrow,
+\uparrow, \Updownarrow, \updownarrow,
+\circlearrowleft, \circlearrowright, \curvearrowleft, \curvearrowright,
+\dashleftarrow, \dashrightarrow, \downdownarrows, \leftarrowtail,
+\leftleftarrows, \leftrightarrows, \leftrightsquigarrow, \Lleftarrow,
+\looparrowleft, \looparrowright, \nLeftarrow, \nleftarrow, \nLeftrightarrow,
+\nleftrightarrow, \nRightarrow, \nrightarrow, \rightarrowtail, \rightleftarrows,
+\rightrightarrows, \rightsquigarrow, \Rrightarrow, \twoheadleftarrow,
+\twoheadrightarrow, \upuparrows,
+\xleftarrow, \xrightarrow,
+\downharpoonleft, \downharpoonright, \leftharpoondown, \leftharpoonup,
+\leftrightharpoons, \rightharpoondown, \rightharpoonup, \rightleftharpoons,
+\rightleftharpoons, \upharpoonleft, \upharpoonright,
+\xtwoheadrightarrow, \xtwoheadleftarrow, \xmapsto, \xlongequal, \xtofrom,
+\Newextarrow
+</td>
+<td>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/arrows/arrows-1.html">LaTeXToMathML/arrows/arrows-1.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/arrows/arrows-2.html">LaTeXToMathML/arrows/arrows-2.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/arrows/arrows-3.html">LaTeXToMathML/arrows/arrows-3.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/arrows/arrows-4.html">LaTeXToMathML/arrows/arrows-4.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/arrows/arrows-5.html">LaTeXToMathML/arrows/arrows-5.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/arrows/Newextarrrow-1.html">LaTeXToMathML/arrows/Newextarrrow-1.html</a>
+</td>
+<td></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>\mathbin, \mathinner, \mathop, \mathop \mathopenclose, \mathord, \mathpunct, \mathrel
+</td>
+<td>
+ <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/mathbin-1.html">LaTeXToMathML/roots/mathbin-1.html</a>,
+ <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/mathinner-1.html">LaTeXToMathML/roots/mathinner-1.html</a>,
+ <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/mathop-1a.html">LaTeXToMathML/roots/mathop-1a.html</a>,
+ <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/mathop-1b.html">LaTeXToMathML/roots/mathop-1b.html</a>,
+ <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/mathop-2.html">LaTeXToMathML/roots/mathop-2.html</a>,
+ <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/mathopenclose-1.html">LaTeXToMathML/roots/mathopenclose-1.html</a>,
+ <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/mathord-1.html">LaTeXToMathML/roots/mathord-1.html</a>,
+ <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/mathpunct-1.html">LaTeXToMathML/roots/mathpunct-1.html</a>,
+ <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/mathrel-1.html">LaTeXToMathML/roots/mathrel-1.html</a>
+</td>
+<td>These commands only define the type of an atom, so simply require basic
+support for token MathML elements.</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+
+<tr>
+<td>
+\!, \#, \$, \%, \&, \,, \:, \;, \>, \_, \{, \|, \},
++, -, =, !, ', :, ., /, ^, _, {, }, ~,
+#, &, \\, %
+</td>
+<td>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/basic-operators/backslashed-1.html">LaTeXToMathML/basic-operators/backslashed-1.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/basic-operators/basic-operators-1.html">LaTeXToMathML/basic-operators/basic-operators-1.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/basic-operators/basic-operators-2.html">LaTeXToMathML/basic-operators/basic-operators-2.html</a>
+</td>
+<td></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>\color, \colorbox, \fcolorbox, \definecolor</td>
+<td>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/colors/color-1.html">LaTeXToMathML/colors/color-1.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/colors/color-2.html">LaTeXToMathML/colors/color-2.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/colors/colorbox-1.html">LaTeXToMathML/colors/colorbox-1.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/colors/fcolorbox-1.html">LaTeXToMathML/colors/fcolorbox-1.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/colors/definecolor-1a.html">LaTeXToMathML/colors/definecolor-1a.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/colors/definecolor-2.html">LaTeXToMathML/colors/definecolor-2.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/colors/namedcolors-1.html">LaTeXToMathML/colors/namedcolors-1.html</a>,
+</td>
+<td></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>
+\big, \Big, \bigg, \Bigg,
+\bigl, \Bigl, \biggl, \Biggl, \Biggr, \biggr, \Bigr, \bigr,
+\bigm, \Bigm, \biggm, \Biggm,
+() [] \{\} | \| \langle\rangle \lfloor\rfloor \lceil\rceil \lgroup\rgroup,
+\bracevert \lbrace\rbrace \lbrack\rbrack,
+\lVert\rVert \lvert\rvert \Vert \vert,
+\left, \right
+</td>
+<td>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/delimiters/big-1.html">LaTeXToMathML/delimiters/big-1.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/delimiters/big-2.html">LaTeXToMathML/delimiters/big-2.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/delimiters/big-3.html">LaTeXToMathML/delimiters/big-3.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/delimiters/delimiters-1.html">LaTeXToMathML/delimiters/delimiters-1.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/delimiters/delimiters-2.html">LaTeXToMathML/delimiters/delimiters-2.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/delimiters/left-right-1.html">LaTeXToMathML/delimiters/left-right-1.html</a>,
+</td>
+<td></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>Environments align, alignat, aligned, eqalign, eqalignno, eqnarray,
+equation, gather, gathered, leqalignno, multiline, split
+</td>
+<td>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/align-1a.html">LaTeXToMathML/environments/align-1a.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/align-1b.html">LaTeXToMathML/environments/align-1b.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/alignat-1a.html">LaTeXToMathML/environments/alignat-1a.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/alignat-1b.html">LaTeXToMathML/environments/alignat-1b.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/aligned-1.html">LaTeXToMathML/environments/aligned-1.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/aligned-2.html">LaTeXToMathML/environments/aligned-2.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/alignedat-1.html">LaTeXToMathML/environments/alignedat-1.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/eqalign-1.html">LaTeXToMathML/environments/eqalign-1.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/eqalignno-1.html">LaTeXToMathML/environments/eqalignno-1.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/eqnarray-1a.html">LaTeXToMathML/environments/eqnarray-1a.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/eqnarray-1b.html">LaTeXToMathML/environments/eqnarray-1b.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/equation-1.html">LaTeXToMathML/environments/equation-1.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/equation-2.html">LaTeXToMathML/environments/equation-2.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/gather-1a.html">LaTeXToMathML/environments/gather-1a.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/gather-1b.html">LaTeXToMathML/environments/gather-1b.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/gathered-1.html">LaTeXToMathML/environments/gathered-1.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/gathered-2.html">LaTeXToMathML/environments/gathered-2.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/leqalignno-1.html">LaTeXToMathML/environments/leqalignno-1.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/multiline-1a.html">LaTeXToMathML/environments/multiline-1a.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/multiline-1b.html">LaTeXToMathML/environments/multiline-1b.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/multiline-2a.html">LaTeXToMathML/environments/multiline-2a.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/multiline-2b.html">LaTeXToMathML/environments/multiline-2b.html</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/split-1.html">LaTeXToMathML/environments/split-1.html</a>,
+</td>
+<td></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>\above, \abovewithdelims, \atop, \atopwithdelims, \binom, \brace, \brack,
+\cfrac, \choose, \dbinom, \dfrac, \frac, \genfrac, \tbinom, \tfrac,
+\overwithdelims
+</td>
+<td>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/above-1.html">LaTeXToMathML/frac/above-1.html</a>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/abovewithdelims-1.html">LaTeXToMathML/frac/abovewithdelims-1.html</a>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/atop-1.html">LaTeXToMathML/frac/atop-1.html</a>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/atopwithdelims-1.html">LaTeXToMathML/frac/atopwithdelims-1.html</a>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/binom-1.html">LaTeXToMathML/frac/binom-1.html</a>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/brace-1.html">LaTeXToMathML/frac/brace-1.html</a>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/brack-1.html">LaTeXToMathML/frac/brack-1.html</a>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/cfrac-1.html">LaTeXToMathML/frac/cfrac-1.html</a>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/choose-1.html">LaTeXToMathML/frac/choose-1.html</a>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/dbinom-1.html">LaTeXToMathML/frac/dbinom-1.html</a>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/dfrac-1.html">LaTeXToMathML/frac/dfrac-1.html</a>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/frac-1a.html">LaTeXToMathML/frac/frac-1a.html</a>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/frac-1b.html">LaTeXToMathML/frac/frac-1b.html</a>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/genfrac-1.html">LaTeXToMathML/frac/genfrac-1.html</a>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/tbinom-1.html">LaTeXToMathML/frac/tbinom-1.html</a>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/tfrac-1.html">LaTeXToMathML/frac/tfrac-1.html</a>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/overwithdelims-1.html">LaTeXToMathML/frac/overwithdelims-1.html</a>
+</td>
+<td></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>\root \of, \leftroot, \uproot</td>
+<td>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/root-1.html">LaTeXToMathML/roots/root-1.html</a>, <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/root-2.html">LaTeXToMathML/roots/root-2.html</a>
+</td>
+<td></td>
+<td>?</td>
+<td>?</td>
 <td>?</td>
 <td>?</td>
 </tr>
@@ -122,8 +346,9 @@ browser vendors documentation.
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/sqrt-1.html">LaTeXToMathML/roots/sqrt-1.html</a>,
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/sqrt-2.html">LaTeXToMathML/roots/sqrt-2.html</a>
 </td>
+<td></td>
 <td>?</td>
-<td>Yes</td>
+<td>?</td>
 <td>?</td>
 <td>?</td>
 </tr>
@@ -157,7 +382,7 @@ browser vendors documentation.
 <table>
 
 <tr>
-  <th>Element</th>
+  <th>Elements (basic support)</th>
   <th>MathPlayer</th>
   <th>Firefox</th>
   <th>Webkit</th>
@@ -165,11 +390,235 @@ browser vendors documentation.
 </tr>
 
 <tr>
+<td>&lt;mi&gt;, &lt;mn&gt;, &lt;mo&gt;, &lt;mtext&gt;, &lt;ms&gt;</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>&lt;mrow&gt;</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>&lt;mfrac&gt;</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
 <td>&lt;msqrt&gt;</td>
 <td>Yes</td>
 <td>Yes</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>&lt;mroot&gt;</td>
 <td>Yes</td>
 <td>Yes</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>&lt;mstyle&gt;</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>&lt;merror&gt;</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>&lt;mpadded&gt;</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>&lt;mphantom&gt;</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>&lt;mfenced&gt;</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>&lt;menclose&gt;</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>&lt;msub&gt;, &lt;msup&gt;, &lt;msubsup&gt;</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>&lt;munder&gt;, &lt;mover&gt;, &lt;munderover&gt;</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>&lt;mmultiscripts&gt;</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>?</td>
+<td>Limited</td>
+</tr>
+
+<tr>
+<td>&lt;mtable&gt;</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>&lt;mtr&gt;</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>&lt;mtd&gt;</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>&lt;maligngroup&gt;</td>
+<td>?</td>
+<td>No</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>&lt;malignmark&gt;</td>
+<td>?</td>
+<td>No</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>&lt;mstack&gt;</td>
+<td>?</td>
+<td>No</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>&lt;mlongdiv&gt;</td>
+<td>?</td>
+<td>No</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>&lt;msgroup&gt;</td>
+<td>?</td>
+<td>No</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>&lt;msrow&gt;</td>
+<td>?</td>
+<td>No</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>&lt;mscarries&gt;</td>
+<td>?</td>
+<td>No</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>&lt;mscarry&gt;</td>
+<td>?</td>
+<td>No</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>&lt;msline&gt;</td>
+<td>?</td>
+<td>No</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>&lt;mglyph&gt;</td>
+<td>?</td>
+<td>No</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>&lt;maction&gt;</td>
+<td>?</td>
+<td>Yes</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>&lt;semantics&gt;</td>
+<td>?</td>
+<td>Partial</td>
+<td>?</td>
+<td>?</td>
 </tr>
 
 </table>
