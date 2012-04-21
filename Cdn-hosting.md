@@ -11,7 +11,7 @@ We have selected CloudFront, part of the Amazon Web Services as our CDN service.
 
 ### Quick Guide to Updating CDN Content
 
-MathJax CDN content is served from the `cdn.mathjax.org` domain.  The source of this data (the CloudFront origin) is our main mathjax.org server.  Contact Robert for information for access information. The CDN content is located under
+MathJax CDN content is served from the `cdn.mathjax.org` domain.  The source of this data (the CloudFront origin) is our main mathjax.org server.  Contact Peter for information for access information. The CDN content is located under
 
 `./webapps/dist/mathjax/...`
 
