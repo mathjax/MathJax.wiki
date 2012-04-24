@@ -65,3 +65,24 @@
 * instiki commands
 * Cyrillic fonts in math (AMS)
 * \thickfracwithdelims (AMS)
+
+### Web-presence re-organisation
+
+Goal: make the web-presence more stable for future maintenance
+
+* mathjax.org
+     * make mathjax.org a stable landing page -- initial information, explain basic usage/scenarios, contacts/support, sponsors.
+     * reduce amount of wordpress hacks -- create/use plugins to do the job
+     * reduce amount of potentially outdated information (e.g., MathJax on the web, screencasts)
+     * update outdated content
+* github-wiki
+     * add more "in-between" content -- bridging mathjax.org and the documentation
+     * Use its flexibility to keep content updated (e.g. MathJax on web) 
+     * Possibly move development part elsewhere -- so as to allow public to change pages that need frequent updates (e.g., MathJax on web)
+     * Create Mailing list digest as a base for content (might be picked up by users to create proper pages)
+* documentation
+     * move from mathjax.org to github-pages
+          * docs belong with the code 
+          * better for long-term stability of mathjax.org (the current setup creates unnecessary work when changing design at mathjax.org)
+     * create design to work on github
+     * move frequently changing material like "Using MathJax in Web Platforms" and "The MathJax Community" into the wiki.
