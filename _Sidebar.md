@@ -1,3 +1,4 @@
+**MathJax Wiki**
 * [[Contributing]]
 * [[Development]]
      * [[Development Process]]
