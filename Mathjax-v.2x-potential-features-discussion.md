@@ -60,15 +60,24 @@
 
 ### TeX input enhancements
 
-* commutative diagrams (AMS)
-* wikipedia’s texvc commands
-* instiki commands
-* Cyrillic fonts in math (AMS)
-* \thickfracwithdelims (AMS)
+* implement TeX commands for commutative diagrams (AMS suggestion). Options:
+    * [LaTeX package amscd](http://ctan.org/pkg/amscd) -- PRO easier to implement CON less powerful
+    * [LaTeX package xymatrix](http://ctan.org/pkg/xymatrix) -- PRO more powerful, widespread use CON bad syntax, requires xypic -> hard to implement
+* Add Cyrillic fonts in math (AMS suggestion)
+    * requires: new fonts, new TeX input commands
+* texvc/wikipedia -- mostly not MathJax related but solved via macros at texvc/wikipedia
+    * euro symbol
+    * compatibility TeX vs MathJax when it comes to braces -- \sqrt
+    * accents related issues 
+    * would require new definitions & parsing
+* \thickfracwithdelims (AMS suggestion)
+    * done (small command)
+* offer instiki syntax as input -> not a priority (instiki never exposes its TeX syntax but converts to MathML)
+* Meta: Do we want to create macro repository (cf. texvc below)? Do we want to offer these on the CDN?
 
 ### Web-presence re-organisation
 
-Goal: make the web-presence more stable for future maintenance
+Goals: designate which content goes where, simplify future maintenance
 
 * mathjax.org
      * make mathjax.org a stable landing page -- initial information, explain basic usage/scenarios, contacts/support, sponsors.
@@ -81,8 +90,8 @@ Goal: make the web-presence more stable for future maintenance
      * Possibly move development part elsewhere -- so as to allow public to change pages that need frequent updates (e.g., MathJax on web)
      * Create Mailing list digest as a base for content (might be picked up by users to create proper pages)
 * documentation
-     * move from mathjax.org to github-pages
-          * docs belong with the code 
+     * move from mathjax.org to github-pages? Pro:
+          * docs with the code 
           * better for long-term stability of mathjax.org (the current setup creates unnecessary work when changing design at mathjax.org)
-     * create design to work on github
+     * needed: create design to work on github
      * move frequently changing material like "Using MathJax in Web Platforms" and "The MathJax Community" into the wiki.
