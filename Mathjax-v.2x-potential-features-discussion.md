@@ -62,6 +62,7 @@
 * Accessibility for screen readers
     * Improve support for screen readers
     * Generate alt-text for screen readers.
+
 ### TeX input enhancements
 
 * implement TeX commands for commutative diagrams (AMS suggestion). Options:
