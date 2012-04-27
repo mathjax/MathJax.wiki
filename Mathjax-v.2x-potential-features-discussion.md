@@ -18,11 +18,18 @@ See [[Browser Bugs]]
 
 ### Using MathJax as as Preprocessor
 
-* Check compatibility to javascript runners (Rhino, node.js etc)
-* Check compatibility to text/math editors
-* Create image or SVG fallbacks with noscript tags 
-* PDF output
-* epub output
+Integration into javascript runners (Rhino, node.js etc)
+
+* Create sample scripts.
+    * Examples to build on
+    * well documented
+    * taking different pieces and pipiing them together
+* For example,
+    * TeX2MathML
+    * hooking MathJax into text/math editors
+    * png/SVG fallbacks via noscript tags 
+    * PDF output
+    * epub output
 
 ### User Interface
 
