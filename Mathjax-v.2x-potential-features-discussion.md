@@ -1,3 +1,7 @@
+### Latest Browser Versions and their bugs
+
+See [[Browser Bugs]]
+
 ### Testsuite for content
 
 * generate profile of content (fonts, chars, TeXcommands)
@@ -11,42 +15,6 @@
 * long term integration into the codebase
 * sustainable localization model
 * ease of use for contributors/volunteers to add localizations
-
-### Fonts & Characters
-
-* Ability to extend coverage to additional characters
-* Make font switching easier (sansserif, different fonts, cf. mailing group requests)
-* font detection can always be improved...
-* STIX fonts future
-* data for local fonts other than STIX
-
-### MathML support
-
-* in-table alignments, colspan, rowspan
-* elementary math
-* annotation-xml (to include non-mathml content, e.g., svg , (in particular in epub?))
-* Improve linebreaking
-
-### CSS
-
-* problem: Internet explorer has a limitation of 32 stylesheets. 
-    * This is not yet a problem
-    * Possible solution: combine MathJax CSS into one
-* Could MathJax's SVG-CSS adapt to the page CSS?
-
-### Latest Browser Versions and their bugs
-
-See [[Browser Bugs]]
-
-### PlugIN (x-into-MathJax)
-
-* Should we have a formal submission process, review process, repository?
-* Should we have a macro repository like TeX packages (cf. texvc below)? Do we want to offer valuable macros on the CDN?
-
-
-### PlugOUT (MathJax-into-y)
-
-* CHM (cf. mailing list)
 
 ### Using MathJax as as Preprocessor
 
@@ -101,3 +69,38 @@ Goals: designate which content goes where, simplify future maintenance
           * better for long-term stability of mathjax.org (the current setup creates unnecessary work when changing design at mathjax.org)
      * needed: create design to work on github
      * move frequently changing material like "Using MathJax in Web Platforms" and "The MathJax Community" into the wiki.
+
+
+------
+
+### Fonts & Characters
+
+* Ability to extend coverage to additional characters
+* Make font switching easier (sansserif, different fonts, cf. mailing group requests)
+* font detection can always be improved...
+* STIX fonts future
+* data for local fonts other than STIX
+
+### MathML support
+
+* in-table alignments, colspan, rowspan
+* elementary math
+* annotation-xml (to include non-mathml content, e.g., svg , (in particular in epub?))
+* Improve linebreaking
+
+### CSS
+
+* problem: Internet explorer has a limitation of 32 stylesheets. 
+    * This is not yet a problem
+    * Possible solution: combine MathJax CSS into one
+* Could MathJax's SVG-CSS adapt to the page CSS?
+
+### PlugIN (x-into-MathJax)
+
+* Should we have a formal submission process, review process, repository?
+* Should we have a macro repository like TeX packages (cf. texvc below)? Do we want to offer valuable macros on the CDN?
+
+
+### PlugOUT (MathJax-into-y)
+
+* CHM (cf. mailing list)
