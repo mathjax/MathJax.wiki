@@ -18,12 +18,11 @@ See [[Browser Bugs]]
 
 ### Using MathJax as as Preprocessor
 
-Integration into javascript runners (Rhino, node.js etc)
+Simplify integration into javascript runners (Rhino, node.js etc)
 
-* Create sample scripts.
+* Create sample scripts that pipe different pieces together.
     * Examples to build on
     * well documented
-    * taking different pieces and pipiing them together
 * For example,
     * TeX2MathML
     * hooking MathJax into text/math editors
