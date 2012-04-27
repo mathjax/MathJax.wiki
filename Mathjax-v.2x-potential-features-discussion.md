@@ -29,33 +29,37 @@
 
 ### CSS
 
-* problem: IE limitations of 32 stylesheets → make MathJax combine its CSS’s into one
-* SVG-CSS should respect/adapt more page-CSS
+* problem: Internet explorer has a limitation of 32 stylesheets. 
+    * This is not yet a problem
+    * Possible solution: combine MathJax CSS into one
+* Could MathJax's SVG-CSS adapt to the page CSS?
 
 ### Latest Browser Versions and their bugs
 
-* IE 10beta -- now 32 different IE modes?
-* Chrome 18 bugs (cf. tracker)
+See [[Browser Bugs]]
 
 ### PlugIN (x-into-MathJax)
 
-* Submission, review process
+* Should we have a formal submission process, review process, repository?
+* Should we have a macro repository like TeX packages (cf. texvc below)? Do we want to offer valuable macros on the CDN?
+
 
 ### PlugOUT (MathJax-into-y)
 
 * CHM (cf. mailing list)
 
-### MathJax as as Preprocessor
+### Using MathJax as as Preprocessor
 
-* Use MathJax as MathML generator (editors, node.js etc)
-* create fallback images
+* Check compatibility to javascript runners (Rhino, node.js etc)
+* Check compatibility to text/math editors
+* Create image or SVG fallbacks with noscript tags 
 * PDF output
 * epub output
 
 ### User Interface
 
-* move-over effects to indicate MathJax content & abilities ("discoverability")
-    * Functionality is already in place since v2.0
+* optional effects to indicate MathJax content & abilities ("discoverability")
+    * Functionality is already in place (move over etc) TODO Example link
     * Design Questions/Scenarios:
         * how to improve "visibility" of MathJax content, i.e., indicate those parts rendered with MathJax
         * create configurations for mobile, desktop, app scenarios to improve interaction (zoom, copy&paste, screen readers)
@@ -76,7 +80,6 @@
 * implement \thickfracwithdelims (AMS suggestion)
     * **solved**
 * offer instiki syntax as input -> **not a priority** (instiki never exposes its TeX syntax but converts to MathML)
-* **Meta** Do we want to create macro repository (cf. texvc below)? Do we want to offer these on the CDN?
 
 ### Web-presence re-organisation
 
