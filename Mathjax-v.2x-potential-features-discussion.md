@@ -4,17 +4,28 @@ See [[Browser Bugs]]
 
 ### Testsuite for content
 
-* generate profile of content (fonts, chars, TeXcommands)
+Create a test environment for authors to test their content.
+
+* Hooks for different errors are already in place
+    * command error
+    * fonts missing
+    * character missing
+* Possible solutions:
+    * create a configuration that focuses on these signals
+    * create data collector for these
+    * Additionally: hook up multiple pages via iframes -> generate report for larger projects
+* should we offer this as a webservice? What could be considered?
+    * Create frontend for 
+        * equations
+        * HTML
+        * TeX
+    * Like a validator
+    * offer js-tool to open gateway to test content on other people's server
 * Feedback to MJ so that we know limitations, can add new features
 * offer as a web service (will present cross-domain issues)
 * platform testing (desktop, mobile)
 * configuration checker
 
-### Localization
-
-* long term integration into the codebase
-* sustainable localization model
-* ease of use for contributors/volunteers to add localizations
 
 ### Using MathJax as as Preprocessor
 
@@ -78,6 +89,13 @@ Goals: designate which content goes where, simplify future maintenance
 
 
 ------
+
+### Localization
+
+* long term integration into the codebase
+* sustainable localization model
+* ease of use for contributors/volunteers to add localizations
+
 
 ### Fonts & Characters
 
