@@ -65,14 +65,12 @@
     * [LaTeX package xymatrix](http://ctan.org/pkg/xymatrix) -- PRO more powerful, widespread use CON bad syntax, requires xypic -> hard to implement
 * Add Cyrillic fonts in math (AMS suggestion)
     * requires: new fonts, new TeX input commands
-* texvc/wikipedia -- mostly not MathJax related but solved via macros at texvc/wikipedia
-    * euro symbol
-    * compatibility TeX vs MathJax when it comes to braces -- \sqrt
-    * accents related issues 
-    * would require new definitions & parsing
-* \thickfracwithdelims (AMS suggestion)
-    * done (small command)
-* offer instiki syntax as input -> not a priority (instiki never exposes its TeX syntax but converts to MathML)
+* support texvc input (used on wikipedia)
+    * **solved** via macros at [texvc/wikipedia](http://svn.wikimedia.org/viewvc/mediawiki/trunk/extensions/Math/modules/MathJax/extensions/TeX/texvc.js?view=markup)
+    * For the record: some compatibility problems since texvc follows TeX when it comes to braces (e.g. \sqrt without braces), euro symbol 
+* implement \thickfracwithdelims (AMS suggestion)
+    * **solved**
+* offer instiki syntax as input -> **not a priority** (instiki never exposes its TeX syntax but converts to MathML)
 * Meta: Do we want to create macro repository (cf. texvc below)? Do we want to offer these on the CDN?
 
 ### Web-presence re-organisation
