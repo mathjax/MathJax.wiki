@@ -62,7 +62,7 @@
 
 * implement TeX commands for commutative diagrams (AMS suggestion). Options:
     * [LaTeX package amscd](http://ctan.org/pkg/amscd) -- PRO easier to implement CON less powerful
-    * [LaTeX package xymatrix](http://ctan.org/pkg/xymatrix) -- PRO more powerful, widespread use CON bad syntax, requires xypic -> hard to implement
+    * [LaTeX package xymatrix](http://ctan.org/pkg/xymatrix) -- PRO more powerful, widespread use CON bad syntax, requires xypic -> hard to implement (see [this MathJax fork](https://github.com/sonoisa/XyJax))
 * Add Cyrillic fonts in math (AMS suggestion)
     * requires: new fonts, new TeX input commands
 * support texvc input (used on wikipedia)
