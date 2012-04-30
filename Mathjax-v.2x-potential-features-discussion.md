@@ -16,11 +16,11 @@ Create a test environment for authors to test their content.
     * Additionally: hook up multiple pages via iframes -> generate report for larger projects
 * should we offer this as a webservice? What could be considered?
     * Create frontend for 
-        * equations
-        * HTML
+        * individual equations (copy&paste(
+        * HTML+TeX, HTML+MathML
         * TeX
-    * Like a validator
-    * offer js-tool to open gateway to test content on other people's server
+    * Like a validator?
+    * offer a js-tool that would allow to open gateway to test content on other people's server
 * Feedback to MJ so that we know limitations, can add new features
 * offer as a web service (will present cross-domain issues)
 * platform testing (desktop, mobile)
@@ -37,9 +37,10 @@ Simplify integration into javascript runners (Rhino, node.js etc)
 * For example,
     * TeX2MathML
     * hooking MathJax into text/math editors
-    * png/SVG fallbacks via noscript tags 
     * PDF output
     * epub output
+    * png/SVG fallbacks via noscript tags 
+        * could be helpful for kindle kf8
 
 ### User Interface
 
@@ -49,7 +50,8 @@ Simplify integration into javascript runners (Rhino, node.js etc)
         * how to improve "visibility" of MathJax content, i.e., indicate those parts rendered with MathJax
         * create configurations for mobile, desktop, app scenarios to improve interaction (zoom, copy&paste, screen readers)
 
-### Accessibility for screen readers
+### Accessibility
+
 * Improve support for screen readers
 * Generate alt-text for screen readers.
 
