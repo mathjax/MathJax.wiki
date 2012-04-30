@@ -1,6 +1,7 @@
 ### Accessibility
 
 * Improve support for screen readers
+    * See [this discussion](https://groups.google.com/group/mathjax-users/browse_thread/thread/d9141c849835300e/8361b101a1f504ef?lnk=gst&q=readwrite#8361b101a1f504ef)
 * Generate alt-text for screen readers
 
 ### Localization
