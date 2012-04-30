@@ -10,6 +10,23 @@ See [this discussion at mathjax-dev](https://groups.google.com/group/mathjax-use
 * What are good models? 
 * see also [this message](https://groups.google.com/group/mathjax-dev/browse_thread/thread/6935ce1b49f0f77b/2f12d1731bfb3a02?lnk=gst&q=translation#2f12d1731bfb3a02)
 
+
+
+### Using MathJax as as Preprocessor
+
+Simplify integration into javascript runners (Rhino, node.js etc)
+
+* Create sample scripts that pipe different pieces together.
+    * Examples to build on
+    * well documented
+* For example,
+    * TeX2MathML
+    * hooking MathJax into text/math editors
+    * PDF output
+    * epub output
+    * png/SVG fallbacks via noscript tags 
+        * could even be helpful for kindle kf8 generation
+
 ### Testsuite for content
 
 Create a test environment for authors to test their content.
@@ -34,21 +51,6 @@ Create a test environment for authors to test their content.
 * platform testing (desktop, mobile)
 * configuration checker
 
-
-### Using MathJax as as Preprocessor
-
-Simplify integration into javascript runners (Rhino, node.js etc)
-
-* Create sample scripts that pipe different pieces together.
-    * Examples to build on
-    * well documented
-* For example,
-    * TeX2MathML
-    * hooking MathJax into text/math editors
-    * PDF output
-    * epub output
-    * png/SVG fallbacks via noscript tags 
-        * could be helpful for kindle kf8
 
 ### Web-presence re-organisation
 
