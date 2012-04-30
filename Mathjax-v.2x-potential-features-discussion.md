@@ -48,9 +48,10 @@ Simplify integration into javascript runners (Rhino, node.js etc)
     * Design Questions/Scenarios:
         * how to improve "visibility" of MathJax content, i.e., indicate those parts rendered with MathJax
         * create configurations for mobile, desktop, app scenarios to improve interaction (zoom, copy&paste, screen readers)
-* Accessibility for screen readers
-    * Improve support for screen readers
-    * Generate alt-text for screen readers.
+
+### Accessibility for screen readers
+* Improve support for screen readers
+* Generate alt-text for screen readers.
 
 ### TeX input enhancements
 
