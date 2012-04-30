@@ -1,6 +1,14 @@
-### Latest Browser Versions and their bugs
+### Accessibility
 
-See [[Browser Bugs]]
+* Improve support for screen readers
+* Generate alt-text for screen readers
+
+### Localization
+
+See [this discussion at mathjax-dev](https://groups.google.com/group/mathjax-users/browse_thread/thread/60d297302abd062d/91cb4ef911c97286?lnk=gst&q=internationalization#91cb4ef911c97286)
+* What requirements are there? What does e.g. Wikipedia need?
+* What are good models? 
+* see also [this message](https://groups.google.com/group/mathjax-dev/browse_thread/thread/6935ce1b49f0f77b/2f12d1731bfb3a02?lnk=gst&q=translation#2f12d1731bfb3a02)
 
 ### Testsuite for content
 
@@ -42,33 +50,6 @@ Simplify integration into javascript runners (Rhino, node.js etc)
     * png/SVG fallbacks via noscript tags 
         * could be helpful for kindle kf8
 
-### User Interface
-
-* optional effects to indicate MathJax content & abilities ("discoverability")
-    * Functionality is already in place (move over etc) TODO Example link
-    * Design Questions/Scenarios:
-        * how to improve "visibility" of MathJax content, i.e., indicate those parts rendered with MathJax
-        * create configurations for mobile, desktop, app scenarios to improve interaction (zoom, copy&paste, screen readers)
-
-### Accessibility
-
-* Improve support for screen readers
-* Generate alt-text for screen readers.
-
-### TeX input enhancements
-
-* implement TeX commands for commutative diagrams (AMS suggestion). Options:
-    * [LaTeX package amscd](http://ctan.org/pkg/amscd) -- PRO easier to implement CON less powerful
-    * [LaTeX package xymatrix](http://ctan.org/pkg/xymatrix) -- PRO more powerful, widespread use CON bad syntax, requires xypic -> hard to implement (see [this MathJax fork](https://github.com/sonoisa/XyJax))
-* Add Cyrillic fonts in math (AMS suggestion)
-    * requires: new fonts, new TeX input commands
-* support texvc input (used on wikipedia)
-    * **solved** via macros at [texvc/wikipedia](http://svn.wikimedia.org/viewvc/mediawiki/trunk/extensions/Math/modules/MathJax/extensions/TeX/texvc.js?view=markup)
-    * For the record: some problems remain: texvc follows TeX when it comes to braces (e.g. \sqrt without braces), texvc offers euro symbol 
-* implement \thickfracwithdelims (AMS suggestion)
-    * **solved**
-* offer instiki syntax as input -> **not a priority** (instiki never exposes its TeX syntax but converts to MathML)
-
 ### Web-presence re-organisation
 
 Goals: designate which content goes where, simplify future maintenance
@@ -90,14 +71,31 @@ Goals: designate which content goes where, simplify future maintenance
      * needed: create design to work on github
      * move frequently changing material like "Using MathJax in Web Platforms" and "The MathJax Community" into the wiki.
 
+### User Interface
 
-------
+* optional effects to indicate MathJax content & abilities ("discoverability")
+    * Functionality is already in place (move over etc) TODO Example link
+    * Design Questions/Scenarios:
+        * how to improve "visibility" of MathJax content, i.e., indicate those parts rendered with MathJax
+        * create configurations for mobile, desktop, app scenarios to improve interaction (zoom, copy&paste, screen readers)
 
-### Localization
+### TeX input enhancements
 
-* long term integration into the codebase
-* sustainable localization model
-* ease of use for contributors/volunteers to add localizations
+* implement TeX commands for commutative diagrams (AMS suggestion). Options:
+    * [LaTeX package amscd](http://ctan.org/pkg/amscd) -- PRO easier to implement CON less powerful
+    * [LaTeX package xymatrix](http://ctan.org/pkg/xymatrix) -- PRO more powerful, widespread use CON bad syntax, requires xypic -> hard to implement (see [this MathJax fork](https://github.com/sonoisa/XyJax))
+* Add Cyrillic fonts in math (AMS suggestion)
+    * requires: new fonts, new TeX input commands
+* support texvc input (used on wikipedia)
+    * **solved** via macros at [texvc/wikipedia](http://svn.wikimedia.org/viewvc/mediawiki/trunk/extensions/Math/modules/MathJax/extensions/TeX/texvc.js?view=markup)
+    * For the record: some problems remain: texvc follows TeX when it comes to braces (e.g. \sqrt without braces), texvc offers euro symbol 
+* implement \thickfracwithdelims (AMS suggestion)
+    * **solved**
+* offer instiki syntax as input -> **not a priority** (instiki never exposes its TeX syntax but converts to MathML)
+
+### Latest Browser Versions and their bugs
+
+See [[Browser Bugs]]
 
 
 ### Fonts & Characters
@@ -105,8 +103,8 @@ Goals: designate which content goes where, simplify future maintenance
 * Ability to extend coverage to additional characters
 * Make font switching easier (sansserif, different fonts, cf. mailing group requests)
 * font detection can always be improved...
-* STIX fonts future
-* data for local fonts other than STIX
+* STIX fonts future -- shoud we fork? Make svg outlines, woff on our own?
+
 
 ### MathML support
 
@@ -125,9 +123,9 @@ Goals: designate which content goes where, simplify future maintenance
 ### PlugIN (x-into-MathJax)
 
 * Should we have a formal submission process, review process, repository?
-* Should we have a macro repository like TeX packages (cf. texvc below)? Do we want to offer valuable macros on the CDN?
+* Should we have a macro repository like TeX packages (cf. texvc)? Do we want to offer some macros on the CDN?
 
 
 ### PlugOUT (MathJax-into-y)
 
-* CHM (cf. mailing list)
+* check CHM compatibility (cf. mailing list)
