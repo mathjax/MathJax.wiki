@@ -1,8 +1,4 @@
-::contents
-
-Accessibility
-=====
-
+### Accessibility
 
 * Improve support for screen readers
 * Generate alt-text for screen readers
