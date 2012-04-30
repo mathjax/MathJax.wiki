@@ -34,6 +34,7 @@ Create a test environment for authors to test their content.
     * command error
     * fonts missing
     * character missing
+* configuration checker
 * Possible solutions:
     * create a configuration that focuses on these signals
     * create data collector for these
@@ -44,12 +45,24 @@ Create a test environment for authors to test their content.
         * HTML+TeX, HTML+MathML
         * TeX
     * Like a validator?
-    * offer a js-tool that would allow to open gateway to test content on other people's server
-* Feedback to MJ so that we know limitations, can add new features
-* offer as a web service (will present cross-domain issues)
-* platform testing (desktop, mobile)
-* configuration checker
+    * shoud we offer a js-tool that would allow to open gateway to test content on other people's server?
+* How about feedback to mathjax so that we get to know more limitations, can add new features?
+* This is related to platform testing (desktop, mobile, apps)
 
+
+### TeX input enhancements
+
+* implement TeX commands for commutative diagrams (AMS suggestion). Options:
+    * [LaTeX package amscd](http://ctan.org/pkg/amscd) -- PRO easier to implement CON less powerful
+    * [LaTeX package xymatrix](http://ctan.org/pkg/xymatrix) -- PRO more powerful, widespread use CON bad syntax, requires xypic -> hard to implement (see [this MathJax fork](https://github.com/sonoisa/XyJax))
+* Add Cyrillic fonts in math (AMS suggestion)
+    * requires: new fonts, new TeX input commands
+* support texvc input (used on wikipedia)
+    * **solved** via macros at [texvc/wikipedia](http://svn.wikimedia.org/viewvc/mediawiki/trunk/extensions/Math/modules/MathJax/extensions/TeX/texvc.js?view=markup)
+    * For the record: some problems remain: texvc follows TeX when it comes to braces (e.g. \sqrt without braces), texvc offers euro symbol 
+* implement \thickfracwithdelims (AMS suggestion)
+    * **solved**
+* offer instiki syntax as input -> **not a priority** (instiki never exposes its TeX syntax but converts to MathML)
 
 ### Web-presence re-organisation
 
@@ -80,19 +93,6 @@ Goals: designate which content goes where, simplify future maintenance
         * how to improve "visibility" of MathJax content, i.e., indicate those parts rendered with MathJax
         * create configurations for mobile, desktop, app scenarios to improve interaction (zoom, copy&paste, screen readers)
 
-### TeX input enhancements
-
-* implement TeX commands for commutative diagrams (AMS suggestion). Options:
-    * [LaTeX package amscd](http://ctan.org/pkg/amscd) -- PRO easier to implement CON less powerful
-    * [LaTeX package xymatrix](http://ctan.org/pkg/xymatrix) -- PRO more powerful, widespread use CON bad syntax, requires xypic -> hard to implement (see [this MathJax fork](https://github.com/sonoisa/XyJax))
-* Add Cyrillic fonts in math (AMS suggestion)
-    * requires: new fonts, new TeX input commands
-* support texvc input (used on wikipedia)
-    * **solved** via macros at [texvc/wikipedia](http://svn.wikimedia.org/viewvc/mediawiki/trunk/extensions/Math/modules/MathJax/extensions/TeX/texvc.js?view=markup)
-    * For the record: some problems remain: texvc follows TeX when it comes to braces (e.g. \sqrt without braces), texvc offers euro symbol 
-* implement \thickfracwithdelims (AMS suggestion)
-    * **solved**
-* offer instiki syntax as input -> **not a priority** (instiki never exposes its TeX syntax but converts to MathML)
 
 ### Latest Browser Versions and their bugs
 
