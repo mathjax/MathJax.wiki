@@ -1,0 +1,8 @@
+.. contents::
+
+
+
+> The [MathJax FAQ](http://www.mathjax.org/resources/faqs/) answers many basic questions about MathJax. The [MathJax User Group](http://groups.google.com/group/mathjax-users/) is the right place to ask further questions. On this page we collect some of these questions and their answers.
+
+
+* 
