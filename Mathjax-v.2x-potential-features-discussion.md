@@ -131,3 +131,9 @@ See [[Browser Bugs]]
 * check CHM compatibility (cf. mailing list)
 * Create minimal inline javascript to reduce load for pages with low/no math. The script should check the page for math, then load MathJax if needed.
      * see for example [this discussion](http://meta.cogsci.stackexchange.com/questions/48/when-will-we-get-latex-mathematics-support-i-e-mathjax)
+* Create ready-to-use releases // kits
+     * Goal: kit ready to be integrated into apps
+     * Example: for Readium Davide created a slim version that offered all functionality but had a small footprint
+     * Mozilla/gecko & webkit specific.
+     * could also be in the form of a small shell script, asking questions about what to remove from the full release
+     * 
