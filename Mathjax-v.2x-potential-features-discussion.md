@@ -129,5 +129,5 @@ See [[Browser Bugs]]
 ### PlugOUT (MathJax-into-y) and Helpers
 
 * check CHM compatibility (cf. mailing list)
-* Create inline javascript for pages with low/no math that can check the page for math, then load MathJax.
+* Create minimal inline javascript to reduce load for pages with low/no math. The script should check the page for math, then load MathJax if needed.
      * see for example [this discussion](http://meta.cogsci.stackexchange.com/questions/48/when-will-we-get-latex-mathematics-support-i-e-mathjax)
