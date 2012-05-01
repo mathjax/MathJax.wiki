@@ -1,9 +1,9 @@
 LFAQ    less frequently asked questions
 ========================================
 
-The 'MathJax FAQ <http://www.mathjax.org/resources/faqs/>'_ answers many basic questions about MathJax. 
+The `MathJax FAQ <http://www.mathjax.org/resources/faqs/>`_ answers many basic questions about MathJax. 
 
-The 'MathJax User Group <http://groups.google.com/group/mathjax-users/>'_ is the right place to ask further questions. 
+The `MathJax User Group <http://groups.google.com/group/mathjax-users/>`_ is the right place to ask further questions. 
 
 On this page we collect some of useful threads from the Mathjax User Group.
 
@@ -13,7 +13,7 @@ On this page we collect some of useful threads from the Mathjax User Group.
 
 How can I configure a local fallback for the CDN?
 ---------------------------------------
-You might want to check out 'this thread <http://groups.google.com/group/mathjax-users/browse_thread/thread/e9ef3ce9124c2a17/9da9e49d84039fe2?lnk=gst&q=+Local+fallback+for+MathJax+CDN#9da9e49d84039fe2>'_
+You might want to read `this thread <http://groups.google.com/group/mathjax-users/browse_thread/thread/e9ef3ce9124c2a17/9da9e49d84039fe2?lnk=gst&q=+Local+fallback+for+MathJax+CDN#9da9e49d84039fe2>`_
 
 ::
      <script src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML"></script> 
