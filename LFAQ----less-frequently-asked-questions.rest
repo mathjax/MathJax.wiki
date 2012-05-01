@@ -28,5 +28,5 @@ There aren't many, but `here's one discussion <https://groups.google.com/forum/#
 
 Examples:
 
-* `\sqrt\frac{3}{4}` doesn't work. Enclosing the argument in curly braces works `\sqrt{\frac{3}{4}}`
-* `\hat \mathbf u` works in article-class, not in amsart and gives an error in MathJax -- `\hat{\mathbf u}` works in amsart and MathJax 
+* ``\sqrt\frac{3}{4}`` doesn't work. Enclosing the argument in curly braces works ``\sqrt{\frac{3}{4}}``
+* ``\hat \mathbf u`` works in article-class, not in amsart or MathJax -- ``\hat{\mathbf u}`` works in amsart and MathJax 
