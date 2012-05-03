@@ -59,7 +59,7 @@ Create a test environment for authors to test their content.
     * requires: new fonts, new TeX input commands
 * support texvc input (used on wikipedia)
     * **solved** via macros at [texvc/wikipedia](http://svn.wikimedia.org/viewvc/mediawiki/trunk/extensions/Math/modules/MathJax/extensions/TeX/texvc.js?view=markup)
-    * For the record: some problems remain: texvc follows TeX when it comes to braces (e.g. \sqrt without braces), texvc offers euro symbol 
+    * For the record: some problems remain: texvc follows TeX when it comes to braces (e.g. \sqrt without braces), texvc offers euro symbol, conversion of some predefined XML entities like &amp; &gt; &lt; (maybe &apos; and &quot; too?).
 * implement \thickfracwithdelims (AMS suggestion)
     * **solved**
 * offer instiki syntax as input -> **not a priority** (instiki never exposes its TeX syntax but converts to MathML)
