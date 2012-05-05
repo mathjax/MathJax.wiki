@@ -72,7 +72,7 @@ Goals: designate which content goes where, simplify future maintenance
      * make mathjax.org a stable landing page -- initial information, explain basic usage/scenarios, contacts/support, sponsors.
      * reduce amount of wordpress hacks -- create/use plugins to do the job
      * reduce amount of potentially outdated information (e.g., MathJax on the web, screencasts)
-     * update outdated content
+     * update outdated content (e.g. FAQ)
 * github-wiki
      * add more "in-between" content -- bridging mathjax.org and the documentation
      * Use its flexibility to keep content updated (e.g. MathJax on web) 
@@ -104,7 +104,7 @@ See [[Browser Bugs]]
 * Ability to extend coverage to additional characters
 * Make font switching easier (sansserif, different fonts, cf. mailing group requests)
 * font detection can always be improved...
-* STIX fonts future -- shoud we fork? Make svg outlines, woff on our own?
+* STIX fonts future -- should we fork? Make svg outlines, woff on our own?
 * Browser extensions with WOFF fonts to speed up Mathjax. Can be easier to install than local fonts, especially on mobile platforms. (see [this discussion](http://groups.google.com/group/mathjax-users/browse_thread/thread/2b60cff3d6fd5319))
 
 ### MathML support
@@ -116,10 +116,11 @@ See [[Browser Bugs]]
 
 ### CSS
 
-* problem: Internet explorer has a limitation of 32 stylesheets. 
-    * This is not yet a problem
+* problem: Internet explorer has a limitation of 32 stylesheets. (See [issue #60](https://github.com/mathjax/MathJax/issues/60))
+    * This is a problem on some content management systems that already use many stylesheets themselves
     * Possible solution: combine MathJax CSS into one
-* Could MathJax's SVG-CSS adapt to the page CSS?
+* Could MathJax's SVG-CSS adapt to the page's HTML-based CSS?
+* Could MathJax's HTML-CSS adapt to the page's MathML-based CSS?
 
 ### PlugIN (x-into-MathJax)
 
@@ -136,4 +137,3 @@ See [[Browser Bugs]]
      * Example: for Readium Davide created a slim version that offered all functionality but had a small footprint
      * Mozilla/gecko & webkit specific.
      * could also be in the form of a small shell script, asking questions about what to remove from the full release
-     * 
