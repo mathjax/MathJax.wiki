@@ -355,7 +355,7 @@ equation, gather, gathered, leqalignno, multiline, split
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/layout/lower-1.html">lower-1</a>,
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/layout/mathstrut-1.html">mathstrut-1</a>,
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/layout/moveleft-1.html">moveleft-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/layout/moveright-1.html>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/layout/moveright-1.html">,
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/layout/newline-1.html">newline-1</a>,
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/layout/phantom-1.html">phantom-1</a>,
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/layout/raise-1.html">raise-1</a>,
@@ -376,22 +376,22 @@ equation, gather, gathered, leqalignno, multiline, split
 </tr>
 
 <tr>
+<td>
+Greek and Hebrew letters
+<!--\alpha, \beta, \gamma, \delta, \epsilon, \varepsilon, \zeta, \eta, \theta,
+\vartheta, \iota, \kappa, \lambda, \mu, \nu, \xi, \omicron, \pi, \varpi, \rho,
+\varrho, \sigma, \varsigma, \tau, \upsilon, \phi, \varphi, \chi, \psi, \omega,
+\Gamma, \Delta, \Theta, \Lambda, \Xi, \Pi, \Sigma, \Upsilon, \Phi, \Psi,
+\Omega, \backepsilon, \varkappa, \digamma, \mho, \varDelta, \varGamma,
+\varLambda, \varOmega, \varPhi, \varPi, \varPsi, \varSigma, \varTheta,
+\varUpsilon, \varXi, \aleph, \beth, \gimel, \daleth -->
+</td>
 <td><a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/letters/greek-1.html">greek-1</a>,
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/letters/greek-2.html">greek-2</a>,
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/letters/greek-3.html">greek-3</a>
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/letters/greek-4.html">greek-4</a>
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/letters/hebrew-1.html">hebrew-1</a>
 </td>
-<td>
-\alpha, \beta, \gamma, \delta, \epsilon, \varepsilon, \zeta, \eta, \theta,
-\vartheta, \iota, \kappa, \lambda, \mu, \nu, \xi, \omicron, \pi, \varpi, \rho,
-\varrho, \sigma, \varsigma, \tau, \upsilon, \phi, \varphi, \chi, \psi, \omega,
-\Gamma, \Delta, \Theta, \Lambda, \Xi, \Pi, \Sigma, \Upsilon, \Phi, \Psi,
-\Omega, \backepsilon, \varkappa, \digamma, \mho, \varDelta, \varGamma,
-\varLambda, \varOmega, \varPhi, \varPi, \varPsi, \varSigma, \varTheta,
-\varUpsilon, \varXi, \aleph, \beth, \gimel, \daleth
-</td>
-<td></td>
 <td></td>
 <td>?</td>
 <td>?</td>
@@ -402,17 +402,17 @@ equation, gather, gathered, leqalignno, multiline, split
 <tr>
 <td>\begingroup, \endgroup, \def, \let, \newcommand, \renewcommand,
 \newenvironment</td>
-<td><a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/macro/begingroup-1.html>begingroup-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/macro/def-1.html>def-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/macro/let-1.html>let-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/macro/macro-1a.html>macro-1a</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/macro/macro-1b.html>macro-1b</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/macro/macro-2.html>macro-2</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/macro/macro-3.html>macro-3</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/macro/macro-4.html>macro-4</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/macro/macro-5.html>macro-5</a>
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/macro/macro-6.html>macro-6</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/macro/macro-7.html>macro-7</a></td>
+<td><a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/macro/begingroup-1.html">begingroup-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/macro/def-1.html">def-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/macro/let-1.html">let-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/macro/macro-1a.html">macro-1a</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/macro/macro-1b.html">macro-1b</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/macro/macro-2.html">macro-2</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/macro/macro-3.html">macro-3</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/macro/macro-4.html">macro-4</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/macro/macro-5.html">macro-5</a>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/macro/macro-6.html">macro-6</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/macro/macro-7.html">macro-7</a></td>
 <td>These commands allow to define macros and do not require any particular
 MathML features.</td>
 <td>Yes</td>
@@ -426,31 +426,31 @@ MathML features.</td>
 \mathbf, \mathcal, \mathfrak, \mathit, \mathrm, \mathsf, \mathtt, \mit, \pmb,
 \rm, \sf, \text, \textbf, \textit, \textrm, \tt</td>
 <td>
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/Bbb-1.html>Bbb-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/bf-1.html>bf-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/boldsymbol-1.html>boldsymbol-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/cal-1.html>cal-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/frak-1.html>frak-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/it-1.html>it-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/mathbb-1.html>mathbb-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/mathbf-1a.html>mathbf-1a</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/mathbf-1b.html>mathbf-1b</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/mathbf-2.html>mathbf-2</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/mathcal-1.html>mathcal-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/mathfrak-1.html>mathfrak-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/mathit-1.html>mathit-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/mathrm-1.html>mathrm-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/mathsf-1.html>mathsf-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/mathtt-1.html>mathtt-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/mit-1.html>mit-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/pmb-1.html>pmb-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/rm-1.html>rm-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/sf-1.html>sf-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/text-1.html>text-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/textbf-1.html>textbf-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/textit-1.html>textit-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/textrm-1.html>textrm-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/tt-1.html>tt-1</a>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/Bbb-1.html">Bbb-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/bf-1.html">bf-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/boldsymbol-1.html">boldsymbol-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/cal-1.html">cal-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/frak-1.html">frak-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/it-1.html">it-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/mathbb-1.html">mathbb-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/mathbf-1a.html">mathbf-1a</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/mathbf-1b.html">mathbf-1b</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/mathbf-2.html">mathbf-2</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/mathcal-1.html">mathcal-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/mathfrak-1.html">mathfrak-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/mathit-1.html">mathit-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/mathrm-1.html">mathrm-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/mathsf-1.html">mathsf-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/mathtt-1.html">mathtt-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/mit-1.html">mit-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/pmb-1.html">pmb-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/rm-1.html">rm-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/sf-1.html">sf-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/text-1.html">text-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/textbf-1.html">textbf-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/textit-1.html">textit-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/textrm-1.html">textrm-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/tt-1.html">tt-1</a>
 </td>
 <td></td>
 <td>?</td>
@@ -462,19 +462,19 @@ MathML features.</td>
 <tr>
 <td>Environments array, bmatrix, matrix, pmatrix, smallmatrix, vmatrix</td>
 <td>
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/matrices/array-1a.html>array-1a</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/matrices/array-1b.html>array-1b</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/matrices/array-2.html>array-2</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/matrices/array-3.html>array-3</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/matrices/bmatrix-1.html>bmatrix-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/matrices/bmatrix-2.html>bmatrix-2</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/matrices/matrix-1.html>matrix-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/matrices/matrix-2.html>matrix-2</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/matrices/pmatrix-1.html>pmatrix-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/matrices/pmatrix-2.html>pmatrix-2</a>
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/matrices/smallmatrix-1.html>smallmatrix-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/matrices/vmatrix-1.html>vmatrix-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/matrices/vmatrix-2.html>vmatrix-2</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/matrices/array-1a.html">array-1a</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/matrices/array-1b.html">array-1b</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/matrices/array-2.html">array-2</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/matrices/array-3.html">array-3</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/matrices/bmatrix-1.html">bmatrix-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/matrices/bmatrix-2.html">bmatrix-2</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/matrices/matrix-1.html">matrix-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/matrices/matrix-2.html">matrix-2</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/matrices/pmatrix-1.html">pmatrix-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/matrices/pmatrix-2.html">pmatrix-2</a>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/matrices/smallmatrix-1.html">smallmatrix-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/matrices/vmatrix-1.html">vmatrix-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/matrices/vmatrix-2.html">vmatrix-2</a>,
 </td>
 <td></td>
 <td>?</td>
@@ -487,7 +487,7 @@ MathML features.</td>
 <td>\sum, \prod, \coprod, \bigoplus, \bigotimes, \bigodot, \bigcup, \bigcap,
 \biguplus, \bigsqcup, \bigvee, \bigwedge, \int, \oint, \iint, \iiint, \iiiint,
 \idotsint</td>
-<td><a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/symbols/largeops-1.html>largeops-1</a>
+<td><a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/symbols/largeops-1.html">largeops-1</a>
 </td>
 <td></td>
 <td>?</td>
@@ -548,15 +548,15 @@ Other symbols...
 \vdots, \vdots, \vee, \veebar, \wedge, \wp, \wr, \yen
 -->
 </td>
-<td><a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/symbols/binaryops-1.html>binaryops-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/symbols/dots-1.html>dots-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/symbols/relations-1.html>relations-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/symbols/symbols-1.html>symbols-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/symbols/symbols-2.html>symbols-2</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/symbols/symbols-3.html>symbols-3</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/symbols/symbols-4.html>symbols-4</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/symbols/symbols-5.html>symbols-5</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/symbols/symbols-6.html>symbols-6</a>,
+<td><a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/symbols/binaryops-1.html">binaryops-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/symbols/dots-1.html">dots-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/symbols/relations-1.html">relations-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/symbols/symbols-1.html">symbols-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/symbols/symbols-2.html">symbols-2</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/symbols/symbols-3.html">symbols-3</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/symbols/symbols-4.html">symbols-4</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/symbols/symbols-5.html">symbols-5</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/symbols/symbols-6.html">symbols-6</a>
 </td>
 <td></td>
 <td>?</td>
@@ -564,7 +564,6 @@ Other symbols...
 <td>?</td>
 <td>?</td>
 </tr>
-
 
 <tr>
 <td>\root\of, \leftroot, \uproot</td>
