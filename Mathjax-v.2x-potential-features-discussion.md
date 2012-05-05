@@ -41,7 +41,7 @@ Create a test environment for authors to test their content.
     * Additionally: hook up multiple pages via iframes -> generate report for larger projects
 * should we offer this as a webservice? What could be considered?
     * Create frontend for 
-        * individual equations (copy&paste(
+        * individual equations (copy & paste)
         * HTML+TeX, HTML+MathML
         * TeX
     * Like a validator?
