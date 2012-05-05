@@ -105,7 +105,7 @@ See [[Browser Bugs]]
 * Make font switching easier (sansserif, different fonts, cf. mailing group requests)
 * font detection can always be improved...
 * STIX fonts future -- shoud we fork? Make svg outlines, woff on our own?
-
+* Browser extensions with WOFF fonts to speed up Mathjax. Can be easier to install than local fonts, especially on mobile platforms. (see [this discussion](http://groups.google.com/group/mathjax-users/browse_thread/thread/2b60cff3d6fd5319))
 
 ### MathML support
 
