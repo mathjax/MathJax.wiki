@@ -105,10 +105,13 @@ Accents
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/above-below/accents-1.html">accents-1</a>
 </td>
 <td></td>
-<td>?</td>
-<td>Yes</td>
-<td>?</td>
-<td>?</td>
+<td>OK</td>
+<td>OK</td>
+<td>some accents do not stretch</td>
+<td>
+too much space between base and accent ;
+some accents do not stretch
+</td>
 </tr>
 
 <tr>
@@ -117,10 +120,10 @@ Accents
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/above-below/accents-2.html">accents-2</a>
 </td>
 <td></td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
+<td>OK</td>
+<td>negative mspace not handled correctly</td>
+<td>mspaces are ignored</td>
+<td>mspaces are ignored</td>
 </tr>
 
 <tr>
@@ -138,10 +141,11 @@ Accents
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/above-below/underset-1.html">underset-1</a>
 </td>
 <td></td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
+<td>base and scripts overlap in sideset-1</td>
+<td>bad spacing in subarray-1 (rowspacing/columnspacing not supported)</td>
+<td>operators not stretched ;
+bad vertical alignment of scripts in sideset-1</td>
+<td>bad spacing between base and accent ; operators not stretched</td>
 </tr>
 
 <tr>
@@ -152,10 +156,10 @@ Accents
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/action/toggle-1.html">toggle-1</a>
 </td>
 <td></td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
+<td>OK</td>
+<td>maction: tooltip actiontype not supported</td>
+<td>maction not supported</td>
+<td>toggle-1: toggle actiontype not supported</td>
 </tr>
 
 <tr>
@@ -189,13 +193,23 @@ Arrows
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/arrows/arrows-3.html">arrows-3</a>,
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/arrows/arrows-4.html">arrows-4</a>,
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/arrows/arrows-5.html">arrows-5</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/arrows/Newextarrrow-1.html">Newextarrrow-1</a>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/arrows/Newextarrow-1.html">Newextarrow-1</a>
 </td>
-<td></td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
+<td>The arrow used in Newextarrow is not really stretchable with available
+fonts.
+</td>
+<td>arrows-3: arrows not stretched ; bad vertical alignment of arrows and
+numbers ; arrows-5: some operators are very big ; Newextarrow: arrow not
+stretched</td>
+<td>arrows-3: arrows not stretched ; bad vertical alignment of arrows and
+numbers ; Newextarrow: the arrow is "scaled"</td>
+<td>
+some arrows not stretched
+</td>
+<td>
+too much space between base and accent ;
+some arrows not stretched
+</td>
 </tr>
 
 <tr>
@@ -214,10 +228,10 @@ Arrows
 </td>
 <td>These commands only define the type of an atom, so simply require basic
 support for token MathML elements.</td>
-<td>Yes</td>
-<td>Yes</td>
-<td>Yes</td>
-<td>Yes</td>
+<td>OK</td>
+<td>OK</td>
+<td>OK</td>
+<td>OK</td>
 </tr>
 
 <tr>
@@ -232,10 +246,10 @@ support for token MathML elements.</td>
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/basic-operators/basic-operators-2.html">basic-operators-2</a>
 </td>
 <td></td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
+<td>OK</td>
+<td>OK</td>
+<td>can not display backslashed-1?</td>
+<td>backslashed-1: negative space not supported?</td>
 </tr>
 
 <tr>
@@ -250,10 +264,10 @@ support for token MathML elements.</td>
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/colors/namedcolors-1.html">namedcolors-1</a>,
 </td>
 <td></td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
+<td>fcolorbox: style attribute not used</td>
+<td>OK</td>
+<td>problems with mpadded (not supported?)</td>
+<td>colors not used</td>
 </tr>
 
 <tr>
@@ -423,10 +437,10 @@ Greek and Hebrew letters
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/macro/macro-7.html">macro-7</a></td>
 <td>These commands allow to define macros and do not require any particular
 MathML features.</td>
-<td>Yes</td>
-<td>Yes</td>
-<td>Yes</td>
-<td>Yes</td>
+<td>OK</td>
+<td>OK</td>
+<td>OK</td>
+<td>OK</td>
 </tr>
 
 <tr>
