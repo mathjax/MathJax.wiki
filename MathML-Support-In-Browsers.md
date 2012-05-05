@@ -663,7 +663,195 @@ Other symbols...
 </tr>
 
 <tr>
-<td>Other commands...</td>
+<td>\TeX, \LaTeX</td>
+<td>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/LaTeX-1.html">LaTeX-1</a>
+</td>
+<td></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>\bbox</td>
+<td>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/bbox-1.html">bbox-1</a>
+</td>
+<td></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>\boxed</td>
+<td>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/boxed-1.html">boxed-1</a>
+</td>
+<td></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>\cancel, \bcancel, \xcancel, \cancelto</td>
+<td>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/cancel-1.html">cancel-1</a>
+</td>
+<td></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>\cases</td>
+<td>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/cases-1.html">cases-1</a>
+</td>
+<td></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>\displaylines</td>
+<td>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/displaylines-1.html">displaylines-1</a>
+</td>
+<td></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>\enclose</td>
+<td>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/enclose-1.html">enclose-1</a>
+</td>
+<td></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>\mod, \bmod, \pmod</td>
+<td>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mod-1.html">mod-1</a>
+</td>
+<td></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>\not</td>
+<td>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/not-1.html">not-1</a>
+</td>
+<td></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>\pod</td>
+<td>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/pod-1.html">pod-1</a>
+</td>
+<td></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>Primes, \backprime \prime</td>
+<td>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/primes-1.html">primes-1</a>
+</td>
+<td></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>\tiny, \small, \normalsize, \large, \Large, \LARGE, \huge, \Huge, \scriptsize</td>
+<td>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathsize-1.html">mathsize-1</a>
+</td>
+<td></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>\textstyle, \displaystyle, \scriptscriptstyle, \scriptstyle, \oldstyle</td>
+<td>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/style-1.html">style-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/style-2.html">style-2</a>
+</td>
+<td></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>\verb</td>
+<td>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/verb-1.html">verb-1</a>
+</td>
+<td></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>\arccos, \arcsin, \arctan, \arg, \cos, \cosh, \cot, \coth, \csc, \deg, \det, \dim, \exp, \gcd, \inf, \hom, \ker, \lg, \lim, \liminf, \limsup, \ln, \log, \max, \min, \Pr, \sec, \sin, \sinh, \sup, \tan, \tanh,</td>
+<td>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/functions-1.html">functions-1</a>
+</td>
+<td></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>\limits, \nolimits, \injlim, \projlim, \varinjlim, \varliminf, \varlimsup, \varprojlim</td>
+<td>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/limits-1.html">limits-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/limits-2.html">limits-2</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/limits-3.html">limits-3</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/limits-4.html">limits-4</a>
+</td>
+<td></td>
 <td>?</td>
 <td>?</td>
 <td>?</td>
