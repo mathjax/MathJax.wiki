@@ -93,9 +93,14 @@ browser vendors documentation.
 </tr>
 
 <tr>
-<td>\acute, \grave, \bar, \overline, \underline, \vec, \dot, \ddot,
+<td>
+Accents
+<!--
+\acute, \grave, \bar, \overline, \underline, \vec, \dot, \ddot,
 \dddot, \ddddot, \tilde, \widetilde, \check, \hat, \widehat, \mathring,
-\breve</td>
+\breve
+-->
+</td>
 <td>
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/above-below/accents-1.html">accents-1</a>
 </td>
@@ -253,6 +258,8 @@ support for token MathML elements.</td>
 
 <tr>
 <td>
+Delimiters
+<!--
 \big, \Big, \bigg, \Bigg,
 \bigl, \Bigl, \biggl, \Biggl, \Biggr, \biggr, \Bigr, \bigr,
 \bigm, \Bigm, \biggm, \Biggm,
@@ -260,6 +267,7 @@ support for token MathML elements.</td>
 \bracevert \lbrace\rbrace \lbrack\rbrack,
 \lVert\rVert \lvert\rvert \Vert \vert,
 \left, \right
+-->
 </td>
 <td>
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/delimiters/big-1.html">big-1</a>,
@@ -484,9 +492,98 @@ MathML features.</td>
 </tr>
 
 <tr>
-<td>\sum, \prod, \coprod, \bigoplus, \bigotimes, \bigodot, \bigcup, \bigcap,
+<td>mhchem package</td>
+<td><a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mhchem/advanced-1.html>advanced-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mhchem/isotopes-1.html>isotopes-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mhchem/arrows-2.html>arrows-2</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mhchem/advanced-2.html>advanced-2</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mhchem/math-1.html>math-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mhchem/basics-1.html>basics-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mhchem/advanced-3.html>advanced-3</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mhchem/bonds-1.html>bonds-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mhchem/amounts-1.html>amounts-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mhchem/special_symbols-1.html>symbols-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mhchem/environments-1.html>environments-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mhchem/arrows-1.html>arrows-1</a></td>
+<td></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>\class, \cssId, \href, \require, \Rule, \style, \Tiny, \unicode</td>
+<td>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/non-standard/Rule-1.html">Rule-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/non-standard/Tiny-1.html">Tiny-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/non-standard/class-1.html">class-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/non-standard/cssId-1.html">cssId-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/non-standard/href-1.html">href-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/non-standard/href-2.html">href-2</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/non-standard/require-1.html">require-1</a>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/non-standard/style-1.html">style-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/non-standard/unicode-1.html">unicode-1</a>
+</td>
+<td></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>\eqref, \label, \notag, \nonumber, \ref, \tag</td>
+<td><a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/references/eqref-1.html">eqref-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/references/label-1.html">label-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/references/notag-1.html">notag-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/references/ref-1a.html">ref-1a</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/references/ref-1b.html">ref-1b</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/references/ref-2.html">ref-2</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/references/ref-3.html">ref-3</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/references/tag-1.html">tag-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/references/tag-2.html">tag-2</a></td>
+<td></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>\root\of, \leftroot, \uproot</td>
+<td>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/root-1.html">root-1</a>, <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/root-2.html">root-2</a>, <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/root-3.html">root-3</a>
+</td>
+<td></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>\sqrt</td>
+<td>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/sqrt-1.html">sqrt-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/sqrt-2.html">sqrt-2</a>
+</td>
+<td></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td>
+Large operators
+<!--
+\sum, \prod, \coprod, \bigoplus, \bigotimes, \bigodot, \bigcup, \bigcap,
 \biguplus, \bigsqcup, \bigvee, \bigwedge, \int, \oint, \iint, \iiint, \iiiint,
-\idotsint</td>
+\idotsint
+-->
+</td>
 <td><a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/symbols/largeops-1.html">largeops-1</a>
 </td>
 <td></td>
@@ -566,24 +663,7 @@ Other symbols...
 </tr>
 
 <tr>
-<td>\root\of, \leftroot, \uproot</td>
-<td>
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/root-1.html">root-1</a>, <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/root-2.html">root-2</a>, <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/root-3.html">root-3</a>
-</td>
-<td></td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-</tr>
-
-<tr>
-<td>\sqrt</td>
-<td>
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/sqrt-1.html">sqrt-1</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/sqrt-2.html">sqrt-2</a>
-</td>
-<td></td>
+<td>Other commands...</td>
 <td>?</td>
 <td>?</td>
 <td>?</td>
