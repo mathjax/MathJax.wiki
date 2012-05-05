@@ -56,7 +56,7 @@ Create a test environment for authors to test their content.
     * [LaTeX package amscd](http://ctan.org/pkg/amscd) -- PRO easier to implement (in fact, **solved**) CON less powerful
     * [LaTeX package xymatrix](http://ctan.org/pkg/xymatrix) -- PRO more powerful, widespread use CON bad syntax, requires xypic -> hard to implement (see [this MathJax fork](https://github.com/sonoisa/XyJax))
 * Add Cyrillic fonts in math (AMS suggestion)
-    * requires: new fonts, new TeX input commands, probably new web-font as well
+    * requires: new TeX input commands, probably new web-font as well
 * support texvc input (used on wikipedia)
     * **solved** via macros at [texvc/wikipedia](http://svn.wikimedia.org/viewvc/mediawiki/trunk/extensions/Math/modules/MathJax/extensions/TeX/texvc.js?view=markup)
     * For the record: some problems remain: texvc follows TeX when it comes to braces (e.g. \sqrt without braces), texvc offers euro symbol, conversion of some predefined XML entities like &amp;amp; &amp;gt; &amp;lt; (maybe &amp;apos; and &amp;quot; too?).
