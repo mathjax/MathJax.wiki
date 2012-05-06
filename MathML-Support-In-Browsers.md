@@ -72,7 +72,7 @@ rendering quality is an essential point.
 # Supported input commands and MathML elements
 
 We give tables indicating support for various MathJax input commands provided
-by the TeX and AsciiMath processors and mention potential issues. In theory,
+by the TeX processors and mention potential issues. In theory,
 one can use the MathML input processor to enter arbitrary input allowed by the
 MathML 3 recommendation. We give a general overview for elements, attributes or
 general MathML features supported by MathJax. For details, please read the
@@ -142,7 +142,7 @@ some accents do not stretch
 </td>
 <td></td>
 <td>base and scripts overlap in sideset-1</td>
-<td>bad spacing in subarray-1 (rowspacing/columnspacing not supported)</td>
+<td>bad spacing in subarray-1 (@rowspacing/@columnspacing not supported)</td>
 <td>operators not stretched ;
 bad vertical alignment of scripts in sideset-1</td>
 <td>bad spacing between base and accent ; operators not stretched</td>
@@ -227,7 +227,7 @@ some arrows not stretched
  <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/mathrel-1.html">mathrel-1</a>
 </td>
 <td>These commands only define the type of an atom, so simply require basic
-support for token MathML elements.</td>
+support for token MathML elements</td>
 <td>OK</td>
 <td>OK</td>
 <td>OK</td>
@@ -292,10 +292,12 @@ Delimiters
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/delimiters/left-right-1.html">left-right-1</a>,
 </td>
 <td></td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
+<td>big-*: minsize ignored ; delimiters-1: some operators stretch even if
+@stretchy=false</td>
+<td>OK</td>
+<td>big-*: minsize ignored ;
+left-right-1: mfenced delimiters not displayed</td>
+<td>delimiters do not stretch</td>
 </tr>
 
 <tr>
@@ -323,15 +325,23 @@ equation, gather, gathered, leqalignno, multiline, split
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/leqalignno-1.html">leqalignno-1</a>,
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/multiline-1a.html">multiline-1a</a>,
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/multiline-1b.html">multiline-1b</a>,
+<!--
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/multiline-2a.html">multiline-2a</a>,
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/multiline-2b.html">multiline-2b</a>,
+-->
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/environments/split-1.html">split-1</a>,
 </td>
 <td></td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
+<td>aligned-2, gathered-2: bad vertical alignment</td>
+<td>OK</td>
+<td>
+alignat-1*, alignedat-1: bad horizontal alignment;
+equation-1: menclose@box ignored ;
+equation-2, aligned-2, gathered-2: bad vertical alignment
+</td>
+<td>
+alignat-1*, alignedat-1: bad horizontal alignment;
+aligned-2, gathered-2: bad vertical alignment</td>
 </tr>
 
 <tr>
@@ -340,36 +350,40 @@ equation, gather, gathered, leqalignno, multiline, split
 \overwithdelims
 </td>
 <td>
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/above-1.html">above-1</a>
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/abovewithdelims-1.html">abovewithdelims-1</a>
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/atop-1.html">atop-1</a>
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/atopwithdelims-1.html">atopwithdelims-1</a>
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/binom-1.html">binom-1</a>
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/brace-1.html">brace-1</a>
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/brack-1.html">brack-1</a>
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/cfrac-1.html">cfrac-1</a>
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/choose-1.html">choose-1</a>
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/dbinom-1.html">dbinom-1</a>
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/dfrac-1.html">dfrac-1</a>
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/frac-1a.html">frac-1a</a>
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/frac-1b.html">frac-1b</a>
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/genfrac-1.html">genfrac-1</a>
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/tbinom-1.html">tbinom-1</a>
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/tfrac-1.html">tfrac-1</a>
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/above-1.html">above-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/abovewithdelims-1.html">abovewithdelims-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/atop-1.html">atop-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/atopwithdelims-1.html">atopwithdelims-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/binom-1.html">binom-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/brace-1.html">brace-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/brack-1.html">brack-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/cfrac-1.html">cfrac-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/choose-1.html">choose-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/dbinom-1.html">dbinom-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/dfrac-1.html">dfrac-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/frac-1a.html">frac-1a</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/frac-1b.html">frac-1b</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/genfrac-1.html">genfrac-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/tbinom-1.html">tbinom-1</a>,
+<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/tfrac-1.html">tfrac-1</a>,
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/frac/overwithdelims-1.html">overwithdelims-1</a>
 </td>
 <td></td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
+<td>OK</td>
+<td>OK</td>
+<td>
+some mfrac@linethickness attributes ignored ;
+some mfenced delimiters not displayed
+</td>
+<td>
+some mfrac@linethickness attributes ignored
+</td>
 </tr>
 
 <tr>
 <td>\boxes, \kern, \llap, \lower, \mathstrut, \moveleft, \moveright, \newline,
 \phantom, \raise, \rlap, \shove, \skip, \skip, \smash, \spaces, \strut,
 \vcenter</td>
-<td><a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/root-1.html">root-1</a>,
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/layout/boxes-1.html">boxes-1</a>,
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/layout/kern-1a.html">kern-1a</a>,
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/layout/kern-1b.html">kern-1b</a>,
@@ -414,11 +428,14 @@ Greek and Hebrew letters
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/letters/greek-4.html">greek-4</a>
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/letters/hebrew-1.html">hebrew-1</a>
 </td>
-<td></td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
+<td>
+Various characters that should be displayed correctly provided the appropriate
+fonts are installed.
+</td>
+<td>OK</td>
+<td>OK</td>
+<td>OK</td>
+<td>hebrew-1: some letters not displayed</td>
 </tr>
 
 <tr>
@@ -436,7 +453,7 @@ Greek and Hebrew letters
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/macro/macro-6.html">macro-6</a>,
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/macro/macro-7.html">macro-7</a></td>
 <td>These commands allow to define macros and do not require any particular
-MathML features.</td>
+MathML features</td>
 <td>OK</td>
 <td>OK</td>
 <td>OK</td>
@@ -475,10 +492,21 @@ MathML features.</td>
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/mathvariant/tt-1.html">tt-1</a>
 </td>
 <td></td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
+<td>Bbb-1, cal-1, mathbb, mathcal: red question mark
+(@mathvariant=double-struck, @mathvariant=script not supported?)
+</td>
+<td>@mathvariant=double-struck, @mathvariant=script not supported
+</td>
+<td>
+Some mathvariant attributes not supported ;
+bad spacing between accent and base ;
+mpadded@width not supported
+</td>
+<td>
+Some mathvariant attributes not supported ;
+bad spacing between accent and base ;
+mpadded@width not supported 
+</td>
 </tr>
 
 <tr>
@@ -499,10 +527,13 @@ MathML features.</td>
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/matrices/vmatrix-2.html">vmatrix-2</a>,
 </td>
 <td></td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
+<td>OK</td>
+<td>@rowspacing/@columnspacing not supported</td>
+<td>@rowspacing/@columnspacing not supported ;
+menclose@notation=top not supported ;
+mfenced delimiters not displayed ;
+vmatrix-2: delimiters do not stretch</td>
+<td>@rowspacing/@columnspacing not supported</td>
 </tr>
 
 <tr>
@@ -539,11 +570,23 @@ MathML features.</td>
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/non-standard/style-1.html">style-1</a>,
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/non-standard/unicode-1.html">unicode-1</a>
 </td>
-<td></td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
+<td>These are non-standard LaTeX commands, that do not all have a visual
+effect.</td>
+<td>
+style-1: style attribute ignored
+</td>
+<td>style-1: text-decoration=underline ignored</td>
+<td>
+Rule-1: mpadded not rendered correcly ;
+href-1, href-2: @href not supported ;
+require-1: characters not displayed, mfenced operators not displayed
+</td>
+<td>
+Rule-1: mpadded not rendered correcly ;
+Tiny-1: mathsize ignored ;
+href-1, href-2: @href not supported ;
+style-1: style attribute ignored
+</td>
 </tr>
 
 <tr>
@@ -555,13 +598,12 @@ MathML features.</td>
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/references/ref-1b.html">ref-1b</a>,
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/references/ref-2.html">ref-2</a>,
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/references/ref-3.html">ref-3</a>,
-<a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/references/tag-1.html">tag-1</a>,
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/references/tag-2.html">tag-2</a></td>
 <td></td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
+<td>OK</td>
+<td>mlabeledtr not supported</td>
+<td>mlabeledtr not supported ; @href not supported</td>
+<td>mlabeledtr not supported ; @href not supported</td>
 </tr>
 
 <tr>
@@ -570,10 +612,10 @@ MathML features.</td>
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/root-1.html">root-1</a>, <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/root-2.html">root-2</a>, <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/root-3.html">root-3</a>
 </td>
 <td></td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
+<td>OK</td>
+<td>OK</td>
+<td>mpadded not supported</td>
+<td>mpadded not supported</td>
 </tr>
 
 <tr>
@@ -583,10 +625,10 @@ MathML features.</td>
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/roots/sqrt-2.html">sqrt-2</a>
 </td>
 <td></td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
+<td>OK</td>
+<td>OK</td>
+<td>OK</td>
+<td>OK</td>
 </tr>
 
 <tr>
@@ -600,11 +642,11 @@ Large operators
 </td>
 <td><a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/symbols/largeops-1.html">largeops-1</a>
 </td>
-<td></td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
+<td>Large operators in display mode</td>
+<td>bad vertical alignment</td>
+<td>OK</td>
+<td>operators too small</td>
+<td>operators too small</td>
 </tr>
 
 <tr>
@@ -669,11 +711,14 @@ Other symbols...
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/symbols/symbols-5.html">symbols-5</a>,
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/symbols/symbols-6.html">symbols-6</a>
 </td>
-<td></td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
+<td>
+Various characters that should be displayed correctly provided the appropriate
+fonts are installed.
+</td>
+<td>OK</td>
+<td>OK</td>
+<td>OK</td>
+<td>OK</td>
 </tr>
 
 <tr>
@@ -682,10 +727,10 @@ Other symbols...
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/LaTeX-1.html">LaTeX-1</a>
 </td>
 <td></td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
+<td>Bad vertical alignment</td>
+<td>OK</td>
+<td>Bad positioning and size</td>
+<td>Bad positioning and size</td>
 </tr>
 
 <tr>
@@ -694,10 +739,10 @@ Other symbols...
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/bbox-1.html">bbox-1</a>
 </td>
 <td></td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
+<td>@style attribute ignored</td>
+<td>OK</td>
+<td>Bad size of mpadded boxes</td>
+<td>Boxes and colors ignored</td>
 </tr>
 
 <tr>
@@ -706,10 +751,10 @@ Other symbols...
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/boxed-1.html">boxed-1</a>
 </td>
 <td></td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
+<td>OK</td>
+<td>OK</td>
+<td>menclose not supported</td>
+<td>OK</td>
 </tr>
 
 <tr>
@@ -717,13 +762,16 @@ Other symbols...
 <td>
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/cancel-1.html">cancel-1</a>
 </td>
-<td></td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
+<td>MathJax uses a non standard syntax to make \cancelto display an arrow
+</td>
+<td>OK</td>
+<td>OK</td>
+<td>menclose not supported</td>
+<td>menclose attributes not supported ; mpadded not supported</td>
 </tr>
 
+<!--
+No tree reftests
 <tr>
 <td>\cases</td>
 <td>
@@ -735,6 +783,7 @@ Other symbols...
 <td>?</td>
 <td>?</td>
 </tr>
+-->
 
 <tr>
 <td>\displaylines</td>
@@ -839,10 +888,10 @@ Other symbols...
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/verb-1.html">verb-1</a>
 </td>
 <td></td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
+<td>OK</td>
+<td>OK</td>
+<td>OK</td>
+<td>OK</td>
 </tr>
 
 <tr>
@@ -866,28 +915,6 @@ Other symbols...
 <a href="http://devel.mathjax.org/testing/testsuite/LaTeXToMathML/limits-4.html">limits-4</a>
 </td>
 <td></td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-</tr>
-
-</table>
-
-## AsciiMath input processor
-
-<table>
-
-<tr>
-  <th>Command</th>
-  <th>MathPlayer</th>
-  <th>Firefox</th>
-  <th>Webkit</th>
-  <th>Opera</th>
-</tr>
-
-<tr>
-<td>sqrt</td>
 <td>?</td>
 <td>?</td>
 <td>?</td>
