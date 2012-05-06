@@ -34,8 +34,6 @@
   * support for Konqueror with Webdriver?
 * Ensure that the tests work correctly on all platforms or at least have known
   failures annotated. **In Progress**
-* Create wiki pages to present browser bugs or missing features that are
-  problematic for MathJax.
 * Moving the MathJax testing framework into the cloud.
 * Review the MathJax 2.0 doc and add missing tests.
 * Add test for MathJax extensions.
@@ -51,6 +49,7 @@
 
 ## Work done since January 2012
 
+* Create wiki pages to present browser bugs or missing features that are problematic for MathJax.
 * Final testing of MathJax 2.0.
 * Make Webdriver work with Internet Explorer.
 * Set up DSI test machine to run automated tests.
