@@ -164,37 +164,37 @@ in our issue tracker.
   that may prevent people from using its native MathML support.
 
   * Multi-character and some Unicode <mi>s italic in WebKit but not Firefox
-  See [bug 44208](https://bugzilla.mozilla.org/show_bug.cgi?id=44208)
+  See [bug 44208](https://bugs.webkit.org/show_bug.cgi?id=44208)
 
   * msub/msup do not stretch operators
-  See [bug 47780](https://bugzilla.mozilla.org/show_bug.cgi?id=47780)
+  See [bug 47780](https://bugs.webkit.org/show_bug.cgi?id=47780)
 
   * Scriptlevel attribute implementation
-  See [bug 49309](https://bugzilla.mozilla.org/show_bug.cgi?id=49309)
+  See [bug 49309](https://bugs.webkit.org/show_bug.cgi?id=49309)
 
   * MathML operators not stretched horizontally
-  See [bug 72828](https://bugzilla.mozilla.org/show_bug.cgi?id=72828)
+  See [bug 72828](https://bugs.webkit.org/show_bug.cgi?id=72828)
 
   * Add support for menclose element
-  See [bug 85729](https://bugzilla.mozilla.org/show_bug.cgi?id=85729)
+  See [bug 85729](https://bugs.webkit.org/show_bug.cgi?id=85729)
 
   * Add support for mpadded element
-  See [bug 85730](https://bugzilla.mozilla.org/show_bug.cgi?id=85730)
+  See [bug 85730](https://bugs.webkit.org/show_bug.cgi?id=85730)
 
   * Add support for mtable@rowspacing and mtable@columnspacing
-  See [bug 85731](https://bugzilla.mozilla.org/show_bug.cgi?id=85731)
+  See [bug 85731](https://bugs.webkit.org/show_bug.cgi?id=85731)
 
   * Add support for mlabeledtr element
-  See [bug 85732](https://bugzilla.mozilla.org/show_bug.cgi?id=85732)
+  See [bug 85732](https://bugs.webkit.org/show_bug.cgi?id=85732)
 
   * Add support for @href attribute in MathML
-  See [bug 85733](https://bugzilla.mozilla.org/show_bug.cgi?id=85733)
+  See [bug 85733](https://bugs.webkit.org/show_bug.cgi?id=85733)
 
   * Add support for the maction element
-  See [bug 85734](https://bugzilla.mozilla.org/show_bug.cgi?id=85734)
+  See [bug 85734](https://bugs.webkit.org/show_bug.cgi?id=85734)
 
   * Add support for @mathvariant attribute
-  See [bug 85735](https://bugzilla.mozilla.org/show_bug.cgi?id=85735)
+  See [bug 85735](https://bugs.webkit.org/show_bug.cgi?id=85735)
 
 ## Opera
 
