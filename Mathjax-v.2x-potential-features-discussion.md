@@ -84,6 +84,10 @@ Goals: designate which content goes where, simplify future maintenance
           * better for long-term stability of mathjax.org (the current setup creates unnecessary work when changing design at mathjax.org)
      * needed: create design to work on github
      * move frequently changing material like "Using MathJax in Web Platforms" and "The MathJax Community" into the wiki.
+* Identify current interactions/linking, e.g.
+     * Documentation references some www.mathjax.org pages
+     * check for old dev-wiki references
+     * MathJax Menu references www.mathjax.org Help Pages
 
 ### User Interface
 
