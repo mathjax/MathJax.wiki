@@ -130,6 +130,7 @@ See [[Browser Bugs]]
 
 * Should we have a formal submission process, review process, repository?
 * Should we have a macro repository like TeX packages (cf. texvc)? Do we want to offer some macros on the CDN?
+* Should we host user contributed configurations on the CDN? For example, sponsors might find it useful, but also other interesting configurations could be of general interest.
 
 ### PlugOUT (MathJax-into-y) and Helpers
 
