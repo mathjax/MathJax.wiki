@@ -73,6 +73,7 @@ Goals: designate which content goes where, simplify future maintenance
      * reduce amount of wordpress hacks -- create/use plugins to do the job
      * reduce amount of potentially outdated information (e.g., MathJax on the web, screencasts)
      * update outdated content (e.g. FAQ)
+     * Add examples from `/test` to the demos.
 * github-wiki
      * add more "in-between" content -- bridging mathjax.org and the documentation
      * Use its flexibility to keep content updated (e.g. MathJax on web) 
