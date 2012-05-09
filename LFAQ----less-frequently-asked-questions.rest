@@ -16,6 +16,12 @@ Yes, but MathJax performs much of its activity asynchronously so be sure to
 `synchronize your code with MathJax <http://www.mathjax.org/docs/2.0/synchronize.html>`_.
 See also `these examples <http://cdn.mathjax.org/mathjax/latest/test/examples.html>`_
 
+
+Can I access the MathML code generate by a formula programmatically through javascript?
+---------------------------------------------------------------------------------------
+
+Yes, `see this thread <https://groups.google.com/forum/#!msg/mathjax-users/unL8IjcrTto/DjHpH4BbPRcJ>`_ for an example, but again keep in mind that MathJax performs much its activity asynchronoulsy.
+
 I modified/created a formula using Javascript but it is not displayed correctly by MathJax. Why?
 ------------------------------------------------------------------------------------------------
 
@@ -54,4 +60,3 @@ How do I re-size text when the browser falls back to image fonts?
 ----------------------------------------------------------------------------
 
 See `this thread <http://groups.google.com/group/mathjax-users/browse_thread/thread/d80ae6ba62a9ae84/7197bb1868c4ae68>`_ but note that there are very few reasons why your browser might fall back to image fonts for rendering -- be sure to `check the FAQ <http://www.mathjax.org/resources/faqs/#image-fonts>`_
-
