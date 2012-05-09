@@ -17,7 +17,7 @@ Yes, but MathJax performs much of its activity asynchronously so be sure to
 See also `these examples <http://cdn.mathjax.org/mathjax/latest/test/examples.html>`_
 
 
-Can I access the MathML code generate by a formula programmatically through javascript?
+Can I access the MathML code generated from a formula in a programmatic way through javascript?
 ---------------------------------------------------------------------------------------
 
 Yes, `see this thread <https://groups.google.com/forum/#!msg/mathjax-users/unL8IjcrTto/DjHpH4BbPRcJ>`_ for an example, but again keep in mind that MathJax performs much its activity asynchronoulsy.
