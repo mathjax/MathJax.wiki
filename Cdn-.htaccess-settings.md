@@ -1,5 +1,5 @@
 ## This document is now archival. 
-This document has been succeeded by [[CDN access settings]]
+This document has been succeeded by [[Managing Rackspace Cloud Files & CDN]]
 
 Currently, we use these access settings for our origin server directories.
 
