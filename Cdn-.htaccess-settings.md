@@ -1,3 +1,5 @@
+## This document is now archival.
+
 Currently, we use these access settings for our origin server directories.
 
 ```
