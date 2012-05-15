@@ -1,4 +1,5 @@
-## This document is now archival.
+## This document is now archival. 
+This document has been succeeded by [[CDN access settings]]
 
 Currently, we use these access settings for our origin server directories.
 
