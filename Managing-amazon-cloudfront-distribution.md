@@ -1,4 +1,4 @@
-> This will become archival after the switch to Rackspace
+## This is now archival.
 
 ### Key Concepts
 
