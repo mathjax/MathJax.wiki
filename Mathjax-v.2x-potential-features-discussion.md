@@ -6,10 +6,7 @@
 
 ### Localization
 
-See [this discussion at mathjax-dev](https://groups.google.com/group/mathjax-users/browse_thread/thread/60d297302abd062d/91cb4ef911c97286?lnk=gst&q=internationalization#91cb4ef911c97286)
-* What requirements are there? What does e.g. Wikipedia need?
-* What are good models?
-
+See [[MathJax v2.x potential feature: localization]]
 
 ### Using MathJax as as Preprocessor
 
