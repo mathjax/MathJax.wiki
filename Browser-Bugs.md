@@ -70,6 +70,9 @@ in our issue tracker.
 
 * [MathML bugs](https://bugzilla.mozilla.org/show_bug.cgi?id=687809)
 
+  * Implement mspace with negative width
+  See [bug 717546](https://bugzilla.mozilla.org/show_bug.cgi?id=717546)
+
   * Support for the 'mathvariant' attribute
   See [bug 114365](https://bugzilla.mozilla.org/show_bug.cgi?id=114365)
 
