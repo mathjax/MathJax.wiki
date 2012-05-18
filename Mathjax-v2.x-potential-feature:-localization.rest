@@ -9,11 +9,15 @@ The gist: ...
 
 * What languages should we deliver out of the box
 * Who makes the translation?
+     * not enough strings to need professional translators
+     * no need for commercial translatio (xliss) 
 * Can we add translations without making a new release?
+     * Where can you find translations?
+     * Can you provide private translations?
+     * How do we encourage give translation back?
 * How does MathJax decide which language to use?
      * What happens when the required language is not available?
-
-
+     * 
 
 technical considerations
 ---------------------------------------
