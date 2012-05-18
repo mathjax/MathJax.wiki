@@ -19,8 +19,8 @@ The gist: ...
      * Do we force CDN users to give their translations back?
 * How does MathJax decide which language to use?
      * What happens when the required language is not available?
-     * 
 * Do we allow style changes in translations (cf. HTML snippets)?
+* How do we guarantee availability of international characters?
 
 
 technical considerations
