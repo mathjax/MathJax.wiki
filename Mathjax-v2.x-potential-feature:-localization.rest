@@ -14,7 +14,9 @@ The gist: ...
 * Can we add translations without making a new release?
      * Where can you find translations?
      * Can you provide private translations?
-     * How do we encourage give translation back?
+     * How do we encourage giving translation back?
+     * Do we allow alternative translations?
+     * Do we force CDN users to give their translations back?
 * How does MathJax decide which language to use?
      * What happens when the required language is not available?
      * 
