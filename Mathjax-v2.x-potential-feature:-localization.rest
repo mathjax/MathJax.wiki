@@ -1,6 +1,19 @@
 .. contents::
 
 
+
+Requirements
+--------------------------------------
+
+The gist: ...
+
+* What languages should we deliver out of the box
+* Who makes the translation?
+
+
+
+
+
 technical considerations
 ---------------------------------------
 
