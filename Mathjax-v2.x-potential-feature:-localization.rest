@@ -5,7 +5,7 @@
 Requirements
 --------------------------------------
 
-The gist: ...
+The gist: ... 
 
 * What languages should we deliver out of the box
 * Who makes the translation?
@@ -15,11 +15,13 @@ The gist: ...
      * Where can you find translations?
      * Can you provide private translations?
      * How do we encourage giving translation back?
-     * Do we allow alternative translations?
+     * Do we allow alternative or additional translations? (say, redirect to tech support)
      * Do we force CDN users to give their translations back?
 * How does MathJax decide which language to use?
      * What happens when the required language is not available?
      * 
+* Do we allow style changes in translations (cf. HTML snippets)?
+
 
 technical considerations
 ---------------------------------------
