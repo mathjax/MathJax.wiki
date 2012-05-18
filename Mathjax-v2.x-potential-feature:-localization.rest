@@ -10,8 +10,8 @@ The gist: ...
 * What languages should we deliver out of the box
 * Who makes the translation?
 * Can we add translations without making a new release?
-* How does MathJax know which language to use?
-
+* How does MathJax decide which language to use?
+     * What happens when the required language is not available?
 
 
 
