@@ -21,7 +21,7 @@ Note that we are using our tracker for three distinct purposes:
     * Testcase Wanted: a reduced testcase demonstrating the issue is expected.
     * Unit Test Wanted: a reduced testcase is available but we want to convert it into an automated test.
     * In Testsuite: an automated test has been written and is integrated in the testsuite.
-
+    * Do Not Write Automated Test: the issue won’t be tested automatically because it is hard to write a test.
 
 ### Bug Report Processing
 
