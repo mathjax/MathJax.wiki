@@ -14,7 +14,7 @@
   * Add tests for [MathJax issues](https://github.com/mathjax/MathJax/issues?sort=updated&labels=QA+-+Unit+Test+Wanted&state=open).
   * Add tests for still uncovered features.
 * Keep documentation up-to-date:
-  * MathJax developement wiki.
+  * MathJax development wiki.
   * [MathJax-test documentation](http://devel.mathjax.org/testing/web/docs/html/index.html).
   * [Doxygen documentation](http://devel.mathjax.org/testing/web/docs/doxygen/index.html).
 * Oversee browser support evolution:
