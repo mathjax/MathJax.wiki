@@ -2,6 +2,8 @@
 
 ## General goals and regular tasks
 
+* Executing automated tests regularly with various combinations of operating systems, browsers, fonts and output modes (currently 40 combinations) and ensure that MathJax is bug-free.
+
 * Improve the testing framework:
   * Improve QA interface to make test execution and failure verification the
   easiest possible.
