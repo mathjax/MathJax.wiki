@@ -98,3 +98,8 @@ Can I get mouse clicks from rendered MathJax?
 -------------------------------------------------------------
 
 See `this thread <https://groups.google.com/d/msg/mathjax-users/-8FaQfp5Dz8/VX83KTSu-1kJ>'_ for further reading material.
+
+How can I disable MathZoom.js and MathMenu.js?
+-------------------------------------------------------
+
+See `this thread <https://groups.google.com/d/topic/mathjax-users/_HCDxJbCFjc/discussion>`_ -- but this won't improve rendering speed.
