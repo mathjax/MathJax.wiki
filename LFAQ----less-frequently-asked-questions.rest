@@ -70,7 +70,7 @@ See `this thread <https://groups.google.com/forum/#!topic/mathjax-users/_UMt3C7T
 Can MathJax use [enter your favorite font] to render mathematics?
 --------------------------------------------------------------------------
 
-MathJax currently only supports STIX and our own webfonts (which are based on TeX Computer Modern and AMS fonts). For the technical reasons, see `this thread <https://groups.google.com/d/msg/mathjax-users/XVrMF_S44UE/wmm5_gil8BwJ>`_. For unsupported hacks, see `this thread <https://groups.google.com/forum/#!topic/mathjax-users/PjcC7lqbNGs/discussion>`_.
+MathJax currently only supports STIX and our own webfonts (which are based on TeX Computer Modern and AMS fonts). For the technical reasons, see `this thread <https://groups.google.com/d/msg/mathjax-users/XVrMF_S44UE/wmm5_gil8BwJ>`_. For unsupported hacks, see `this thread <https://groups.google.com/forum/#!topic/mathjax-users/PjcC7lqbNGs/discussion>`_, and even more information at `this tread <https://groups.google.com/d/topic/mathjax-users/LsC-31yuDpg/discussion>`_.
 
 How do I print a page after MathJax rendering is complete?
 ------------------------------------------------------------------------------
@@ -89,7 +89,12 @@ From `this thread <https://groups.google.com/d/msg/mathjax-users/_vTqHlpRED8/Vug
 You should probably switch to SVG rendering on your print-page (see the discussion on the thread).
 
 
-Why doesn't a TeX command like `\. {a}` work in MathJax? How do I enter international symbols?
+Why doesn't a TeX command like ``\. {a}`` work in MathJax? How do I enter international symbols?
 -------------------------------------------------------------------------------------------------
 
 MathJax only strives to implement math-mode macros of TeX, not text-mode. But see `this thread <https://groups.google.com/d/topic/mathjax-users/Pzq6Sf69IDI/discussion>`_ for more information
+
+Can I get mouse clicks from rendered MathJax?
+-------------------------------------------------------------
+
+See `this thread <https://groups.google.com/d/msg/mathjax-users/-8FaQfp5Dz8/VX83KTSu-1kJ>'_ for further reading material.
