@@ -108,3 +108,8 @@ How can I disable MathZoom.js and MathMenu.js?
 -------------------------------------------------------
 
 See `this thread <https://groups.google.com/d/topic/mathjax-users/_HCDxJbCFjc/discussion>`_ -- but this won't improve rendering speed.
+
+Why is MathJax waiting 15 seconds before rendering my site?
+-------------------------------------------------------------- 
+
+MathJax waits 15 seconds for resources to load. Often this is caused by an error in custom configurations, see `this thread <https://groups.google.com/d/topic/mathjax-users/LFXTIz4RmvA/discussion>`_.
