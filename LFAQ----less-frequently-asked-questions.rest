@@ -60,3 +60,10 @@ How do I re-size text when the browser falls back to image fonts?
 ----------------------------------------------------------------------------
 
 See `this thread <http://groups.google.com/group/mathjax-users/browse_thread/thread/d80ae6ba62a9ae84/7197bb1868c4ae68>`_ but note that there are very few reasons why your browser might fall back to image fonts for rendering -- be sure to `check the FAQ <http://www.mathjax.org/resources/faqs/#image-fonts>`_
+
+
+Can I embed equations in SVG and have them rendered by MathJax?
+----------------------------------------------------------------------------
+
+See 'this thread <https://groups.google.com/forum/#!topic/mathjax-users/_UMt3C7TIpQ/discussion>'_ for an example that works in Firefox, Safari and Chrome.
+
