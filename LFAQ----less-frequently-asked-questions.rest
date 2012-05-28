@@ -65,5 +65,11 @@ See `this thread <http://groups.google.com/group/mathjax-users/browse_thread/thr
 Can I embed equations in SVG and have them rendered by MathJax?
 ----------------------------------------------------------------------------
 
-See 'this thread <https://groups.google.com/forum/#!topic/mathjax-users/_UMt3C7TIpQ/discussion>'_ for an example that works in Firefox, Safari and Chrome.
+See `this thread <https://groups.google.com/forum/#!topic/mathjax-users/_UMt3C7TIpQ/discussion>`_ for an example that works in Firefox, Safari and Chrome.
+
+Can MathJax use [enter your favorite font] to render mathematics?
+--------------------------------------------------------------------------
+
+MathJax currently only supports STIX and our own webfonts (which are based on TeX Computer Modern and AMS fonts). For the technical reasons, see `this thread <https://groups.google.com/d/msg/mathjax-users/XVrMF_S44UE/wmm5_gil8BwJ>`_. For unsupported hacks, see `this thread <https://groups.google.com/forum/#!topic/mathjax-users/PjcC7lqbNGs/discussion>`_.
+
 
