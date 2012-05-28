@@ -7,6 +7,10 @@ The `MathJax User Group <http://groups.google.com/group/mathjax-users/>`_ is the
 
 On this page we collect some of useful threads from the Mathjax User Group.
 
+**WARNING** Use at your own risk!
+
+Some (but not all) solutions below involve hacks and use undocumented features of MathJax. We give no guarantee that such hacks will work in future versions of MathJax. If you're uncertain about this, ask us on the User Group.
+
 .. contents::
 
 Can I use MathJax with my Javascript program?
