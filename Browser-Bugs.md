@@ -209,3 +209,6 @@ in our issue tracker.
 
 * <del>&amp;lang; and &amp;rang; are not mapped to the right unicode characters.
   Bug report ID is DSK-343994.</del>
+
+* Make foreignObject support HTML and MathML
+    Bug report ID is DSK-365197.
