@@ -135,6 +135,9 @@ in our issue tracker.
 
 [MathJax Tracking Bug](https://bugs.webkit.org/show_bug.cgi?id=84012)
 
+* Make foreignObject support HTML and MathML
+  See [bug 88188](https://bugs.webkit.org/show_bug.cgi?id=88188)
+
 * <del>Safari/Chrome: &notinE; and &notindot; are not supported.
   See [bug 62187](https://bugs.webkit.org/show_bug.cgi?id=62187) and
   [bug 43949](https://bugs.webkit.org/show_bug.cgi?id=43949#c39).</del> Fixed in the latest release of Chrome. Should probably come soon in Safari.
