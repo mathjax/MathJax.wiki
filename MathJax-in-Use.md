@@ -131,6 +131,7 @@ If your website or application uses MathJax, and you would like to be added, ple
 </ul>
 * [Qute](https://github.com/fbreuer/qute-html5), text editor with live-preview for Markdown and MathJax.
 <strong>Instructions &amp; "How to"</strong>
+
 <ul>
 	<li><a href="http://checkmyworking.com/2012/01/how-to-get-beautifully-typeset-maths-on-your-blog/">Tutorial for using MathJax on almost all blogging platforms (Jan 2012)</a> by Christian Perfect.</li>
 	<li><a href="http://noamross.net/blog/2012/4/4/math-in-rss-feeds.html">Using the Jekyll to generate fallback images in RSS</a> and use MathJax in html.</li>
