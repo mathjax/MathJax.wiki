@@ -5,19 +5,6 @@ This is only a small fraction of all the websites and platforms using MathJax. I
 If your website or application uses MathJax, and you would like to be added, please <a href="http://www.mathjax.org/contact/">contact us</a>.
 
 
-<h3>Featured sites</h3>
-<ul>
-	<li><a href="http://www.khanacademy.org/">The Khan Academy</a> (<a href="http://www.khanacademy.org/exercises?exid=expressions_with_unknown_variables_2">example</a>), a popular website offering videos and exercises for math e-learning</li>
-	<li><a href="http://www.lecture-notes.co.uk/">Lecture Notes | Notes on Physics</a> (<a href="http://www.lecture-notes.co.uk/susskind/classical-mechanics/lecture-2/euler-lagrange-equations/">example</a>), lecture notes to accompany two sets of video lectures given by renowned physicists, Professor Leonard Susskind and Professor Walter Lewin</li>
-	<li><a href="http://openstudy.com/">OpenStudy OCW Scholar</a> (<a href="http://bit.ly/hYnLBe">example</a>), discussion platform for MIT OpenCourseWare</li>
-	<li><a href="http://www.articleofthefuture.com/S0020025510002756-2/">Elsevier's Article of the Future</a>, prototypes for the next generation of online scholarly articles</li>
-	<li><a href="http://stackexchange.com/">Stack Exchange</a> (<a href="http://math.stackexchange.com/questions/22954/proving-that-xy-x-y-being-x-and-y-two-strings">example</a>), a popular Q&amp;A platform from the makers of StackOverflow</li>
-	<li><a href="http://www.ams.org/mathscinet/">MathSciNet</a>, a database of mathematical reviews from the American Mathematical Society (AMS)</li>
-	<li><a href="http://cdsweb.cern.ch">CERN document server</a> (<a href="http://cdsweb.cern.ch/record/1330928">example</a>), collecting scientific documentation for the largest particle physics laboratory in the world</li>
-	<li><a href="http://mathdl.maa.org/mathDL/">MathDL</a> (<a href="http://mathdl.maa.org/images/upload_library/23/stemkoski/knots/page3.html">example</a>), the Mathematical Sciences Digital Library of the Mathematical Association of America (MAA)</li>
-	<li><a href="http://cnx.org/">Connexions</a> (<a href="http://cnx.org/content/m36168/latest/">example</a>), one of the leading repositories of open educational resources</li>
-	<li><a href="http://www.mathics.net">Mathics</a>, an online computer algebra system using MathJax</li>
-</ul>
 <h3>Gallery of selected sites</h3>
 <strong>Scholarly communication</strong>
 <ul>
@@ -33,6 +20,8 @@ If your website or application uses MathJax, and you would like to be added, ple
 	<li><a href="http://www.scholarpedia.org">Scholarpedia</a></li>
 </ul>
 <strong>Academia</strong>
+* [Lecture Notes | Notes on Physcis]("http://www.lecture-notes.co.uk/) ([example]("http://www.lecture-notes.co.uk/susskind/classical-mechanics/lecture-2/euler-lagrange-equations/)), , lecture notes to accompany two sets of video lectures given by renowned physicists, Professor Leonard Susskind and Professor Walter Lewin.
+
 <ul>
 	<li><a href="http://www.math.uah.edu/stat/">Virtual Laboratories in Probability and Statistics</a> (University of Alabama in Huntsville)</li>
 	<li><a href="http://mathsci.kaist.ac.kr/">KAIST</a> (Department of Mathematical Sciences, South Korea)</li>
@@ -43,8 +32,9 @@ If your website or application uses MathJax, and you would like to be added, ple
 	<li><a href="http://math-notes.me/courses/">Mathnotes.me</a> Stanford course pages by Pierre Garapon.</li>
 </ul>
 <strong>Q&amp;A, Forums, Wiki's</strong>
+
+* [math.stackexchange](http://math.stackexchange.com/) ([example](http://math.stackexchange.com/questions/22954/proving-that-xy-x-y-being-x-and-y-two-strings)), a popular Q&A platform from the makers of StackOverflow.
 <ul>
-	<li><a href="http://stackexchange.com/">Stack Exchange</a></li>
 	<li><a href="http://mathoverflow.net/">Math Overflow</a></li>
 	<li><a href="http://www.proofwiki.org/">ProofWiki</a></li>
 	<li><a href="http://traditio.ru/">Traditio.ru</a> (in Russian)</li>
