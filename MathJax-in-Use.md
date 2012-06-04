@@ -129,6 +129,7 @@ If your website or application uses MathJax, and you would like to be added, ple
 	<li><a href="http://checkmyworking.com/2012/04/slides-about-the-princess-on-a-castle-puzzle/">MathJax combined with deck.js</a> (slide show / presentation software)</li>
 	<li><a href="https://rubyforge.org/projects/kramdown">kramdown</a> a markdown parser in ruby with MathJax support</li>
 </ul>
+* [Qute](https://github.com/fbreuer/qute-html5), text editor with live-preview for Markdown and MathJax.
 <strong>Instructions &amp; "How to"</strong>
 <ul>
 	<li><a href="http://checkmyworking.com/2012/01/how-to-get-beautifully-typeset-maths-on-your-blog/">Tutorial for using MathJax on almost all blogging platforms (Jan 2012)</a> by Christian Perfect.</li>
