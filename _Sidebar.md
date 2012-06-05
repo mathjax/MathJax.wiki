@@ -18,3 +18,4 @@
         * [[Configuration Options]]
         * [[Documentation generation guide]]
         * [[Testing]]
+* [[MathJax web presence]]
