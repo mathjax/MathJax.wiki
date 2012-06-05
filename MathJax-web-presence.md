@@ -11,3 +11,4 @@ We want to keep MathJax present on the net in various ways.
      * [MathJax Development Group](https://groups.google.com/group/mathjax-dev)
 * [@MathJax on twitter](http://twitter.com/mathjax) 
 * [MathJax community on LinkedIn](http://www.linkedin.com/groups/MathJax-Community-3772588)
+* [MathJax facebook page](http://www.facebook.com/mathjax)
