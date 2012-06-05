@@ -142,3 +142,11 @@ If your website or application uses MathJax, and you would like to be added, ple
 	<li><a href="http://www.russet.org.uk/blog/2010/08/latex-to-wordpress/">Posting to WordPress from LaTeX, using MathJax</a></li>
 	<li><a href="http://www.opengamma.com/blog/2012/04/12/converting-javadocs-from-latexlet-to-mathjax">Converting Javadocs from LaTeXlet to MathJax</a></li>
 </ul>
+
+
+
+**ePUB reading systems**
+
+* We've helped [Readium](http://readium.org), the IDPF's reference implementation for ePUB3 to [use MathJax](http://www.mathjax.org/2012/03/20/news/readium-adds-mathml-support-via-mathjax/) for MathML support.
+* [Evolu-Group Eqate](http://www.evolu-group.com/solution.html) an iOS ePUB reading system.
+* [Azardi Online](http://azardi.infogridpacific.com/azardi-online.html), a web-based ePUB3 reading system [uses MathJax](http://azardi.infogridpacific.com/).
