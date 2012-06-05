@@ -43,6 +43,8 @@ If your website or application uses MathJax, and you would like to be added, ple
 	<li><a href="http://github.com/github/gollum">Gollum</a> (the GitHub wiki system)</li>
 	<li><a href="http://www.sklogwiki.org">SklogWiki</a> (thermodynamics and statistical mechanics)</li>
 </ul>
+* [Group Study / Calculus](http://www.group-study.net/index.html) ([example](http://read.electricbook.net/page/index/license/1)), an "interactive textbook".
+
 <strong>Blogs &amp; personal websites</strong>
 <ul>
 	<li><a href="http://weblog.sinteur.com/">The Daily Irrelevant</a></li>
