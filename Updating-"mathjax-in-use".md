@@ -1,4 +1,4 @@
-The [MathJax in Use](http://www.mathjax.org/community/mathjax-in-use/) page on mathjax.org leads to several pages on mathjax.org. 
+The [MathJax in Use page on mathjax.org](http://www.mathjax.org/community/mathjax-in-use/) leads to several pages on mathjax.org. 
 
 There is page corresponding to all of them (and more) on this wiki at [[MathJax in Use]] which **should** reflect at least all links from those pages on mathjax.org.
 
