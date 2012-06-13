@@ -5,9 +5,9 @@
 Requirements
 --------------------------------------
 
-MathJax currently uses a number of English language strings in its UI, namely the MathJax Menu and the various messages (processing, error etc). To support global use of MathJax, we plant to implement a full localization that allows MathJax users to flexibly decide on the locale and allows translators to contribute easily and efficiently.
+MathJax currently uses a number of English language strings in its UI, namely the MathJax Menu and the various messages (processing, error etc). To support global use of MathJax, we plan to implement a full localization of the UI that allows MathJax users to flexibly decide on the locale and allows translators to contribute easily and efficiently.
 
-* What languages should we deliver out of the box?
+* **What languages should we deliver out of the box?**
 * Who makes the translation?
      * not enough strings to need professional translators
      * no need for commercial translation (xliss) 
@@ -24,9 +24,9 @@ MathJax currently uses a number of English language strings in its UI, namely th
      * Can MathJax automatically decide the language?
      * Can other software communicate preferences to MathJax (e.g., AT software, dynamic l11n code)?    
      * What happens when the required language is not available?
-* Do we allow style changes in translations (cf. HTML snippets)? (different language, different need)
-* How do we guarantee availability of international characters?
-
+* **Do we allow style changes in translations (cf. HTML snippets)? (different language, different need)**
+* **How do we guarantee availability of international characters?**
+* **How should MathJax-extensions be localized?**
 
 technical considerations
 ---------------------------------------
