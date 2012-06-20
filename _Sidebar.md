@@ -18,4 +18,7 @@
         * [[Configuration Options]]
         * [[Documentation generation guide]]
         * [[Testing]]
+            * [[Platforms supported]]
+            * [[Amazon EC2]]
+            * [[DSI test machine]]
 * [[MathJax web presence]]
