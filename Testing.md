@@ -36,8 +36,8 @@
   * support for Konqueror with Webdriver?
 * Ensure that the tests work correctly on all platforms or at least have known
   failures annotated. **In Progress**
-* Moving the MathJax testing framework into the cloud.
-* Review the MathJax 2.0 doc and add missing tests.
+* Moving the MathJax testing framework into the cloud. **In Progress**
+* Review the MathJax 2.0 doc and add missing tests. **In Progress**
 * Add test for MathJax extensions.
 * Make test comparison less strict (fuzzy reftests, avoid rounding issues etc)
 * Find a way to improve simulation of user interaction via Selenium 2's "native
