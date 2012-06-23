@@ -13,6 +13,7 @@
 ### At mathjax.org
 
 1. The download page should be updated to point to the new release.
+3. Update the documentation.
 2. A news announcement for the release is posted.  The post should
     * Describe what is new
     * Point to the release
