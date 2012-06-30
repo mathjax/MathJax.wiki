@@ -136,7 +136,7 @@ in our issue tracker.
 [MathJax Tracking Bug](https://bugs.webkit.org/show_bug.cgi?id=84012)
 
 * STIX fonts do not work with Opera and Safari.
-  See [issues 265](https://github.com/mathjax/MathJax/issues/265).
+  See [issue 265](https://github.com/mathjax/MathJax/issues/265).
 
 * Bad alignment in table cells with "vertical-align: top"
   See [bug 90335](https://bugs.webkit.org/show_bug.cgi?id=90335) and [issue 253](https://github.com/mathjax/MathJax/issues/253)
@@ -211,7 +211,7 @@ in our issue tracker.
 ## Opera
 
 * <del>On Opera the MathMenu triggering region only partially covers the math
-  See [issues 48](https://github.com/mathjax/MathJax/issues/48).</del>
+  See [issue 48](https://github.com/mathjax/MathJax/issues/48).</del>
 
 * <del>&amp;lang; and &amp;rang; are not mapped to the right unicode characters.
   Bug report ID is DSK-343994.</del>
@@ -220,4 +220,4 @@ in our issue tracker.
     Bug report ID is DSK-365197.
 
 * STIX fonts do not work with Opera and Safari.
-  See [issues 265](https://github.com/mathjax/MathJax/issues/265).
+  See [issue 265](https://github.com/mathjax/MathJax/issues/265).
