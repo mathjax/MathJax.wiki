@@ -135,6 +135,9 @@ in our issue tracker.
 
 [MathJax Tracking Bug](https://bugs.webkit.org/show_bug.cgi?id=84012)
 
+* Bad alignment in table cells with "vertical-align: top"
+  See [bug 90335](https://bugs.webkit.org/show_bug.cgi?id=90335) and [issue 253](https://github.com/mathjax/MathJax/issues/253)
+
 * Make foreignObject support HTML and MathML
   See [bug 88188](https://bugs.webkit.org/show_bug.cgi?id=88188)
 
