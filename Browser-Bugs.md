@@ -176,7 +176,7 @@ in our issue tracker.
   MathML support in Webkit is still experimental and incomplete. Below are some bugs or missing features
   that may prevent people from using its native MathML support.
 
-  * Multi-character and some Unicode <mi>s italic in WebKit but not Firefox
+  * Multi-character and some Unicode &lt;mi&gt;s italic in WebKit but not Firefox
   See [bug 44208](https://bugs.webkit.org/show_bug.cgi?id=44208)
 
   * msub/msup do not stretch operators
