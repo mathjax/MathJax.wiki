@@ -1,10 +1,7 @@
-The [MathJax in Use page on mathjax.org](http://www.mathjax.org/community/mathjax-in-use/) leads to several pages on mathjax.org. It should be edited to give a concise introduction to the various ways people are using MathJax.
+The [MathJax in Use page on mathjax.org](http://www.mathjax.org/community/mathjax-in-use/) leads to several pages on mathjax.org. It has recently been edited to give a concise introduction to the various ways people are using MathJax.
 
-There is page on this wiki at [[MathJax in Use]] which corresponds to all of them. 
+There was page on this wiki at [[MathJax in Use]] which corresponded to all of them -- it's been transferred back to mathjax.org and can be found [here](http://www.mathjax.org/community/mathjax-in-use/mathjax-in-use-the-complete-list/). 
 
-1. The wiki page  **should always** include all links from the mathjax.org-pages. 
-2. The wiki page can contain **more** links than the pages at mathjax.org because it need not be as concise.
+When updating one of the pages on MathJax.org make sure to update the extended-list page as well.
 
-When updating one of the pages on MathJax.org make sure to update the wiki page as well.
-
-**tl;dr** the wiki page can be a bit wilder -- collect everything that looks interesting -- but keep the mathjax.org-pages small.
+**tl;dr** the extended page can be a bit wilder -- collect everything that looks interesting -- but keep the other pages small so that people aren't overwhelmed.
