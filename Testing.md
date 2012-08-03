@@ -9,7 +9,7 @@
   easiest possible.
   * Use the latest version of Selenium and support more platforms. See
   [[Platforms Supported]].
-  * Maintain our test infrastructure. See [[DSI-test-machine]].
+  * Maintain our test infrastructure. See [[Amazon-EC2]] and [[DSI-test-machine]].
 * Maintain the test suite:
   * Ensure that tests work on all platforms and that new releases of browsers
   or MathJax do not make them break.
