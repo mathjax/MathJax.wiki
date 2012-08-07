@@ -73,7 +73,7 @@
 * Control the Amazon EC2 instances. See "Remote Access".
 
 * Start the Selenium servers
-  * Linux: From a separate screen window, execute "~/seleniumServer.sh"
+  * Linux: From a separate screen window, execute "~/seleniumServer.sh" (must this be done from the GUI?)
   * Windows: Open "Windows PowerShell" and execute ".\seleniumServer.bat"
   * If you have any problem to interrupt Selenium instances you may stop the server and run it again.
 
