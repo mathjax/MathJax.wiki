@@ -131,6 +131,9 @@ in our issue tracker.
   MathJax workaround: attach a "style" attribute to the mtable element.
   See [issue 214](https://github.com/mathjax/MathJax/issues/214)
 
+ * Primes and other "pre-scripted" glyphs require special treatment when used within msup
+   [bug 442637](https://bugzilla.mozilla.org/show_bug.cgi?id=442637)
+
 ## Webkit
 
 [MathJax Tracking Bug](https://bugs.webkit.org/show_bug.cgi?id=84012)
