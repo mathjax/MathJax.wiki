@@ -106,7 +106,7 @@ IPs so that we won't be charged anymore. See "Stopping the Testing Framework".
   * Click on Images => AMIs. Right click on an instance (Linux or Windows) and select "Launch Instance"
   * Choose an Instance Type, select VPC and Continue. Suggestion: use "High-CPU On-Demand Instances" for intensive testing. "Standard On-Demand Instances" may be fine otherwise.
   * Enter a private IP address for your instance, and Continue. The framework is configured to assume that IPs from 10.0.0.30 to 10.0.0.34 correspond to Linux machines while IPs from 10.0.0.40 to 10.0.0.44 correspond to Windows machines. Also the main machine (with the test suite, MathJax branches and Task Controller) is assumed to be 10.0.0.30.
-  * Skip the next screen.
+  * Skip the two next screens (Storage Device Configuration, Custom Tags).
   * Choose the mathjaxtest Key Pairs and Continue.
   * Choose the mathjaxtest Security Groups and Continue.
   * Launch the instance.
