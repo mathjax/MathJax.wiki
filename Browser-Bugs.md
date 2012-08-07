@@ -135,6 +135,10 @@ in our issue tracker.
 
 [MathJax Tracking Bug](https://bugs.webkit.org/show_bug.cgi?id=84012)
 
+* Output in scaled foreignObject inside SVG in WebKit doesn't display
+  See [issue 279](https://github.com/mathjax/MathJax/issues/279) and
+  [bug 93358](https://bugs.webkit.org/show_bug.cgi?id=93358).
+
 * STIX fonts do not work with Opera and Safari.
   See [issue 265](https://github.com/mathjax/MathJax/issues/265) and
   [bug 90337](https://bugs.webkit.org/show_bug.cgi?id=90337).
