@@ -169,7 +169,7 @@ IPs so that we won't be charged anymore. See "Stopping the Testing Framework".
   * Right Click on an instance and select terminate.
   * Check "Release Elastic IPs", Yes Terminate
 
-Organization of test execution
+## Organization of test execution
 
 In this section, we find a way to optimize the test execution on EC2. We would like to test the four main rendering engines (Gecko, Presto, Webkit, Trident) and their supported output modes (HTML-CSS+STIX, HTML-CSS+TeX, SVG). For Internet Explorer, we also have 4 document compatibily modes to test. This gives 3+2+3+9=17 tasks to execute:
 
