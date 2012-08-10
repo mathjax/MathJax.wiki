@@ -1,5 +1,3 @@
-> The testing framework is being experimented on Amazon EC2. A more complete documentation will be available when the installation is done.
-
 # Amazon EC2
 
 ## Pricing
@@ -78,7 +76,7 @@
   * If you have any problem to interrupt Selenium instances you may stop the server and run it again.
 
 * Use the QA Web Interface to create and run tasks. See 
-http://devel.mathjax.org/testing/web/docs/html/qa-web-interface.html for details. TODO: give more explanation here?
+http://devel.mathjax.org/testing/web/docs/html/qa-web-interface.html for details. See "Organization of test execution" for a discussion about how to organize test. If you use the suggested configuration "Running Linux Standard On-Demand Instances and 2 Windows High-CPU On-Demand Instances", you can easily create the tasks using the fillTaskList.sh script. To avoid the task handler overload, the configuration sets one task per machine.
 
 * Save the test results. Terminate the Amazon EC2 instances and release elastic
 IPs so that we won't be charged anymore. See "Stopping the Testing Framework".
