@@ -208,3 +208,6 @@ Combinations experimented:
   Linux (5 tasks): Firefox, Opera
   Windows1 (6 tasks): {Quirks, IE7, IE8, IE9}×{HTML-CSS+STIX}, {Chrome}×{HTML-CSS+STIX, HTML-CSS+TeX}
   Windows2 (6 tasks): {Quirks, IE7, IE8, IE9}×{HTML-CSS+TeX},  {IE9,Chrome}×{SVG}
+  This seems to work well, except that the execution of Internet Explorer tests are still too slow.
+- 1 Windows High-CPU Extra Large On-Demand Instance?
+  19 tasks: Firefox (3), Opera (2), IE (9), Chrome (3), Safari (2)
