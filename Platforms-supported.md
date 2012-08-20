@@ -28,7 +28,7 @@ For details, see [http://code.google.com/p/selenium/wiki/FirefoxDriver](http://c
 
 ## Opera
 
-Automated testing works with Opera on Linux, Windows and Mac using Webdriver. It is one of the fastest driver, one of the most convenient to use and requires no specific configurations or workarounds.
+Automated testing works with Opera on Linux, Windows and Mac using Webdriver. It is one of the fastest driver, one of the most convenient to use and requires no specific configurations or workarounds. One of the issue I noticed: when you run several testing instances on the same machine, the Opera instances may become unresponsive and stop.
 
 Note that MathJax support for STIX fonts is disabled for that browser, so you
 can only use TeX fonts.
