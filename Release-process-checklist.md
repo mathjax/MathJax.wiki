@@ -24,4 +24,4 @@ Note: with switch to readthedocs, updating the documentation is automatic.
 ### For the community
 
 * Announcement should be posted to the User Groups at mathjax-dev and mathjax-users
-* The new post should be Tweeted and announced on Facebook
+* The new post should be announced on [[social media channels]].
