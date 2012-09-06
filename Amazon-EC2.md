@@ -29,7 +29,7 @@
     * SSH: allow connection to the Linux machine
     * RDP: allow connection to the Windows machine
     * The VNC port is disallowed. Use VNC over a SSH session for better security.
-    * The Windows machine also has its own security configuration in addition to the above setting. In particular, "10.0.0.30" is in the list of Internet Explorer trusted sites and the Windows Firewall has specific rules to accept connection from the task handler.
+    * The Windows machine also has its own security configuration in addition to the above setting. In particular, there are some addresses in the list Internet Explorer trusted/local sites and the Windows Firewall has specific rules to accept connection from the task handler.
 
   * Key Pairs
    * mathjaxtest: key to use for remote access (SSH and RDP)
