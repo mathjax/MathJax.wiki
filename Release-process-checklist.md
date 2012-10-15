@@ -9,7 +9,8 @@
 ### At CDN
 
 1. Upload the new version to the CDN
-2. Update all older releases of the version (i.e., update beta with release, update beta, release with latest etc) 
+1. Set the custom headers for the fonts (see [[Managing Rackspace Cloud Files & CDN]])
+2. Update all older releases of the version (i.e., update beta with release, update beta, release with latest etc).
 
 ### At mathjax.org
 
