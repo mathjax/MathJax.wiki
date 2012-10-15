@@ -1,1 +1,1 @@
-[[MathJax v.2x potential features discussion]]
+[[Mathjax v2.x potential features discussion]]
