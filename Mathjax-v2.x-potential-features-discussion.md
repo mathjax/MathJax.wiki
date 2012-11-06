@@ -59,7 +59,7 @@ Create a test environment for authors to test their content.
     * For the record: some problems remain: texvc follows TeX when it comes to braces (e.g. \sqrt without braces), texvc offers euro symbol, conversion of some predefined XML entities like &amp;amp; &amp;gt; &amp;lt; (maybe &amp;apos; and &amp;quot; too?).
 * implement \thickfracwithdelims (AMS suggestion)
     * **solved**
-* offer instiki syntax as input -> **not a priority** (instiki never exposes its TeX syntax but converts to MathML)
+* offer instiki syntax as input -> **not a priority** (instiki never exposes its TeX syntax but converts to MathML). fred: actually instiki just uses itex2MML and I think has an option to use blahtex. Both tools are open source so the syntax is known.
 
 ### Web-presence re-organisation
 
