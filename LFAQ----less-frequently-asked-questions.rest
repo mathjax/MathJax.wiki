@@ -117,3 +117,8 @@ Why is MathJax waiting 15 seconds before rendering my site?
 -------------------------------------------------------------- 
 
 MathJax waits 15 seconds for resources to load. Often this is caused by an error in custom configurations, see `this thread <https://groups.google.com/d/topic/mathjax-users/LFXTIz4RmvA/discussion>`_.
+
+How do I shrinking MathJax for "local" installation?
+-------------------------------------------------------
+
+See [[Shrinking-MathJax-for-"local"-installation]].
