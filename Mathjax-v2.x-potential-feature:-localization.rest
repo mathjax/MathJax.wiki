@@ -7,26 +7,30 @@ Requirements
 
 MathJax currently uses a number of English language strings in its UI, namely the MathJax Menu and the various messages (processing, error etc). To support global use of MathJax, we plan to implement a full localization of the UI that allows MathJax users to flexibly decide on the locale and allows translators to contribute easily and efficiently.
 
-* **What languages should we deliver out of the box?**
-* Who makes the translation?
-     * not enough strings to need professional translators
-     * no need for commercial translation (xliss) 
-     * how do we communicate to translators what needs to be translate?
-* Can we add translations without making a new release?
-     * Where can you find translations?
-     * Can you provide private translations?
-     * How do we encourage giving translation back?
-     * Do we allow alternative or additional translations? (say, redirect to tech support)
-     * Do we force CDN users to give their translations back?
+The implementation should answer the following questions.
+
 * How does MathJax decide which language to use?
      * How much control should the author have?
      * How much control should the visitor have?
      * Can MathJax automatically decide the language?
      * Can other software communicate preferences to MathJax (e.g., AT software, dynamic l11n code)?    
      * What happens when the required language is not available?
-* **Do we allow style changes in translations (cf. HTML snippets)? (different language, different need)**
 * **How do we guarantee availability of international characters?**
-* **How should MathJax-extensions be localized?**
+     * How do we deal with non-roman languages?
+     * How do we deal with non-Arabic numerals?
+     * How do we deal with vertical writing?
+* Who makes the translation?
+     * Do we have enough complexity to need professional translations?
+     * how do we communicate to translators what needs to be translate?
+* **What languages should we deliver out of the box?**
+* **How should MathJax extensions be localized?**
+* Can we add translations without making a new release?
+     * Where can you find translations?
+     * Can you provide private translations?
+     * How do we encourage giving translation back?
+     * Do we allow alternative or additional translations? (say, redirect to tech support)
+     * Do we force CDN users to give their translations back?
+* **Do we allow style changes in translations (cf. HTML snippets)? (different language, different need)**
 
 technical considerations
 ---------------------------------------
