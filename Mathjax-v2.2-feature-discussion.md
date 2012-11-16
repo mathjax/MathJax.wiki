@@ -23,5 +23,6 @@ Missing features (from [the documentation](http://docs.mathjax.org/en/latest/mat
 * annotation-xml (to include non-mathml content, e.g., svg , (in particular in epub?))
 * complete table attributes (e.g., columnspan and rowspan)
 
+Other topics
 * Improve line-breaking
-* Investigate Davide Carlisle's Content to Presentation javascript solution.
+* Investigate Davide Carlisle's Content to Presentation xslt/javascript solution.
