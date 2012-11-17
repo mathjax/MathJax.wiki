@@ -1,3 +1,5 @@
+This page collects features that came out of a number of discussions on the mailing lists.
+
 ### Accessibility
 
 * Improve support for screen readers
@@ -8,24 +10,20 @@
 
 See [[MathJax v2.x potential feature: localization]]
 
-### Using MathJax as as Preprocessor
+## Testing
 
-Simplify integration into javascript runners (Rhino, node.js etc)
+Besides MathJax's [own testing suite](https://github.com/mathjax/MathJax-test) for our development, MathJax is being used in other environments.
 
-* Create sample scripts that pipe different pieces together.
-    * Examples to build on
-    * well documented
-* For example,
-    * TeX2MathML
-    * hooking MathJax into text/math editors
-    * PDF output
-    * epub output
-    * png/SVG fallbacks via noscript tags 
-        * could even be helpful for kindle kf8 generation
+To enable reliable use of MathJax, the ability to integrate MathJax testing into other environments is critical.
+
 
 ### Testsuite for content
 
-Create a test environment for authors to test their content.
+A key MathJax goal is further the adoption of MathML in HTML. Content producers are still hesitant to output MathML in HTML and prefer images despite using an internal XML/MathML workflow.
+
+Creating a test environment for authors to test their content will allow users to reliably switch to MathML output.
+
+Additionally, content testing could allow content producers to find optimal configurations.
 
 * Hooks for different errors are already in place
     * command error
@@ -46,48 +44,46 @@ Create a test environment for authors to test their content.
 * How about feedback to mathjax so that we get to know more limitations, can add new features?
 * This is related to platform testing (desktop, mobile, apps)
 
+### Speed testing
+
+MathJax doesn't have any performance tests which makes it hard to track down misconfigurations and other speed related issues.
+
+peter: Sean Hogan's code has some tests -- can we do something with it?
+
+
+### Using MathJax outside the DOM
+
+In its current model, it depends on the DOM. This is a serious restriction for certain testing scenarios.
+
+* Simplify integration into javascript runners (Rhino, node.js etc)
+* Create sample scripts that pipe different pieces together.
+    * Examples to build on
+    * well documented
+* For example,
+    * TeX2MathML
+    * hooking MathJax into text/math editors
+    * PDF output
+    * epub output
+    * png/SVG fallbacks via noscript tags 
+        * could even be helpful for kindle kf8 generation
 
 ### TeX input enhancements
+
+One of MathJax's core goals is emulation of (parts of) LaTeX. Currently, the basic TeX and LaTeX math-mode commands are supported.
 
 * implement TeX commands for commutative diagrams (AMS suggestion). Options:
     * [LaTeX package amscd](http://ctan.org/pkg/amscd) -- PRO easier to implement (in fact, **solved**) CON less powerful
     * [LaTeX package xymatrix](http://ctan.org/pkg/xymatrix) -- PRO more powerful, widespread use CON bad syntax, requires xypic -> hard to implement (see [this MathJax fork](https://github.com/sonoisa/XyJax))
 * Add Cyrillic fonts in math (AMS suggestion)
     * requires: new TeX input commands, probably new web-font as well
-* support texvc input (used on wikipedia)
-    * **solved** via macros at [texvc/wikipedia](http://svn.wikimedia.org/viewvc/mediawiki/trunk/extensions/Math/modules/MathJax/extensions/TeX/texvc.js?view=markup)
-    * For the record: some problems remain: texvc follows TeX when it comes to braces (e.g. \sqrt without braces), texvc offers euro symbol, conversion of some predefined XML entities like &amp;amp; &amp;gt; &amp;lt; (maybe &amp;apos; and &amp;quot; too?).
 * implement \thickfracwithdelims (AMS suggestion)
     * **solved**
-* offer instiki syntax as input -> **not a priority** (instiki never exposes its TeX syntax but converts to MathML). fred: actually instiki just uses itex2MML and I think has an option to use blahtex. Both tools are open source so the syntax is known.
+* offer instiki syntax as input -> **not a priority** (instiki never exposes its TeX syntax but converts to MathML). fred: actually instiki just uses itex2MML and I think has an option to use blahtex. Both tools are open source so the syntax is known. peter: true but we should probably open up another section for "input processors"?
 
-### Web-presence re-organisation
-
-Goals: designate which content goes where, simplify future maintenance
-
-* mathjax.org
-     * make mathjax.org a stable landing page -- initial information, explain basic usage/scenarios, contacts/support, sponsors.
-     * reduce amount of wordpress hacks -- create/use plugins to do the job
-     * reduce amount of potentially outdated information (e.g., MathJax on the web, screencasts)
-     * update outdated content (e.g. FAQ)
-     * Add examples from `/test` to the demos.
-* github-wiki
-     * add more "in-between" content -- bridging mathjax.org and the documentation
-     * Use its flexibility to keep content updated (e.g. MathJax on web) 
-     * Possibly move development part elsewhere -- so as to allow public to change pages that need frequent updates (e.g., MathJax on web)
-     * Create Mailing list digest as a base for content (might be picked up by users to create proper pages)
-* documentation
-     * move from mathjax.org to github-pages? Pro:
-          * docs with the code 
-          * better for long-term stability of mathjax.org (the current setup creates unnecessary work when changing design at mathjax.org)
-     * needed: create design to work on github
-     * move frequently changing material like "Using MathJax in Web Platforms" and "The MathJax Community" into the wiki.
-* Identify current interactions/linking, e.g.
-     * Documentation references some www.mathjax.org pages
-     * check for old dev-wiki references
-     * MathJax Menu references www.mathjax.org Help Pages
 
 ### User Interface
+
+MathJax provides an interface to the mathematical content. This is key part to its accessibility goals but also goes beyond this to giving users better ways to find and interact with mathematical content.
 
 * optional effects to indicate MathJax content & abilities ("discoverability")
     * Functionality is already in place (move over etc) TODO Example link
@@ -98,10 +94,18 @@ Goals: designate which content goes where, simplify future maintenance
 
 ### Latest Browser Versions and their bugs
 
+MathJax is designed to support all modern browsers equally. One challenge is to deal with bugs in browsers. While we aim to solve them upstream, we have to deal with them downstream when necessary.
+
 See [[Browser Bugs]]
 
 
+## Typesetting/Rendering
+
+MathJax is, at its core, a MathML rendering engine. One of the key goals of MathJax is to enable users to get the same typesetting experience they would expect from a native browser implementation.
+
 ### Fonts & Characters
+
+Font and character support is a basic (and endless) problem of typesetting. MathJax currently supports its own fonts (based on Computer Modern) as both locally installed and in various webfont formats. STIX fonts are supported when locally installed. MathJax needs to know the metrics of the fonts involved to correctly calculate the CSS for the HTML-CSS output. This makes it hard to add more font options. MathJax also lacks a certain basic typesetting abilities that we were not yet able to implement.
 
 * Ability to extend coverage to additional characters
 * Make font switching easier (sansserif, different fonts, cf. mailing group requests)
@@ -111,18 +115,31 @@ See [[Browser Bugs]]
 
 ### MathML support
 
+One of the key goals of MathJax is to enable MathML3 support in all modern browsers. We currently support almost all Presentation MathML and no Content MathML.
+
+Missing MathML features.
 * in-table alignments, colspan, rowspan
 * elementary math
 * annotation-xml (to include non-mathml content, e.g., svg , (in particular in epub?))
 * Improve linebreaking
 
+Content Mathml. We should investigate David Carlisle's javascript based solution using his xslt. 
+
 ### CSS
+
+MathJax faces several issues with CSS interaction and support.
 
 * problem: Internet explorer has a limitation of 32 stylesheets. (See [issue #60](https://github.com/mathjax/MathJax/issues/60))
     * This is a problem on some content management systems that already use many stylesheets themselves
     * Possible solution: combine MathJax CSS into one
 * Could MathJax's SVG-CSS adapt to the page's HTML-based CSS?
 * Could MathJax's HTML-CSS adapt to the page's MathML-based CSS?
+
+## Plugins
+
+MathJax is designed in a modular fashion, allowing both input and output plugins.
+
+Additionally, other software with plugin models (such as CMS, LMS etc) have the need to incorporate MathJax into their systems as easily as possible.
 
 ### PlugIN (x-into-MathJax)
 
