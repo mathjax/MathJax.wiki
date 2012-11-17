@@ -1,3 +1,5 @@
+For the broader document see [[Mathjax v2.x potential features discussion]]
+
 ### Localization
 
 For the full requirements and discussion, see [[MathJax v2.x potential feature: localization]]
