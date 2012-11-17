@@ -138,3 +138,6 @@ helpful links
      http://blog.mozilla.org/webdev/2011/10/06/i18njs-internationalize-your-javascript-with-a-little-help-from-json-and-the-server/
 * CSS2 language pseudo-class
      http://www.w3.org/TR/CSS2/selector.html#lang
+* Links about localization in general
+      * http://edutechwiki.unige.ch/en/Software_localization
+      * http://translate.sourceforge.net/wiki/guide/start
