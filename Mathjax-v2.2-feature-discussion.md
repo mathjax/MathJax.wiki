@@ -102,4 +102,4 @@ Missing features (from [the documentation](http://docs.mathjax.org/en/latest/mat
 
 Other topics
 * Improve line-breaking
-* Investigate Davide Carlisle's Content to Presentation xslt/javascript solution.
+* Investigate Davide Carlisle's Content to Presentation xslt/javascript solution. fred: Perhaps we could do the conversion Content MathML => Presentation MathML in the MathML input Jax processor (maybe making this optional) and not necessarily using the XSLT (not sure whether it is available to all browsers).
