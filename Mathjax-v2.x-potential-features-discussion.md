@@ -112,6 +112,7 @@ Font and character support is a basic (and endless) problem of typesetting. Math
 * font detection can always be improved...
 * STIX fonts future -- should we fork? Make svg outlines, woff on our own?
 * Browser extensions with WOFF fonts to speed up Mathjax. Can be easier to install than local fonts, especially on mobile platforms. (see [this discussion](http://groups.google.com/group/mathjax-users/browse_thread/thread/2b60cff3d6fd5319))
+* Update some glyphs from the MathJax fonts used to stretch operators (see [this issue](https://github.com/mathjax/MathJax/issues/316) and [this dicussion](https://groups.google.com/forum/#!msg/mathjax-dev/1Nm6l-TMDAA/NtGzWL2DszEJ))
 
 ### MathML support
 
