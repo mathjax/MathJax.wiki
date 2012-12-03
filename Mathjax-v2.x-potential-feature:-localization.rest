@@ -122,8 +122,7 @@ miscellanea
     * MathML leaves this to author (e.g. wikipedia content)
     * TeXinput could do this in theory, but better with author
 * utf8 characters in strings no problem for MathJaxTeX.
-
-
+* For RTL languages, the horizontal position of some UI widgets should probably be mirrored too. For example, MathJax's status/message bar should be positioned on the right instead. Compare Mozilla's MathML Start page in [en-US](https://developer.mozilla.org/en-US/docs/Mozilla_MathML_Project/Start) and [ar](https://developer.mozilla.org/ar/docs/Mozilla_MathML_Project/Start).
 
 helpful links
 ------------------------------------------
