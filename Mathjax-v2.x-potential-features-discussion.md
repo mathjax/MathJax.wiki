@@ -40,9 +40,10 @@ Additionally, content testing could allow content producers to find optimal conf
         * HTML+TeX, HTML+MathML
         * TeX
     * Like a validator?
-    * shoud we offer a js-tool that would allow to open gateway to test content on other people's server?
+    * should we offer a js-tool that would allow to open gateway to test content on other people's server?
 * How about feedback to mathjax so that we get to know more limitations, can add new features?
 * This is related to platform testing (desktop, mobile, apps)
+
 
 ### Speed testing
 
@@ -50,6 +51,16 @@ MathJax doesn't have any performance tests which makes it hard to track down mis
 
 peter: Sean Hogan's code has some tests -- can we do something with it?
 
+* Provide basic statistics on what speed to expect
+* Create optimized configurations that are designed specifically for the content, loading all components that will be needed on the page right away
+    * this would also be great for local installations where perceived speed issues are really only the inital load -- could we load all of MathJax on load? Could we optimize calculations given the browser context e.g. on a mobile device? 
+
+### Internal testing
+
+* functional testing 
+* regression testing
+* fuzz testing
+* jasmine, mocha 
 
 ### Using MathJax outside the DOM
 
