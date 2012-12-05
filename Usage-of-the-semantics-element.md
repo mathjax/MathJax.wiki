@@ -6,7 +6,7 @@ Various tools generate MathML code with some annotations attached to it. The mos
 
 * Maple: Seems to generate "MathML-Content" in &lt;annotation-xml&gt; and "Maple" in &lt;annotation&gt;: http://www.maplesoft.com/support/help/Maple/view.aspx?path=MathML/ExportContent
 
-* MathType: ???
+* MathType: embeds its rendering format in an annotation with encoding "MathType-MTEF" and exact speech data in annotation with encoding "DSIPairs".
 
 * Mathematica: It seems possible to generate &lt;semantics&gt; with "MathML-Content" in an &lt;annotation-xml&gt;: http://reference.wolfram.com/mathematica/ref/format/MathML.html
 
@@ -15,6 +15,8 @@ Various tools generate MathML code with some annotations attached to it. The mos
 * StartOffice/OpenOffice/LibreOffice: includes the original StarOffice code in an &lt;annotation&gt; element. Encoding is e.g "StarMath 5.0".
 
 * Tex4ht, HeVeA, Hermes: ??? do not seem to include the LaTeX code
+
+* WIRIS: store LaTeX fragments in annotation with encoding "LaTeX".
 
 * Word: ???
 
