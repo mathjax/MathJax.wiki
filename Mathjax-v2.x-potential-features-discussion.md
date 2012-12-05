@@ -137,6 +137,8 @@ Missing MathML features.
 
 Content Mathml. We should investigate David Carlisle's javascript based solution using his xslt. 
 
+Yet another David-Carlisle-based feature would be to use [this](http://code.google.com/p/web-xslt/source/browse/trunk/pmml2tex/) for MathML to TeX output.
+
 ### CSS
 
 MathJax faces several issues with CSS interaction and support.
