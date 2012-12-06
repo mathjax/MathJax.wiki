@@ -59,7 +59,7 @@ peter: Sean Hogan's code has some tests -- can we do something with it?
 
 * functional testing 
 * regression testing
-* fuzz testing
+* [[Fuzz-testing]]
 * jasmine, mocha 
 
 ### Using MathJax outside the DOM

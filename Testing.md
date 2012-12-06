@@ -35,6 +35,7 @@
   * support for Android/iOS with Webdriver
   * support for Konqueror with Webdriver?
 
+* [[Fuzz-testing]]
 * Determining MathJax's workarounds for browser bugs and report them upstream **In Progress**
 * Ensure that the tests work correctly on all platforms or at least have known
   failures annotated. **In Progress**
