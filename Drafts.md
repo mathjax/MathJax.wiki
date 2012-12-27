@@ -4,3 +4,14 @@ This page is for collecting drafts of (potential)
 * technical blog posts
 * anything else that can be public while working on it
 
+## Wysiwyg math editors
+
+Since not all of these use MathJax, it's not clear where to put them.
+
+* http://ubermeatshield.github.com/MathEditor/ (open source)
+* wysiwhat (open source, not quite wysiwyg)
+* http://www.wiris.net/demo/editor/demo/en/
+* http://www.mathicando.com/en/
+* http://sharemath.com/en/
+* http://www.hostmath.com/Default.aspxen/
+* http://formulasheet.com/#r%7Ced
