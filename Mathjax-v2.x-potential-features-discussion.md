@@ -18,7 +18,7 @@ Besides MathJax's [own testing suite](https://github.com/mathjax/MathJax-test) f
 To enable reliable use of MathJax, the ability to integrate MathJax testing into other environments is critical.
 
 
-### Testsuite for content
+### Test environment for content
 
 A key MathJax goal is further the adoption of MathML in HTML. Content producers are still hesitant to output MathML in HTML and prefer images despite using an internal XML/MathML workflow.
 
@@ -26,25 +26,7 @@ Creating a test environment for authors to test their content will allow users t
 
 Additionally, content testing could allow content producers to find optimal configurations.
 
-* Hooks for different errors are already in place
-    * command error
-    * fonts missing
-    * character missing
-* configuration checker
-* Possible solutions:
-    * create a configuration that focuses on these signals
-    * create data collector for these
-    * Additionally: hook up multiple pages via iframes -> generate report for larger projects
-* should we offer this as a webservice? What could be considered?
-    * Create frontend for 
-        * individual equations (copy & paste)
-        * HTML+TeX, HTML+MathML
-        * TeX
-    * Like a validator?
-    * should we offer a js-tool that would allow to open gateway to test content on other people's server?
-* How about feedback to mathjax so that we get to know more limitations, can add new features?
-* This is related to platform testing (desktop, mobile, apps)
-
+See [[Test environment for content]]
 
 ### Speed testing
 
