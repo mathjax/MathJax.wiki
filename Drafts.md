@@ -80,11 +80,12 @@ In other words, to fully support a font (webfonts and even ship it), it needs to
 
 We would like to do so but licensing restrictions will most likely prevent us from supporting them fully.
 
-Most likely, supporting locally installed fonts is the best we will be able to do. This would be enough for 
+Most likely, supporting locally installed fonts is the best we will be able to do. This would be enough for apps that know fonts are available for sure. 
 
 ### Ok, let’s do specifics. Will you support Cambria Math?
 
-No. This might surprise you, but there’s a really odd problem with Cambria Math: it stores mathematical characters outside the unicode range. This means we cannot address these characters in javascript -- at all.
+As far as we know, we will not be able to. This might surprise you, but there’s a really odd problem with Cambria Math: it stores mathematical characters outside the usual unicode range and its tables are not linking correctly. This means we cannot address these characters in javascript -- at all.
+
 
 
 ## A MathJax Q&A -- CDN or not to CDN, that is the question
