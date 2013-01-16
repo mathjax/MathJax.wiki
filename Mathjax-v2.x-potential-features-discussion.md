@@ -107,6 +107,10 @@ Font and character support is a basic (and endless) problem of typesetting. Math
 * STIX fonts future -- should we fork? Make svg outlines, woff on our own?
 * Browser extensions with WOFF fonts to speed up Mathjax. Can be easier to install than local fonts, especially on mobile platforms. (see [this discussion](http://groups.google.com/group/mathjax-users/browse_thread/thread/2b60cff3d6fd5319))
 * Update some glyphs from the MathJax fonts used to stretch operators (see [this issue](https://github.com/mathjax/MathJax/issues/316) and [this dicussion](https://groups.google.com/forum/#!msg/mathjax-dev/1Nm6l-TMDAA/NtGzWL2DszEJ))
+* Possible font additions to MathJax: stmary, asana, stix, dejavu
+    * have correct utf 10 plane for math (not 11 like most e.g cambria math) hence accessible for browser
+    * Easy: assuming local installations, just generate the metric data
+    * Hard: make webfonts -- break them up, add special MJtest characters to every file -- could even remap utf planes so that fonts work in browsers
 
 ### MathML support
 
