@@ -64,9 +64,9 @@ in our issue tracker.
 * Firefox 11 does not render first menclose correctly
   See [issue 212](https://github.com/mathjax/MathJax/issues/212)
 
-* printing pages with downloadable fonts doesn't render all fonts on the page
+* <del>printing pages with downloadable fonts doesn't render all fonts on the page
   See [bug 468568](https://bugzilla.mozilla.org/show_bug.cgi?id=468568)
-  and [issue 172](https://github.com/mathjax/MathJax/issues/172).
+  and [issue 172](https://github.com/mathjax/MathJax/issues/172).</del>
 
 * [MathML bugs](https://bugzilla.mozilla.org/show_bug.cgi?id=687809)
 
@@ -137,6 +137,10 @@ in our issue tracker.
 ## Webkit
 
 [MathJax Tracking Bug](https://bugs.webkit.org/show_bug.cgi?id=84012)
+
+* Integral sign cropped on MathJax's website with Chrome 24
+  See [issue 250](https://github.com/mathjax/MathJax/issues/250) and
+  [bug 108465](https://bugs.webkit.org/show_bug.cgi?id=108465).
 
 * Output in scaled foreignObject inside SVG in WebKit doesn't display
   See [issue 279](https://github.com/mathjax/MathJax/issues/279) and
