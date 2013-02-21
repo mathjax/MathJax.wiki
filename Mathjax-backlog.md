@@ -25,3 +25,14 @@ Users want their AT tools to pick up MathJax-generated content just as well as r
 AT vendors want to use a robust API to seamlessly integrate with MathJax rendering. This currently includes User preference negotiation, Highlighting, Sync-Highlighting and copy & paste.
 
 Open source solutions (like Benetech's prototype or possibly ChromeVox) want to integrate into MathJax to provide math speech text and other data for passive AT on mobile platforms.
+
+
+### TeX input enhancements
+
+Authors want the convenience of TeX packages in MathJax.
+
+Authors want to easily input commutative diagrams.
+
+Authors want easy ways to input diagrams like xypics, pstricks and tikz.
+
+Users want documentation for writing TeX input extensions.
