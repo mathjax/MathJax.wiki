@@ -12,6 +12,7 @@ Note that we are using our tracker for three distinct purposes:
     * Expected Behavior (not an actual bug, so won't do anything further)
     * Fixed (the issue is now fixed in the development code)
 2. Development Workflow management - we will use these tags to indicate and track where in our development workflow issues are.  The labels that accomplish this are:
+    * Investigate (bug reported but it is not clear what is causing it yet)
     * Ready For Development (investigation is complete, and a solution designed)
     * In Development
     * Ready for Review (a testing branch has been prepared for review and testing)
