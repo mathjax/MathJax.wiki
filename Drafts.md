@@ -4,17 +4,23 @@ This page is for collecting drafts of (potential)
 * technical blog posts
 * anything else that can be public while working on it
 
-## Wysiwyg math editors
+## Wysiwyg equation editors
 
-Since not all of these use MathJax, it's not clear where to put them.
+Since not all of these use MathJax, it's not clear where to put them. It's a resource worth building.
 
-* http://ubermeatshield.github.com/MathEditor/ (open source)
-* [wysiwhat](http://wysiwhat.github.com/Aloha-Editor/) (open source, not quite wysiwyg)
-* http://www.wiris.net/demo/editor/demo/en/
-* http://www.mathicando.com/en/
-* http://sharemath.com/en/
-* http://www.hostmath.com/Default.aspxen/
-* http://formulasheet.com/#r%7Ced
+### open source.
+* [wysiwhat](http://wysiwhat.github.com/Aloha-Editor/) open source, Aloha-plugin, not quite wysiwyg.
+* ([MathEditor](http://ubermeatshield.github.com/MathEditor/), might become open source again)
+
+
+### commercial
+
+* [MathFlow](http://www.dessci.com/en/products/mathflow/) MathML only, Java
+* [Wiris](http://www.wiris.net/) both MathML and TeX, also image output
+* [sharemath.com](http://sharemath.com) both MathML and TeX, Flash
+* [hostmath](http://hostmath.com) unclear if available as plugin
+* [mathicando.com](http://www.mathicando.com/) MathML only, unclear if available as plugin
+* [formulasheet.com](http://formulasheet.com) unclear if available as plugin
 
 ## A MathJax Q&A -- fonts
 
@@ -105,4 +111,3 @@ As far as we know, we will not be able to. This might surprise you, but there’
 
 * Is there any scenario where I should host a copy myself?
      * If you use MathJax in restricted networks (intranets, education) or offline (apps), then you probably want your own copy of MathJax. However, we suggest you use it only as a fallback. This is actually a good thing (for those who can actually host a copy of MathJax themselves). Given the nature of the net, there's always a chance that a visitor might have temporary connection problems to our CDN due to unstable network connections. Obviously, if they are visiting a site, they can connect to that site. MathJax is resilient to temporary connection loss once it's loading up -- but if the initial download fails, there's nothing MathJax can do. To get the best of both ways it's easy to write a short line of javascript to check if the visitor has been able to get the initial MathJax script from the CDN (and maybe retry a few times), and, if not, fall back to your own copy when necessary.
-
