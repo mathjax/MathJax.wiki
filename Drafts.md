@@ -22,6 +22,11 @@ Since not all of these use MathJax, it's not clear where to put them. It's a res
 * [mathicando.com](http://www.mathicando.com/) MathML only, unclear if available as plugin
 * [formulasheet.com](http://formulasheet.com) unclear if available as plugin
 
+### others
+
+* [MathEdit](http://mathedit.org/download.html) not sure if alive or which license is used.
+* [Kamma](http://hristo.oskov.com/projects/Kamma/), not sure if alive or which license is used. 
+
 ## A MathJax Q&A -- fonts
 
 A topic that comes up regularly on the MathJax user group, on Twitter or through email is fonts. Fonts (for the web) are in themselves a complicated topic and the added complexities of MathJax’s typesetting makes this not as easy to explain as you might think.
