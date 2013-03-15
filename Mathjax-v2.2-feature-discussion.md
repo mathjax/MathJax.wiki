@@ -79,7 +79,7 @@ Apply to
 
 ### Fonts & Characters
 
-* Add STIX and Asana support
+* Add [[STIX and Asana]] support
      * Create fontdata and webfonts
      * investigate potential for crowdsourcing fontdata generation
 * Investigate font mixing/switching, using document font for alpha-numeric characters.
