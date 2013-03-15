@@ -175,7 +175,9 @@ in our issue tracker.
   [bug 43949](https://bugs.webkit.org/show_bug.cgi?id=43949#c39).</del> Fixed in the latest release of Chrome. Should probably come soon in Safari.
 
 * Chrome on XP can't access some web-font characters
-  See [issue 202](https://github.com/mathjax/MathJax/issues/202)
+  See [issue 202](https://github.com/mathjax/MathJax/issues/202),
+  [issue 239](https://github.com/mathjax/MathJax/issues/239) and
+  [bug 112366](https://bugs.webkit.org/show_bug.cgi?id=112366)
 
 * Chrome 18 messes up the Show As window
   See [issue 221](https://github.com/mathjax/MathJax/issues/221)
