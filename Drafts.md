@@ -4,6 +4,13 @@ This page is for collecting drafts of (potential)
 * technical blog posts
 * anything else that can be public while working on it
 
+
+## math search
+
+* (Symbolab](http://symbolab.com/)
+* [SearchOnMath.com](http://www.searchonmath.com/)
+* [Springer LaTeX search](http://www.latexsearch.com/)
+
 ## Wysiwyg equation editors
 
 Since not all of these use MathJax, it's not clear where to put them. It's a resource worth building.
