@@ -104,7 +104,7 @@ Missing features (from [the documentation](http://docs.mathjax.org/en/latest/mat
 
 Other topics
 * Improve line-breaking
-* **extension to do XSLT-based Content to Presentation MathML **. See [issue 404](https://github.com/mathjax/MathJax/issues/404)
+* **extension to do XSLT-based Content to Presentation MathML**. See [issue 404](https://github.com/mathjax/MathJax/issues/404)
 * **Use &lt;mrow&gt;+&lt;mo&gt; construction instead of &lt;mfenced&gt;.**
   See https://groups.google.com/forum/#!topic/mathjax-dev/GIvpWSNJrgA/discussion and [issue 359](https://github.com/mathjax/MathJax/issues/359)
 * **Improvements to the Native MathML output Jax**. See [issue 356](https://github.com/mathjax/MathJax/issues/356) and [issue 301](https://github.com/mathjax/MathJax/issues/301)
