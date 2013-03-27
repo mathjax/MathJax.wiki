@@ -1,4 +1,4 @@
-> This will need some updating when we switch the documentation to github-pages
+> Note that the documentation is now automatically generated via ReadTheDocs and hosted on docs.mathjax.org.
 
 This is a simple tutorial for building the sphinx docs included in the MathJax docs folder.
 
