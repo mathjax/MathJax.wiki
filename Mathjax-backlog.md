@@ -36,3 +36,8 @@ Authors want to easily input commutative diagrams.
 Authors want easy ways to input diagrams like xypics, pstricks and tikz.
 
 Users want documentation for writing TeX input extensions.
+
+
+### Speed related enhancements
+
+Authors don't want to worry about very large equations locking up the browser while rendering. Simileraly, community driven content can't afford to have a page lock up because of "vandalism" with huge MathML equations. Compare: [#425], [#409]
