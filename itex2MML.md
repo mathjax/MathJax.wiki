@@ -10,7 +10,7 @@
 
 ## General syntax
 
-* In itex, inline equations are demarcated by $ $. Display equations are demarcated by $$ $$ or \[ \].
+* In itex, inline equations are demarcated by $ $. Display equations are demarcated by $$ $$ or \\&#x5B; \\&#x5D;
 
   Should the itex2MML define these default delimiters?
 
