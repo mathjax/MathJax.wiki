@@ -91,7 +91,7 @@ Apply to
 
 * **AMScd extension**. See [issue 420](https://github.com/mathjax/MathJax/issues/420)
 * investigate a LaTeX2e extra symbols extension. 
-* offer instiki ([[itex2MML]] and blahtex) syntax as TeX extensions.
+* offer instiki ([[itex2MML]] and [[blahTeX]]) syntax as TeX extensions.
 
 ### MathML support
 

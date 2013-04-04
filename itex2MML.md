@@ -147,9 +147,7 @@
 
 ## Colors
 
-   \color is already supported (perhaps with the color extension for the named
-   colors). 
-
+   \color is already supported with the color extension.
    Missing command: \bgcolor
 
 ## Interactivity
