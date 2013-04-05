@@ -45,7 +45,7 @@ MathJax currently only supports two sets of fonts
 * MathJax fonts (based on Computer Modern)
 * STIX fonts
 
-You can imagine that we would love to offer a wider support of fonts. However, the technological and legal restrictions make this far less trivial that you might think.
+You can imagine that we would love to offer a wider support of fonts. However, the technological and legal restrictions make this difficult.
 
 ### the next question: do I have to install these?
 
@@ -59,9 +59,9 @@ MathJax will dynamically download the MathJax fonts from the server that hosts M
 
 ### So I shouldn’t install these fonts?
 
-It’s perfectly alright to install either font locally. MathJax will recognize their presence and use the locally installed fonts.
+It’s perfectly alright to install these fonts locally. MathJax will recognize their presence and use the locally installed fonts.
 
-This has a practical benefit, too: when you visit a page using MathJax, MathJax will not have to download the fonts which will give you a small performance boost. 
+This has a practical benefit, too: when you visit a page using MathJax, MathJax will not have to download the fonts which will give you a small to medium performance boost. 
 
 (It’s not that big a boost for two reasons: 1) your browser will cache the webfonts after the first download 2) downloads are not the big performance hit, our beautiful typesetting is)
 
@@ -105,6 +105,16 @@ Most likely, supporting locally installed fonts is the best we will be able to d
 As far as we know, we will not be able to. This might surprise you, but there’s a really odd problem with Cambria Math: it stores mathematical characters outside the usual unicode range and its tables are not linking correctly. This means we cannot address these characters in javascript -- at all.
 
 
+### So how good are your fonts, what kind of character coverage can I expect?
+
+The MathJax fonts may appear incomplete, but that's by design. Mathjax itself can easily compensate for certain characters by combining multiple characters on the fly. For example, there's no quadruple integral sign in the fonts, but MathJax builds it out of two double integrals. This means MathJax+MathJax fonts is missing only a handful of rather rare symbols.
+
+
+### What happens when a character isn't covered by the fonts?
+
+In this case, the browser will try to locate a font in your system that covers that character. This usually has some repercussions on the typesetting quality as MathJax needs to know the fonts to typeset.
+
+Also, as author you can specify a fallback font, see [our documentation](http://www.mathjax.org/docs/2.0/options/HTML-CSS.html?highlight=undefinedFamily)
 
 ## A MathJax Q&A -- CDN or not to CDN, that is the question
 
