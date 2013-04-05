@@ -1,3 +1,5 @@
+> Moved to https://github.com/mathjax/mathjax-docs/wiki/old-LFAQ-less-frequently-asked-questions
+
 LFAQ    less frequently asked questions
 ========================================
 
