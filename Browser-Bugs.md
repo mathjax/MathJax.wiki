@@ -111,9 +111,9 @@ in our issue tracker.
   * Add support for mlabeledtr.
   See [bug 689641](https://bugzilla.mozilla.org/show_bug.cgi?id=689641).
 
-  * Problems printing MathML when @font-face is used.
+  * <del>Problems printing MathML when @font-face is used.
   See [issue 137](https://github.com/mathjax/MathJax/issues/137) and
-  [bug 697053](https://bugzilla.mozilla.org/show_bug.cgi?id=697053).
+  [bug 697053](https://bugzilla.mozilla.org/show_bug.cgi?id=697053).</del>
   
   * <del>too much space between upright mi elements.
   See [bug 320294](https://bugzilla.mozilla.org/show_bug.cgi?id=320294)</del>
