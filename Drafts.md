@@ -65,6 +65,19 @@ This has a practical benefit, too: when you visit a page using MathJax, MathJax 
 
 (It’s not that big a boost for two reasons: 1) your browser will cache the webfonts after the first download 2) downloads are not the big performance hit, our beautiful typesetting is)
 
+#### How would I install them if I wanted to?
+
+An experimental Windows installer for MathJax, STIX and Asana fonts:
+
+https://developer.mozilla.org/@api/deki/files/6388/=MathML-fonts.msi
+
+only tested on a 32-bits Windows 7 virtual machine, feedback is appreciated.
+
+See also
+
+https://github.com/fred-wang/Mathzilla/blob/master/mathml-fonts/MSI/MathML-fonts.wxs
+https://bugzilla.mozilla.org/show_bug.cgi?id=767725
+
 ### Why can’t I get the STIX fonts as webfonts?
 
 The STIX fonts are currently not available in a webfonts format. We’re working with the STIX group to create webfonts in the near future.
