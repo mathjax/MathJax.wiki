@@ -89,7 +89,7 @@ in our issue tracker.
   See [bug 295193](https://bugzilla.mozilla.org/show_bug.cgi?id=295193).
 
   * Add support for mtable@rowspacing/columnspacing attributes
-  See [bug 330964](https://bugzilla.mozilla.org/show_bug.cgi?id=330964).
+  See [bug 330964](https://bugzilla.mozilla.org/show_bug.cgi?id=330964). See [issue 356](https://github.com/mathjax/MathJax/issues/356) for MathJax workaround.
 
   * rendering of mtable with a columnalign attribute is sometimes incorrect.
   See [bug 491384](https://bugzilla.mozilla.org/show_bug.cgi?id=491384).
@@ -109,7 +109,7 @@ in our issue tracker.
   See [bug 687807](https://bugzilla.mozilla.org/show_bug.cgi?id=687807).
 
   * Add support for mlabeledtr.
-  See [bug 689641](https://bugzilla.mozilla.org/show_bug.cgi?id=689641).
+  See [bug 689641](https://bugzilla.mozilla.org/show_bug.cgi?id=689641). See [issue 356](https://github.com/mathjax/MathJax/issues/356) for MathJax workaround.
 
   * <del>Problems printing MathML when @font-face is used.
   See [issue 137](https://github.com/mathjax/MathJax/issues/137) and
@@ -122,8 +122,8 @@ in our issue tracker.
   * <del>mlabeledtr is not shown at all. See
   [bug 356870](https://bugzilla.mozilla.org/show_bug.cgi?id=356870)</del>
   (fixed in Firefox 9).
-  MathJax workaround: remove the label and convert mlabeledtr to mtr.
-  (removed in MathJax 2.0)
+<del>MathJax workaround: remove the label and convert mlabeledtr to mtr.
+  (removed in MathJax 2.0)</del>
 
   * <del>mpadded: add support for the voffset attribute. See
   [bug 557474](https://bugzilla.mozilla.org/show_bug.cgi?id=557474)</del>
@@ -136,8 +136,8 @@ in our issue tracker.
   * <del>Support for attribute "width" on mtable. See
   [bug 722880](https://bugzilla.mozilla.org/show_bug.cgi?id=722880)</del>
   (fixed in Firefox 13).
-  MathJax workaround: attach a "style" attribute to the mtable element.
-  See [issue 214](https://github.com/mathjax/MathJax/issues/214)
+  <del>MathJax workaround: attach a "style" attribute to the mtable element.
+  See [issue 214](https://github.com/mathjax/MathJax/issues/214)</del>
 
  * Primes and other "pre-scripted" glyphs require special treatment when used
  within msup
@@ -223,10 +223,10 @@ in our issue tracker.
   See [bug 85730](https://bugs.webkit.org/show_bug.cgi?id=85730)
 
   * Add support for mtable@rowspacing and mtable@columnspacing
-  See [bug 85731](https://bugs.webkit.org/show_bug.cgi?id=85731)
+  See [bug 85731](https://bugs.webkit.org/show_bug.cgi?id=85731). See [issue 356](https://github.com/mathjax/MathJax/issues/356) for MathJax workaround.
 
   * Add support for mlabeledtr element
-  See [bug 85732](https://bugs.webkit.org/show_bug.cgi?id=85732)
+  See [bug 85732](https://bugs.webkit.org/show_bug.cgi?id=85732). See [issue 356](https://github.com/mathjax/MathJax/issues/356) for MathJax workaround.
 
   * Add support for @href attribute in MathML
   See [bug 85733](https://bugs.webkit.org/show_bug.cgi?id=85733)
