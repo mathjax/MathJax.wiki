@@ -11,3 +11,6 @@ While we are working on adding MathJax to TranslateWiki and Transifex, here's a 
 * Translate the strings in all files.
 * Test the translation.
 * Create a pull request to our repository so that we can review your code.
+* Get a big **Thank you! You're awesome** from the MathJax team!
+
+If you have any questions, contact us on the issue tracker or the [mathjax developer list](https://groups.google.com/forum/#!forum/mathjax-dev).
