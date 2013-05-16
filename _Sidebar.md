@@ -1,5 +1,6 @@
 **MathJax Wiki**
 * [[Contributing]]
+     * [[Quick guide to translating mathjax]]
 * [[Development]]
      * [[Development Process]]
         * [[Release Process Checklist]]
