@@ -4,6 +4,7 @@
 * [[Development]]
      * [[Development Process]]
         * [[Release Process Checklist]]
+        * [[Hotfix Release Process]]
         * [[Documentation Update Process]]
         * [[Source Control Policies]]
      * [[Design Documents]]
