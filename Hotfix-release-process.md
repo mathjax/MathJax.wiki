@@ -1,3 +1,5 @@
+> merging this into [[Release Process Checklist]]
+
 This is the process for releasing a hotfix to the CDN:
 
 1. Prepare and test a branch with the fixes as per our regular development process
