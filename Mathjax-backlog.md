@@ -45,7 +45,8 @@ We collect potential features. This is not a discussion area but a presentation 
 * Additional font options
     * Asana webfonts, Neo Euler webfonts, Latin Modern, DejaVu fonts  
     * Local support for ubiquitous commercial fonts
-        * Lucida Sans, Apple symbol fonts, Arial unicode allow font mixing
+        * Lucida Sans, Apple symbol fonts, Arial unicode
+    * allow font mixing
     * crowdsource font-metric generation for local fonts
     * allow font mixing
 * Input extensions
