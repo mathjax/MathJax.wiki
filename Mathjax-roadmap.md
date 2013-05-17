@@ -1,5 +1,7 @@
 [[MathJax Backlog]]
 
+[[Mathjax v2.3 feature discussion]]
+
 [[Mathjax v2.x potential features discussion]]
 
 [[Mathjax v2.2 feature discussion]]
