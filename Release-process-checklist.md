@@ -26,6 +26,7 @@
 
 ### For the community
 
+* Send word to the MathJax sponsors
 * Announcement should be posted to the User Groups at mathjax-dev and mathjax-users
     * Advise regarding the CDN propagation (clear browser cache etc)
 * The new post should be announced on social media channels [[MathJax-web-presence]].
@@ -55,5 +56,6 @@ This is almost identical, except that we don't do as much.
 
 ### For the community
 
+* Send word to the MathJax sponsors
 * Announcement should be posted to the User Groups at mathjax-dev and mathjax-users
 * The new post should be announced on social media channels [[MathJax-web-presence]].
