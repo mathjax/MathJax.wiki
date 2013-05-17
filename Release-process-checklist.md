@@ -15,12 +15,15 @@
 ### At mathjax.org
 
 1. The download page should be updated to point to the new release.
+1. Update the documentation page at http://www.mathjax.org/resources/docsindex/
 2. A news announcement for the release is posted.  The post should
     * Describe what is new
+    * Advise regarding the CDN propagation (clear browser cache etc)
     * Point to the release
     * Give instructions for reporting bugs, and refer questions to MathJax Users
 
 ### For the community
 
 * Announcement should be posted to the User Groups at mathjax-dev and mathjax-users
+    * Advise regarding the CDN propagation (clear browser cache etc)
 * The new post should be announced on social media channels [[MathJax-web-presence]].
