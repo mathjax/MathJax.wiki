@@ -10,6 +10,7 @@
 
 ### At CDN
 
+1. Check the TTL of the CDN. Set it to 8h ahead of time. 
 1. Upload the new version to the CDN
 1. Set the custom headers for the fonts (see [[Managing Rackspace Cloud Files & CDN]])
 2. Update all older releases of the version (i.e., update beta with release, update beta, release with latest etc).
@@ -31,6 +32,9 @@
     * Advise regarding the CDN propagation (clear browser cache etc)
 * The new post should be announced on social media channels [[MathJax-web-presence]].
 
+### After the release
+
+* After 2 days (assuming no critical bugs show up), set the TTL again to its previous setting (currently: 7 days)
 
 ## For a beta releases
 
@@ -44,6 +48,7 @@ This is almost identical, except that we don't do as much.
 
 ### At CDN
 
+1. Check the TTL of the CDN. Set it to 8h ahead of time. 
 1. Upload the new version to the CDN as `vN.M-beta` (and while you're at it, create `vN.M-latest`).
 1. Set the custom headers for the fonts (see [[Managing Rackspace Cloud Files & CDN]])
 
