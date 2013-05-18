@@ -14,7 +14,7 @@ MathJax v2.3 will be a small font-focused release.
     * improve character coverage
          * via javascript tricks
          * by adding characters
-    * drop PNG fonts.
+    * drop PNG fonts?
 * Testing
     * Testing the quality of the conversion process
     * Testing the rendering quality via the test suite.
