@@ -1,3 +1,5 @@
+**NOTE** MathJax v2.2 was released on May 17, 2013. Please don't edit this document anymore.
+
 For the broader document see [[Mathjax v2.x potential features discussion]]
 
 ### Localization
