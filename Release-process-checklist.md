@@ -1,10 +1,10 @@
 ***Table of Contents***
 
-* [Regular releases](https://github.com/mathjax/MathJax/wiki/Release-process-checklist#for-releases)
+* [For regular releases](https://github.com/mathjax/MathJax/wiki/Release-process-checklist#for-releases)
 * [For beta releases](https://github.com/mathjax/MathJax/wiki/Release-process-checklist#for-beta-releases)
 * [For hotfix releases](https://github.com/mathjax/MathJax/wiki/Release-process-checklist#for-hotfix-releases)
 
-## For releases
+## For regular releases
 
 ### At GitHub
 
@@ -72,7 +72,7 @@ This is almost identical, except that we don't do as much.
 * The new post should be announced on social media channels [[MathJax-web-presence]].
 
 
-## Hotfix release
+## For hotfix release
 
 This is the process for releasing a hotfix to the CDN:
 
