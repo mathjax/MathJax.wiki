@@ -1,4 +1,8 @@
-This page has three parts: regular releases, beta releases and hotfix releases.
+> Table of Contents
+> 
+> * [Regular releases](#for-releases)
+> * [For beta releases](#for-beta-releases)
+> * [For hotfix releases](#for-hotfix-releases)
 
 ## For releases
 
@@ -38,7 +42,7 @@ This page has three parts: regular releases, beta releases and hotfix releases.
 
 * After 2 days (assuming no critical bugs show up), set the TTL again to its previous setting (currently: 7 days)
 
-## For a beta releases
+## For beta releases
 
 This is almost identical, except that we don't do as much.
 
