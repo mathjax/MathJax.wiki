@@ -1,8 +1,8 @@
-> Table of Contents
-> 
-> * [Regular releases](#for-releases)
-> * [For beta releases](#for-beta-releases)
-> * [For hotfix releases](#for-hotfix-releases)
+***Table of Contents***
+
+* [Regular releases](https://github.com/mathjax/MathJax/wiki/Release-process-checklist#for-releases)
+* [For beta releases](https://github.com/mathjax/MathJax/wiki/Release-process-checklist#for-beta-releases)
+* [For hotfix releases](https://github.com/mathjax/MathJax/wiki/Release-process-checklist#for-hotfix-releases)
 
 ## For releases
 
