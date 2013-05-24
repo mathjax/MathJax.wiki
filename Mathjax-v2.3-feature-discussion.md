@@ -10,6 +10,7 @@ MathJax v2.3 will be a small font-focused release.
 * Create fontdata of new fonts for use with MathJax
     * all newly created webfonts
     * How about Lucida Sans, Apple symbol fonts, Arial unicode? pkra: probably not this time around?
+* enabling webfonts in native MathML output on Firefox.
 * Improve MathJax fonts
     * improve character coverage
          * via javascript tricks
