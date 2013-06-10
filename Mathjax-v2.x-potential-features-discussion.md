@@ -72,8 +72,8 @@ One of MathJax's core goals is emulation of (parts of) LaTeX. Currently, the bas
     * requires: new TeX input commands, probably new web-font as well
 * implement \thickfracwithdelims (AMS suggestion)
     * **solved**
-* offer instiki syntax as input -> **not a priority** (instiki never exposes its TeX syntax but converts to MathML). fred: actually instiki just uses itex2MML and I think has an option to use blahtex. Both tools are open source so the syntax is known. peter: true but we should probably open up another section for "input processors"?
-
+* investigate a LaTeX2e extra symbols extension. 
+* offer instiki ([[itex2MML]] and [[blahTeX]]) syntax as TeX extensions.
 
 ### User Interface
 
@@ -111,6 +111,8 @@ Font and character support is a basic (and endless) problem of typesetting. Math
     * have correct utf 10 plane for math (not 11 like most e.g cambria math) hence accessible for browser
     * Easy: assuming local installations, just generate the metric data
     * Hard: make webfonts -- break them up, add special MJtest characters to every file -- could even remap utf planes so that fonts work in browsers
+* Investigate font mixing/switching, using document font for alpha-numeric characters.
+* Investigate [Deja Vu fonts](http://dejavu-fonts.org/wiki/Main_Page) (planned "MathML 2.0" support).
 
 ### MathML support
 
@@ -118,7 +120,7 @@ One of the key goals of MathJax is to enable MathML3 support in all modern brows
 
 Missing MathML features.
 * in-table alignments, colspan, rowspan
-* elementary math
+* elementary math tags: mstack, mlongdiv, msgroup, msrow, mscarries, and mscarry.
 * annotation-xml (to include non-mathml content, e.g., svg , (in particular in epub?))
 * Improve linebreaking
 
