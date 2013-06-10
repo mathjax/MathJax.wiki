@@ -65,15 +65,13 @@ In its current model, it depends on the DOM. This is a serious restriction for c
 
 One of MathJax's core goals is emulation of (parts of) LaTeX. Currently, the basic TeX and LaTeX math-mode commands are supported.
 
-* implement TeX commands for commutative diagrams (AMS suggestion). Options:
-    * [LaTeX package amscd](http://ctan.org/pkg/amscd) -- PRO easier to implement (in fact, **solved**) CON less powerful
-    * [LaTeX package xymatrix](http://ctan.org/pkg/xymatrix) -- PRO more powerful, widespread use CON bad syntax, requires xypic -> hard to implement (see [this MathJax fork](https://github.com/sonoisa/XyJax))
 * Add Cyrillic fonts in math (AMS suggestion)
     * requires: new TeX input commands, probably new web-font as well
-* implement \thickfracwithdelims (AMS suggestion)
-    * **solved**
+* [LaTeX package xymatrix](http://ctan.org/pkg/xymatrix) xypic -> hard to implement (see [this MathJax fork](https://github.com/sonoisa/XyJax))
 * investigate a LaTeX2e extra symbols extension. 
-* offer instiki ([[itex2MML]] and [[blahTeX]]) syntax as TeX extensions.
+* [siunitx](https://github.com/mathjax/MathJax/issues/447)
+* [tikz](https://github.com/mathjax/MathJax/issues/41)
+* instiki ([[itex2MML]] and [[blahTeX]]) syntax as TeX extensions.
 
 ### User Interface
 
@@ -121,7 +119,7 @@ One of the key goals of MathJax is to enable MathML3 support in all modern brows
 Missing MathML features.
 * in-table alignments, colspan, rowspan
 * elementary math tags: mstack, mlongdiv, msgroup, msrow, mscarries, and mscarry.
-* annotation-xml (to include non-mathml content, e.g., svg , (in particular in epub?))
+* [annotation-xml and foreign content in MathML](https://github.com/mathjax/MathJax/issues/487)
 * Improve linebreaking
 
 Content Mathml. We should investigate David Carlisle's javascript based solution using his xslt. 
