@@ -8,6 +8,8 @@ Another important area where you can help is by creating translations to add new
 
 Be sure to check the current road map so that your work doesn't conflict with the general development. Also, let us know what you're working via the [MathJax User Group](http://groups.google.com/group/mathjax-users/) so that we can give you some feedback on your progress.
 
+Also, please read the [[Contributor license agreement etc]]-page on this wiki. We require the Apache License 2.0 for contributions.
+
 Finally, MathJax automated testing relies on Selenium. However some bugs in this browser automation tool are quite annoying and it would definitely be helpful for MathJax testing to have them fixed.
 
 * (Selenium) [SafariDriver](http://code.google.com/p/selenium/issues/detail?id=599)
