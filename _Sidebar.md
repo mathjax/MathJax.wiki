@@ -1,5 +1,6 @@
 **MathJax Wiki**
 * [[Contributing]]
+     * [[Contributor License Agreement etc]]
      * [[Quick guide to translating mathjax]]
 * [[Development]]
      * [[Development Process]]
