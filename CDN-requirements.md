@@ -5,4 +5,6 @@ The following are some requirements in addition to the purely technical requirem
 * access to the MathJax files on the CDN origin
     * for releases and beta testing
     * for security updates 
+* ability to keep the `cdn.mathjax.org` CNAME 
+    * a bonus would be https at that location
 * 
