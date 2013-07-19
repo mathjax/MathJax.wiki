@@ -13,7 +13,7 @@
             * [[Managing Rackspace Cloud Files & CDN]]
             * [[Directory Structure]]
             * [[.htaccess settings]]
-            * [[Managing Amazon Cloudfront]]
+            * [[CDN requirements]]
         * [[Performance Discussion]]
         * [[Profiling and Diagnostics Tools]]
         * [[Configuration Options]]
