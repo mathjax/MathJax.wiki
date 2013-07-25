@@ -116,7 +116,8 @@ We should investigate how to optimize this. Some ideas are
 * improved combined files
   * Creating better combined configuration files as well as tools for page authors to build optimized packages would reduce latency issues.
 * lazy pre-loading 
-  * Creating an option for MathJax components to download in the background after a page has finished. This would improve performance on subsequent pages or dynamically injected content.
+  * Creating an option for MathJax components to download in the background after a page has finished. This would improve performance on subsequent pages and dynamically created content.
+    * in particular webfonts could be loaded separately
 
 
 #### Optimizing the current output algorithm
