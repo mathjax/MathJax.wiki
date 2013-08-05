@@ -44,7 +44,7 @@ While not helping performance on an initial visit to a site, caching improves sp
 
 Alternative and additional caching methods (implemented as part of MathJax) could expand and optimize this performance benefit. 
 
-## Optimizing download of components via configuration files
+## Optimizing loading via configuration files
 
 The download of MathJax components can be optimized by the page author. 
 
