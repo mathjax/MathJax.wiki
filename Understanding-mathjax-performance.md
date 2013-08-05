@@ -1,4 +1,4 @@
-This page gives an overview of the different aspects that affect MathJax performance.
+This page gives an overview of the different aspects that affect MathJax performance as well as several potential development options to improve performance.
 
 ## "Real" size
 
