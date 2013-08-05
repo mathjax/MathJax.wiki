@@ -1,5 +1,8 @@
+## Background information
 
-For historical reference
+[[Understanding mathjax performance]]
+
+## Outdated references
 
 [[performance post on old wiki]]
 
