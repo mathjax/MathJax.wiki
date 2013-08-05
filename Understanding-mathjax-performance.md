@@ -1,6 +1,4 @@
-> This is working draft.
-
-This posting gives an overview of the different aspects that affect MathJax performance.
+This page gives an overview of the different aspects that affect MathJax performance.
 
 ## "Real" size
 
