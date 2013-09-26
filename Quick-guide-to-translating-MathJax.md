@@ -1,7 +1,5 @@
 **update: The information below is obsolete. If you wish to add or update translations of MathJax, please do it directly on [TranslateWiki](https://translatewiki.net/w/i.php?title=Special:Translate&group=out-mathjax-0-all). Thank you!**
 
-If you have any questions, contact us on the issue tracker or the [mathjax developer list](https://groups.google.com/forum/#!forum/mathjax-dev).
-
 ***
 Here's a quick guide to help you translate MathJax directly here on github.
 
