@@ -1,4 +1,4 @@
-We are working on adding MathJax to [TranslateWiki](https://translatewiki.net/wiki/Thread:Support/Adding_MathJax). In the meantime you can send pull request to [MathJax-i18n](https://github.com/mathjax/MathJax-i18n) which is now used as a reference point. For your information, old instructions are available below.
+**update: The information below is obsolete. If you wish to add or update translations of MathJax, please do it directly on [TranslateWiki](https://translatewiki.net/w/i.php?title=Special:Translate&group=out-mathjax-0-all). Thank you!**
 
 If you have any questions, contact us on the issue tracker or the [mathjax developer list](https://groups.google.com/forum/#!forum/mathjax-dev).
 
