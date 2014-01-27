@@ -231,7 +231,6 @@ don’t need it anymore:
 
 ####### Hotfix branches
 
-![](http://nvie.com/img/2010/01/hotfix-branches1.png)
 
 May branch off from: `master`\
  Must merge back into: `develop` and `master`\
