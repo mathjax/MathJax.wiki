@@ -52,4 +52,4 @@ Notes: https://developers.google.com/storage/docs/gsutil/commands/setmeta
 
 EOT and SVG are detected correctly during upload. WOFF is set to the old `x-font/woff`, so needs changing (and a bug report at Google).
 
-Note: unfortunately we can't just use something like gs//mathjax-cdn/*.otf 
+Note: unfortunately we can't just use something like gs//mathjax-cdn/*.otf  (or cane we? https://developers.google.com/storage/docs/gsutil/addlhelp/WildcardNames)
