@@ -24,6 +24,8 @@ We collect potential features. Note: This is not a discussion area but a present
     * improve annotation-xml support
         * provide options to use specific annotations as preview (image, TeX etc)
     * implement in-table alignments 
+    * HTML5 foreign content
+         * tolerate HTML in mtext, switch to HTML parser
 * Accessibility
     * Improve UI (MathJax Menu) accessibility
     * finalize discovery-mode of the UI
