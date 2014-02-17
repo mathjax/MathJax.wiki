@@ -19,8 +19,7 @@ We collect potential features. Note: This is not a discussion area but a present
     * implement missing mtable attributes (e.g., rowspan, colspan)
     * implement right-to-left support
     * improve ContentMathML support
-        * integrate David Carlisle's pure-JS update (no xslt)
-        * as part of that, modularize Content-to-Presentation generation
+        * see [[ContentMathML extension proposal]]
     * improve annotation-xml support
         * provide options to use specific annotations as preview (image, TeX etc)
     * implement in-table alignments 
