@@ -59,6 +59,7 @@ We collect potential features. Note: This is not a discussion area but a present
     * Improve asciimath input
         * Improve asciimath to MathML converter
     * Create asciimath to TeX converter
+        * possibly using [this one](http://dlippman.imathas.com/asciimathtex/AMT.html)
     * Create MathJax-TeX-to-Content-MathML generator
 * Output improvements
     * improve our “tweaked” native MathML output that works around browser implementation deficiencies.
