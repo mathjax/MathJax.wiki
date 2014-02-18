@@ -3,14 +3,12 @@ Sources:
 * general advice: http://julien.ponge.org/blog/in-defense-of-contributor-license-agreements/
 * Apache's CLA https://www.apache.org/licenses/icla.txt
 * node.js's CLA http://nodejs.org/cla.html
-
 * electronic signing would be done via Google Docs (MathJax)
-
-* The CLA would be hosted on mathjax.org. 
+* the CLA would be hosted on mathjax.org. 
 
 ## First draft
 
-This is basically the Apache CLA with some the googledocs setup from node.js CLA (as well as some of nodes.js's friendly introductory phrasing)
+This is basically the Apache CLA with the googledocs setup from node.js CLA (as well as some of nodes.js's friendly introductory phrasing)
 
 
         <!DOCTYPE html>
