@@ -8,6 +8,7 @@ Notes: recursively (-R), compressed (-z), verbose (-v) https://developers.google
 
     gsutil cp -Rzv mathjax gs://mathjax-cdn/
 
+This also works within google storage (which is faster as it does not go through the local machine).
 
 ### make bucket public
 
