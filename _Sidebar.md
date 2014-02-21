@@ -14,6 +14,7 @@
             * [[Directory Structure]]
             * [[.htaccess settings]]
             * [[CDN requirements]]
+            * [[CDN Hosting at Google Cloud Storage]]
         * [[Performance Discussion]]
         * [[Profiling and Diagnostics Tools]]
         * [[Configuration Options]]
