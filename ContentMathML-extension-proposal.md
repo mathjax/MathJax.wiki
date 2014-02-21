@@ -11,3 +11,7 @@ Our [current ContentMathML extension](https://github.com/mathjax/MathJax/blob/ma
 * Identify, develop and document APIs to allow page authors to modify the conversion process
     * scope: to be determined. A first approximation might be where the MathML spec offers two Presentation MathML constructs for one Content MathML element (e.g. interval, lambda).
 * maintain or improve current Content-to-Presentation conversion quality
+
+### Future features
+
+* localization -- see https://github.com/mathjax/MathJax/issues/695
