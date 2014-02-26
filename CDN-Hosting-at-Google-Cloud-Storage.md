@@ -81,5 +81,7 @@ Notes:
    * CORS
    * mimetype
 * change caching time. Something like 
+
         $ gsutil -m setmeta -r -h "Cache-Control:public, max-age=7776000" gs://mathjax-cdn/mathjax/
+
 but we don't want to apply this to MathJax.js. Not sure how to do this efficiently.
