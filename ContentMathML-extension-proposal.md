@@ -22,9 +22,9 @@ Sorted by test suite sections.
 
 Legend:
 
-plain link: something's wrong
-?? = not sure if the presentation is correct
-() = could be better?
+* plain link: something's wrong
+* ?? = not sure if the presentation is correct
+* (...) = could be better?
 
 #### Bidi
 
