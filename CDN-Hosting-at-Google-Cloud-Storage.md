@@ -74,6 +74,9 @@ Notes:
 
         gsutil setmeta -r -h "Content-Type:application/font-woff" -h "Cache-Control:public, max-age=3600" -h "Content-Disposition" gs://mathjax-cdn/mathjax/**.woff
 
+### Logging
+
+For logging, follow https://developers.google.com/storage/docs/gsutil/commands/logging
 
 ## TODO
 
