@@ -99,4 +99,4 @@ For logging, follow https://developers.google.com/storage/docs/gsutil/commands/l
       * write script to `curl -I` all woff and otf files, compare header.
 
 * swich over to new container `mathjax` (no idea why mathjax-cdn was chosen the first time around...)
-
+* document log analysis
