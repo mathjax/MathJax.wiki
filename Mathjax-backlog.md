@@ -16,6 +16,7 @@ We collect potential features. Note: This is not a discussion area but a present
     * collaborate with browser developers to improve MathJax speed
 * Completing MathML 3 support
     * implement elementary math elements ([mlongdiv, mstack etc](http://www.w3.org/Math/draft-spec/chapter3.html#presm.elementary))
+        * [mlongdiv example](http://www.w3.org/Math/testsuite/build/main/Presentation/GeneralLayout/menclose/rec-enclose1-form.xhtml)
     * implement missing mtable attributes (e.g., rowspan, colspan)
     * implement right-to-left support
     * improve ContentMathML support
