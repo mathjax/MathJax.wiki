@@ -18,6 +18,8 @@ Our [current ContentMathML extension](https://github.com/mathjax/MathJax/blob/ma
 
 ### notes from a MathML test suite run
 
+***These notes have all been copied into issues, so they're easier to cope with***
+
 * http://www.w3.org/Math/testsuite/build/main/TortureTests/Complexity/complex4-form.xhtml
   * unkown nodes: forall, exists, int, partialdiff, sum, product, limit, log, 
   * might be a different problem b/c these nodes work in other tests? maybe torture test tripping up the xslt?
