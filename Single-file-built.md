@@ -245,3 +245,5 @@ and before
       if (BASE.AuthorConfig && typeof BASE.AuthorConfig.AuthorInit === "function") {BASE.AuthorConfig.AuthorInit()}
 
 in `MathJax.js`.
+
+You can find a ready-to-use built at https://github.com/pkra/MathJax-single-file
