@@ -5,7 +5,7 @@ We collect potential features. Note: This is not a discussion area but a present
         * enable a first, faster but less precise pass, followed by a second, precise pass. 
         * develop “simple” HTML-output (faster but potentially lower quality) 
             * integrate jqmath as output option
-    * improve loading behavior
+    * [[Improve loading behavior]]
         * improve loading techniques and behavior (review current state of art)
             * investigate webservice for building combined configurations
         * create lazy loading extension (prefetch MathJax components after typesetting is complete)
