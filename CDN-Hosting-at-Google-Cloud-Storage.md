@@ -29,7 +29,7 @@ Notes:
 * should only be needed once
 * https://developers.google.com/storage/docs/gsutil/commands/acl#set
 
-        gsutil -m setacl -R -a public-read gs://mathjax-cdn
+        gsutil -m acl set -R -a public-read gs://mathjax-cdn
 
 ### set CORS
 
