@@ -81,6 +81,8 @@ Notes:
 
 ### caching
 
+**This needs to be updated to reflect the new setup with GCS+CloudFlare -- shorter caches but additional caching on CloudFlare's end**
+
 This is a one time task. Proposed caching is 3 months for all but `MathJax.js` which gets 1 week.
 
         $ gsutil -m setmeta -r -h "Cache-Control:public, max-age=7776000" gs://mathjax-cdn/mathjax/
