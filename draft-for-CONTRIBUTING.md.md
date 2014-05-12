@@ -186,7 +186,12 @@ making this community a safe place for you and we've got your back.
 Likewise any spamming, trolling, flaming, baiting or other attention-stealing
 behaviour is not welcome.
 
+We also suggest to read [discourse's rules](http://blog.discourse.org/2013/03/the-universal-rules-of-civilized-discourse/)
+
 ### References
 
-* Gratitude to the excellent https://github.com/TryGhost/Ghost/blob/master/CONTRIBUTING.md
+* We heavily borrowed from -- thanks to Mozilla and Ghost!
+  * https://github.com/TryGhost/Ghost/blob/master/CONTRIBUTING.md
+  * https://github.com/mozilla/rust/wiki/Note-development-policy
 * https://github.com/jden/CONTRIBUTING.md/blob/master/CONTRIBUTING.md
+* http://blog.discourse.org/2013/03/the-universal-rules-of-civilized-discourse/
