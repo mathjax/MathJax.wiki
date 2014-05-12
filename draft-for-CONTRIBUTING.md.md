@@ -185,9 +185,6 @@ We are committed to providing a friendly, safe and welcoming environment for
 all, regardless of gender, sexual orientation, disability, ethnicity, religion,
 or similar personal characteristic.
 
-On IRC, please avoid using overtly sexual nicknames or other nicknames that
-might detract from a friendly, safe and welcoming environment for all.
-
 Please be kind and courteous. There's no need to be mean or rude.
 Respect that people have differences of opinion and that every design or
 implementation choice carries a trade-off and numerous costs. There is seldom
@@ -208,23 +205,9 @@ excludes people in socially marginalized groups.
 Private harassment is also unacceptable. No matter who you are, if you feel
 you have been or are being harassed or made uncomfortable by a community
 member, please contact one of the channel ops or any of the
-[CONTRIBUTING.MD](https://github.com/jden/CONTRIBUTING.md) core team
+[MathJax](https://github.com/MathJax/MathJax) core team
 immediately. Whether you're a regular contributor or a newcomer, we care about
 making this community a safe place for you and we've got your back.
 
 Likewise any spamming, trolling, flaming, baiting or other attention-stealing
 behaviour is not welcome.
-
-
-# Communication
-
-There is an IRC channel on irc.freenode.net, channel `#CONTRIBUTING.md`. You're
-welcome to drop in and ask questions, discuss bugs and such. The channel is
-not currently logged.
-
-GitHub issues are the primary way for communicating about specific proposed
-changes to this project.
-
-In both contexts, please follow the conduct guidelines above. Language issues
-are often contentious and we'd like to keep discussion brief, civil and focused
-on what we're actually doing, not wandering off into too much imaginary stuff.
