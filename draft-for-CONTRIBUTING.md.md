@@ -1,7 +1,6 @@
 # Contributing to Ghost
 
-So you're interested in giving us a hand? That's awesome! We've put together some brief guidelines that should help
-you get started quickly and easily.
+So you're interested in giving us a hand? That's awesome! We've put together some brief guidelines that should help you get started quickly and easily.
 
 There are lots and lots of ways to get involved, this document covers:
 
@@ -14,6 +13,7 @@ There are lots and lots of ways to get involved, this document covers:
 * [testing and quality assurance](#testing-and-quality-assurance)
 * [writing documentation](#writing-documentation)
 * [translation](#translation)
+* [Conduct](#conduct)
 
 
 ## Reporting An Issue
@@ -28,7 +28,7 @@ requests](#submitting-pull-requests), but please respect the following restricti
 
 * Please **do not** use the issue tracker for personal support requests (use [the MathJax User Group](https://groups.google.com/forum/#!forum/mathjax-users).
 
-* Please **be civil**. Keep the discussion on topic and respect the opinions of others. See also our [notes on conduct](#conduct)
+* Please **be civil**. Keep the discussion on topic and respect the opinions of others. See also our [Conduct Guidelines](#conduct)
 
 ### Bug Reports
 
@@ -80,39 +80,28 @@ reported. Especially, why do you consider this to be a bug? What do you expect t
 ```
 
 
-### Feature Requests [stop]
+### Feature Requests
 
 Feature requests are welcome. Before you submit one be sure to have:
 
-1. Read the [Roadmap](https://github.com/TryGhost/Ghost/wiki/Roadmap) and
-[Planned Features](https://github.com/TryGhost/Ghost/wiki/Planned-Features) listing, **use the GitHub search** and
-check the feature hasn't already been requested.
-2. Take a moment to think about whether your idea fits with the scope and aims of the project, or if it might
-better fit being an app/plugin.
+1. Read the [Roadmaps](https://github.com/mathjax/MathJax/wiki/Mathjax-roadmap), **use the GitHub search** and check the feature hasn't already been requested.
+2. Take a moment to think about whether your idea fits with the scope and aims of the project, or if it might better fit being a [custom extension](https://github.com/mathjax/MathJax-third-party-extensions).
 3. Remember, it's up to *you* to make a strong case to convince the project's leaders of the merits of this
-feature. Please provide as much detail and context as possible, this means explaining the use case and why it is
-likely to be common.
-4. Clearly indicate whether this is a feature request for Ghost admin, or for themes or apps.
+feature. Please provide as much detail and context as possible, this means explaining the use case and why it is likely to be common.
+4. Clearly indicate whether this is a feature request for MathJax core, input & output jax, or extensions.
 
 
-<a name="changes"></a>
 ### Change Requests
 
-Change requests cover both architectural and functional changes to how Ghost works. If you have an idea for a
-new or different dependency, a refactor, or an improvement to a feature, etc  - please be sure to:
+Change requests cover both architectural and functional changes to how MathJax works. If you have an idea for a new or different dependency, a refactor, or an improvement to a feature, etc  - please be sure to:
 
 1. **Use the GitHub search** and check someone else didn't get there first
-2. Take a moment to think about the best way to make a case for, and explain what you're thinking. Are you sure
-this shouldn't really be a [bug report](#bug-reports) or a [feature request](#feature-requests)? Is it really one
-idea or is it many? What's the context? What problem are you solving? Why is what you are suggesting better than
-what's already there? Does it fit with the Roadmap?
+2. Take a moment to think about the best way to make a case for, and explain what you're thinking. Are you sure this shouldn't really be a [bug report](#bug-reports) or a [feature request](#feature-requests)? Is it really one idea or is it many? What's the context? What problem are you solving? Why is what you are suggesting better than what's already there? Does it fit with the Roadmap?
 
 
-<a name="pull-requests"></a>
-### Submitting Pull Requests
+### Submitting Pull Requests [stop]
 
-Pull requests are awesome. If you're looking to raise a PR for something which doesn't have an open issue, please think carefully about [raising an issue](#raising-issues) which your PR can close, especially if you're fixing a bug. This makes it more likely that there will be enough information available for your PR to be properly tested and merged. To make sure your PR is accepted as quickly as possible, you should be sure to have read
-all the guidelines on:
+Pull requests are awesome. If you're looking to raise a PR for something which doesn't have an open issue, please think carefully about [raising an issue](#raising-issues) which your PR can close, especially if you're fixing a bug. This makes it more likely that there will be enough information available for your PR to be properly tested and merged. To make sure your PR is accepted as quickly as possible, you should be sure to have read all the guidelines on:
 
 * [code standards](https://github.com/TryGhost/Ghost/wiki/Code-standards)
 * [commit messages](https://github.com/TryGhost/Ghost/wiki/Git-workflow#commit-messages)
@@ -121,44 +110,37 @@ all the guidelines on:
 
 ##### Need Help?
 
-If you're not completely clear on how to submit / update / *do* Pull Requests, please check out our in depth
-[Git Workflow guide](https://github.com/TryGhost/Ghost/wiki/Git-Workflow) for Ghost.
+If you're not completely clear on how to submit / update / *do* Pull Requests, please check out our [source control policies](https://github.com/mathjax/MathJax/wiki/Source-control-policies). For more insights, chech the excellent in depth [Git Workflow guide](https://github.com/TryGhost/Ghost/wiki/Git-Workflow) from Ghost.
 
 
-<a name="testing"></a>
 ### Testing and Quality Assurance
 
-Never underestimate just how useful quality assurance is. If you're looking to get involved with the code base and
-don't know where to start, checking out and testing a pull request is one of the most useful things you could do.
+Never underestimate just how useful quality assurance is. If you're looking to get involved with the code base and don't know where to start, checking out and testing a pull request is one of the most useful things you could do.
 
-If you want to get involved with testing Ghost, there is a set of
-[QA Documentation](https://github.com/TryGhost/Ghost/wiki/QA-Documentation) on the wiki.
+If you want to get involved with testing Ghost, there is a set of QA Documentation [in our testing framework](https://github.com/MathJax/MathJax-testing).
 
-Essentially though, [check out the latest master](#core), take it for a spin, and if you find anything odd, please
-follow the [bug report guidelines](#bug-reports) and let us know!
+Essentially though, [check out the latest develop](#contribute-to-core), take it for a spin, and if you find anything odd, please follow the [bug report guidelines](#bug-reports) and let us know!
 
 #### Checking out a Pull Request
 
-These are some [excellent instructions](https://gist.github.com/piscisaureus/3342247) on configuring your GitHub
-repository to allow you to checkout pull requests in the same way as branches:
+These are some [excellent instructions](https://gist.github.com/piscisaureus/3342247) on configuring your GitHub repository to allow you to checkout pull requests in the same way as branches:
 <https://gist.github.com/piscisaureus/3342247>.
 
 
-<a name="documentation"></a>
 ### Documentation
 
-Ghost's main documentation can be found at [docs.ghost.org](http://docs.ghost.org).
+MathJax's main documentation can be found at [docs.mathjax.org](http://docs.mathjax.org).
 
-The documentation is generated using jekyll, all of the docs are on the gh-pages branch on the GitHub repository.
-You can clone the repo, checkout the gh-pages branch, and submit pull requests following
-the [pull-request](#pull-requests) guidelines.
+The documentation is generated using [Sphinx-doc](http://sphinx-doc.org/) and hosted on [Read the docs](http://readthedocs.org). The source of the docs is hosted in the [MathJax-Docs GitHub repository](http://github.com/mathjax/mathjax-docs).
+
+You can clone the repo and submit pull requests following the [pull-request](#pull-requests) guidelines.
 
 
-<a name="translation"></a>
 ### Translation
 
-Full documentation on contributing translations can be found at <http://docs.ghost.org/translations>
+If you wish to add or update translations of MathJax, please do it on [TranslateWiki.net](https://translatewiki.net/w/i.php?title=Special:Translate&group=out-mathjax-0-all) (and while you're there you can help other open source projects, too!). 
 
+For bug reports and other questions that don't fit on TranslateWiki.net, head over to the [mathjax/mathjax-i18n](https://github.com/mathjax/MathJax-i18n) repository.
 
 
 ## Working on MathJax Core {core}
@@ -168,14 +150,6 @@ Full documentation on contributing translations can be found at <http://docs.gho
 - **[develop]https://github.com/MathJax/MathJax/tree/develop)** is the development branch. All work on the next
 release is here. Do **NOT** use this branch for a production site.
 - **[master](https://github.com/MathJax/MathJax)** contains the latest release of MathJax. This branch may be used in production.
-
-
-### References
-
-* https://github.com/blog/1184-contributing-guidelines
-* https://github.com/TryGhost/Ghost/blob/master/CONTRIBUTING.md
-* https://github.com/jden/CONTRIBUTING.md/blob/master/CONTRIBUTING.md
-
 
 
 
@@ -211,3 +185,8 @@ making this community a safe place for you and we've got your back.
 
 Likewise any spamming, trolling, flaming, baiting or other attention-stealing
 behaviour is not welcome.
+
+### References
+
+* Gratitude to the excellent https://github.com/TryGhost/Ghost/blob/master/CONTRIBUTING.md
+* https://github.com/jden/CONTRIBUTING.md/blob/master/CONTRIBUTING.md
