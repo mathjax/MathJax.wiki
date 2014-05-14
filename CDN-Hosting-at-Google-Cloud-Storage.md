@@ -1,4 +1,4 @@
-*Note: these are notes about using Google Cloud Storage as a CDN service. We use GCS in combination with CloudFlare which means we can get away with some things..*
+*Note: these are notes about using Google Cloud Storage as a CDN service. We use GCS in combination with CloudFlare.*
 
 ### Preliminaries
 
