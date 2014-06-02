@@ -13,7 +13,7 @@ Notes:
 
 **This is a one-time task**
 
-The GCS default for access control is private. GCS does allow for ACLs to persist when files are overwritten.
+The GCS default for access control is private. GCS does not allow for ACLs to persist when files are overwritten.
 
 Since we update files in `\latest` with every releases and files in `beta` during beta runs,  we need to prevent GCS from marking those new files as private (breaking public access to the CDN).
 
