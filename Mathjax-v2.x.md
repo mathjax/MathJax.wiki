@@ -1,4 +1,4 @@
-*Note on modus operandi: rename this to `MathJax vN.m` (and update [Mathjax roadmap]) when it's decided so that this page name can be reused*
+*Note on modus operandi: rename this to `MathJax vN.m` (and update [Mathjax blacklog]) when it's decided so that this page name can be reused*
 
 This release focuses on speed improvements.
 
