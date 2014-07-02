@@ -14,7 +14,6 @@
             * [[CDN Hosting at Google Cloud Storage]]
         * [[Performance Discussion]]
         * [[Profiling and Diagnostics Tools]]
-        * [[Configuration Options]]
         * [[Documentation generation guide]]
         * [[Testing]]
             * [[Platforms supported]]
