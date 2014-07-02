@@ -2,13 +2,20 @@
 
 This release focuses on speed improvements.
 
-* HTML-CSS
-  * Eliminating (some) measurements to get HTML-CSS to SVG speed
-    * possibly as first run for...
-* two pass rendering mode
-  * provide 
-* fast and dirty outputs
+## improve HTML-CSS speed
+
+Goal: get HTML-CSS to SVG speed
+
+* Eliminate some measurements
+* eliminate lots of measurements for simple output
+
+## two pass rendering mode
+
+Goal: 
+
+* enable a first, faster but less precise pass, followed by a second, precise pass. 
+* develop “simple” HTML-output (faster but potentially lower quality) 
   * jqmath output
     * (optional: jqmath input)
-  * CSS stylesheet output 
-    * e.g., https://github.com/fred-wang/mathml.css
+  * CSS stylesheet as output 
+    * cf. https://github.com/fred-wang/mathml.css
