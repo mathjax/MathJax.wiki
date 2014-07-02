@@ -1,3 +1,5 @@
+***This page is obsolete and kept for historical reference only***
+
 ### Distribution origin at Rackspace Cloud Files
 
 Note: Rackspace Cloud Files is a storage system and does not formally have a directory structure -- but it simulates one  (see [here](http://www.rackspace.com/blog/nested-folders-in-rackspace-cloud-files/) for more information). Tools such as [Cyberduck](http://cyberduck.ch) or [FireUploader](http://www.fireuploader.com/) efficiently deal with the files hosted on Cloud Files.
