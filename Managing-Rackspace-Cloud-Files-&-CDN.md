@@ -1,4 +1,4 @@
-****This page is outdated and kept for historical reference only.***
+***This page is outdated and kept for historical reference only.***
 
 Note: for further questions, consult the [Rackspace documentation](http://docs.rackspace.com/api/).
 
