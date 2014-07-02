@@ -4,16 +4,15 @@ This release focuses on speed improvements.
 
 ## improve HTML-CSS speed
 
-Goal: get HTML-CSS to SVG speed
+*Goal:* get HTML-CSS to SVG speed
 
 * Eliminate some measurements
 * eliminate lots of measurements for simple output
 
 ## two pass rendering mode
 
-Goal: 
+*Goal:* enable a first, faster but less precise pass, followed by a second, precise pass. 
 
-* enable a first, faster but less precise pass, followed by a second, precise pass. 
 * develop “simple” HTML-output (faster but potentially lower quality) 
   * jqmath output
     * (optional: jqmath input)
