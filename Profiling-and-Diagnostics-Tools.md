@@ -1,0 +1,1 @@
+The MathJax profiler is available at https://github.com/mathjax/MathJax-profiler.
