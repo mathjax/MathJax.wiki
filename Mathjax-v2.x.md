@@ -6,7 +6,7 @@ This release focuses on speed improvements.
 
 *Goal:* get HTML-CSS to SVG speed
 
-* Eliminate some measurements
+* Eliminate some measurements that modern browsers don't need anymore
 * eliminate lots of measurements for simple output
 
 ## two pass rendering mode
