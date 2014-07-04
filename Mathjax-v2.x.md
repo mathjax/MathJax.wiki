@@ -18,3 +18,7 @@ This release focuses on speed improvements.
     * (optional: jqmath input)
   * CSS stylesheet as output 
     * cf. https://github.com/fred-wang/mathml.css
+
+## Leftovers
+
+* ship the new ContentMML extension
