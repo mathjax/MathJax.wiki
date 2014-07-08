@@ -129,14 +129,21 @@ See also [[Accessibility goals]], [this user group discussion](https://groups.go
 
 ###  Extensions
 
-* list of requested extensions / ideas / potential user contributiosn
-  * siunitx
-  * bordermatrix (needs colspan/rowspan?)
+* list of requested extensions / ideas / potential user contributions
+  * LaTeX packages
+     * braket
+     * siunitx
+     * bordermatrix (needs colspan/rowspan?; requested on various SE sites)
+     * algorithms, listings
+     * babel macros (e.g., [Russian (see 6.4)](http://www.ctan.org/tex-archive/macros/latex/contrib/babel-contrib/russian) via twitter)
+     * fontpackages (stmaryd, wasysym etc) via unicode
   * mathapedia (pstricks)
   * SageTeX
   * chemfig
   * Feynman diagrams (cf. http://photino.github.io/jquery-feyn/index.html)
   * chemdoodle, kitware (chemistry)
+  * LaTeX macros for MathML constructs (mtable)
+    * options for TeX packages to benefit from things that are easier in MathML, e.g, equalcolumns/rows
   
 ### Documentation
 
