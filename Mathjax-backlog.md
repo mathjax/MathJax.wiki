@@ -137,6 +137,7 @@ See also [[Accessibility goals]], [this user group discussion](https://groups.go
      * algorithms, listings
      * babel macros (e.g., [Russian (see 6.4)](http://www.ctan.org/tex-archive/macros/latex/contrib/babel-contrib/russian) via twitter)
      * fontpackages (stmaryd, wasysym etc) via unicode
+     * Q-circuit (via xyjax) see [this discussionhttps://groups.google.com/forum/?fromgroups#!searchin/mathjax-users/macros/mathjax-users/ORLZ3Fm1qIs/8kNkSYz_XWgJ
   * mathapedia (pstricks)
   * SageTeX
   * chemfig
