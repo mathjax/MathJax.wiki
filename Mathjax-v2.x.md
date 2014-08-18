@@ -14,7 +14,7 @@ This release focuses on speed improvements.
 *Goal:* enable a first, faster but less precise pass, followed by a second, precise pass. 
 
 * develop “simple” HTML-output (faster but potentially lower quality) 
-  * jqmath output
+  * jqmath(-like) output
     * (optional: jqmath input)
   * CSS stylesheet as output 
     * cf. https://github.com/fred-wang/mathml.css
