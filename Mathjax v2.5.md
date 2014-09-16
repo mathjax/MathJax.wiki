@@ -51,7 +51,7 @@ Download a copy of the CommonHTML branch https://github.com/dpvc/MathJax/tree/co
 
 Use `unpacked/MathJax.js`
 
-Configure the output to CommmonHTML (instead of HTML-CSS), e.g.,
+Configure the output to include the CHTML-preview extension:
 
       <script type="text/x-mathjax-config">
         MathJax.Hub.Config({
