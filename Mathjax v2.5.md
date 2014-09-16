@@ -18,6 +18,7 @@ This release focuses on speed improvements.
   * development in [this branch](https://github.com/dpvc/MathJax/tree/common-html)
 * incorporate two-pass mode
   * see [this extension](https://github.com/dpvc/MathJax/blob/common-html/unpacked/extensions/CHTML-preview.js)
+
 ## Leftovers
 
 * ship the new ContentMML extension
