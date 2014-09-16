@@ -21,3 +21,70 @@ This release focuses on speed improvements.
 ## Leftovers
 
 * ship the new ContentMML extension
+
+## Help for testing the new output mechanisms
+
+### no-reflows
+
+Download a copy of the no-reflows branch from https://github.com/dpvc/MathJax/tree/no-reflows
+
+Use `unpacked/MathJax.js`.
+
+Activate the new configuration option `noReflows`, e.g.,
+
+        <script type="text/x-mathjax-config">
+          MathJax.Hub.Config({
+            jax: ["input/TeX","input/MathML","output/HTML-CSS","output/NativeMML"],
+            extensions: ["tex2jax.js","mml2jax.js","MathMenu.js","MathZoom.js"],
+            tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']], processEscapes: true },
+            "HTML-CSS": {noReflows: true},
+            TeX: {
+              extensions: ["AMSmath.js","AMSsymbols.js","noErrors.js","noUndefined.js"]
+            }
+          });
+        </script>
+
+### two-pass mode
+
+Download a copy of the CommonHTML branch https://github.com/dpvc/MathJax/tree/common-html/
+
+Use `unpacked/MathJax.js`
+
+Configure the output to CommmonHTML (instead of HTML-CSS), e.g.,
+
+      <script type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+          jax: ["input/TeX","input/MathML","output/HTML-CSS"],
+        extensions: ["CHTML-preview.js","tex2jax.js","mml2jax.js","MathMenu.js","MathZoom.js"],
+        tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']], processEscapes: true },
+        TeX: {
+          extensions: ["AMSmath.js","AMSsymbols.js","noErrors.js","noUndefined.js"]
+        }
+        });
+      </script>
+
+before MathJax.js is loaded.
+
+**Note** the `CHTML-preview` extension which sets up a CommonHTML pass followed by a HTML-CSS pass.
+
+### Just the new CommonHTML output (i.e., the first pass above)
+
+
+Download a copy of the CommonHTML branch https://github.com/dpvc/MathJax/tree/common-html/
+
+Use `unpacked/MathJax.js`
+
+Configure the output to CommmonHTML (instead of HTML-CSS), e.g.,
+
+      <script type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+          jax: ["input/TeX","input/MathML","output/CommonHTML"],
+        extensions: ["tex2jax.js","mml2jax.js","MathMenu.js","MathZoom.js"],
+        tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']], processEscapes: true },
+        TeX: {
+          extensions: ["AMSmath.js","AMSsymbols.js","noErrors.js","noUndefined.js"]
+        }
+        });
+      </script>
+
+before MathJax.js is loaded.
