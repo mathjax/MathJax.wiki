@@ -26,7 +26,7 @@ This release focuses on speed improvements.
 
 ### no-reflows
 
-Download a copy of the no-reflows branch from https://github.com/dpvc/MathJax/tree/no-reflows
+Download a copy of our development branch from https://github.com/MathJax/MathJax/tree/develop
 
 Use `unpacked/MathJax.js`.
 
@@ -37,7 +37,7 @@ Activate the new configuration option `noReflows`, e.g.,
             jax: ["input/TeX","input/MathML","output/HTML-CSS","output/NativeMML"],
             extensions: ["tex2jax.js","mml2jax.js","MathMenu.js","MathZoom.js"],
             tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']], processEscapes: true },
-            "HTML-CSS": {noReflows: true},
+            "HTML-CSS": {noReflows: true}, // the important part
             TeX: {
               extensions: ["AMSmath.js","AMSsymbols.js","noErrors.js","noUndefined.js"]
             }
@@ -46,7 +46,7 @@ Activate the new configuration option `noReflows`, e.g.,
 
 ### two-pass mode
 
-Download a copy of the CommonHTML branch https://github.com/dpvc/MathJax/tree/common-html/
+Download a copy of the CommonHTML branch https://github.com/dpvc/MathJax/tree/common-html/ (not yet merged into develop)
 
 Use `unpacked/MathJax.js`
 
