@@ -59,7 +59,7 @@ Configure the output to include the CHTML-preview extension for the HTML-output
 
 before MathJax.js is loaded.
 
-**Note** the `CHTML-preview` extension sets up a CommonHTML pass followed by an HTML-CSS pass.
+**Note** the `CHTML-preview` extension sets up a CommonHTML pass followed by a pass of HTML-CSS or SVG (depending on how you've configured MathJax).
 
 ### Just the new CommonHTML output (i.e., the first pass above)
 
