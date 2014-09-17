@@ -31,17 +31,13 @@ Download a copy of our development branch from https://github.com/MathJax/MathJa
 
 Use `unpacked/MathJax.js`.
 
-Activate the new configuration option `noReflows`, e.g.,
+The new configuration option `noReflows` of the HTML-CSS is on set to `true` by default. But for the record:
 
         <script type="text/x-mathjax-config">
           MathJax.Hub.Config({
-            jax: ["input/TeX","input/MathML","output/HTML-CSS","output/NativeMML"],
-            extensions: ["tex2jax.js","mml2jax.js","MathMenu.js","MathZoom.js"],
-            tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']], processEscapes: true },
+            \\ ...
             "HTML-CSS": {noReflows: true}, // the important part
-            TeX: {
-              extensions: ["AMSmath.js","AMSsymbols.js","noErrors.js","noUndefined.js"]
-            }
+            \\ ...
           });
         </script>
 
@@ -51,25 +47,21 @@ Download a copy of the CommonHTML branch https://github.com/dpvc/MathJax/tree/co
 
 Use `unpacked/MathJax.js`
 
-Configure the output to include the CHTML-preview extension:
+Configure the output to include the CHTML-preview extension for the HTML-output
 
       <script type="text/x-mathjax-config">
         MathJax.Hub.Config({
-          jax: ["input/TeX","input/MathML","output/HTML-CSS"],
-        extensions: ["CHTML-preview.js","tex2jax.js","mml2jax.js","MathMenu.js","MathZoom.js"],
-        tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']], processEscapes: true },
-        TeX: {
-          extensions: ["AMSmath.js","AMSsymbols.js","noErrors.js","noUndefined.js"]
-        }
+          \\ ...
+          extensions: ["CHTML-preview.js"],
+          \\ ...
         });
       </script>
 
 before MathJax.js is loaded.
 
-**Note** the `CHTML-preview` extension which sets up a CommonHTML pass followed by a HTML-CSS pass.
+**Note** the `CHTML-preview` extension sets up a CommonHTML pass followed by an HTML-CSS pass.
 
 ### Just the new CommonHTML output (i.e., the first pass above)
-
 
 Download a copy of the CommonHTML branch https://github.com/dpvc/MathJax/tree/common-html/
 
@@ -80,11 +72,11 @@ Configure the output to CommmonHTML (instead of HTML-CSS), e.g.,
       <script type="text/x-mathjax-config">
         MathJax.Hub.Config({
           jax: ["input/TeX","input/MathML","output/CommonHTML"],
-        extensions: ["tex2jax.js","mml2jax.js","MathMenu.js","MathZoom.js"],
-        tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']], processEscapes: true },
-        TeX: {
-          extensions: ["AMSmath.js","AMSsymbols.js","noErrors.js","noUndefined.js"]
-        }
+          extensions: ["tex2jax.js","mml2jax.js","MathMenu.js","MathZoom.js"],
+          tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']], processEscapes: true },
+          TeX: {
+            extensions: ["AMSmath.js","AMSsymbols.js","noErrors.js","noUndefined.js"]
+          }
         });
       </script>
 
