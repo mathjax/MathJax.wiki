@@ -31,19 +31,19 @@ Download a copy of our development branch from https://github.com/MathJax/MathJa
 
 Use `unpacked/MathJax.js`.
 
-The new configuration option `noReflows` of the HTML-CSS is on set to `true` by default. But for the record:
+Done.
+
+For the record, the new configuration option is called `noReflows` and active by default. But for the record, this is how to switch it off
 
         <script type="text/x-mathjax-config">
           MathJax.Hub.Config({
-            \\ ...
-            "HTML-CSS": {noReflows: true}, // the important part
-            \\ ...
+            "HTML-CSS": {noReflows: false}
           });
         </script>
 
 ### two-pass mode
 
-Download a copy of the CommonHTML branch https://github.com/dpvc/MathJax/tree/common-html/ (not yet merged into develop)
+Download a copy of the CommonHTML branch https://github.com/dpvc/MathJax/tree/common-html/ (not yet merged into develop).
 
 Use `unpacked/MathJax.js`
 
