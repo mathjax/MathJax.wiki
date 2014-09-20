@@ -76,6 +76,7 @@ See also [[Accessibility goals]], [this user group discussion](https://groups.go
     * handing MathML over to AT
     * enable user navigation
     * enable synchronized highlighting 
+    * subexpression APIs
     * embed speech-text generation from AT
     * interact with accessibility preferences coming from AT
     * compatibility with user style sheets
