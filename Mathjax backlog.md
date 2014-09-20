@@ -33,6 +33,7 @@ Use ShadowDOM/webcomponents to make MathJax appear as a seamless polyfill.
 * CSS inheritance
   * getComputedStyle
   * remapping to SVG
+* subexpression APIs
 
 ## Improved loading & typesetting behavior
 
