@@ -1,6 +1,8 @@
 This release focuses on speed improvements.
 
-## improve HTML-CSS speed
+[[Draft for what's new page]]
+
+## Improve HTML-CSS speed
 
 *Goal:* get HTML-CSS to SVG speed
 
@@ -22,6 +24,7 @@ This release focuses on speed improvements.
 ## Leftovers
 
 * ship the new ContentMML extension
+* ship improved Elementary Math extension.
 
 ## Help for testing the new output mechanisms
 
