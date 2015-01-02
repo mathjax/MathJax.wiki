@@ -103,7 +103,7 @@ Fonts
 Localization
 ------------
 
-*   `#979 <https://github.com/mathjax/MathJax/issues/979>`__ Updated locales thanks to Translatewiki.net; add locale to Scots, 
+*   `#979 <https://github.com/mathjax/MathJax/issues/979>`__ Updated locales thanks to Translatewiki.net; activate locales for Scots and Southern Balochi.
 
 APIs
 -----
