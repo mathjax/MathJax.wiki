@@ -1,0 +1,54 @@
+.. _whats-new-2.5:
+
+**************************
+What's New in MathJax v2.5
+**************************
+
+MathJax v2.5 includes a number of new features, as well a more than 70 important bug fixes. The following are some of the highlights.
+
+Features
+--------
+
+* *Speed improvements.* The HTML-CSS output performance was improved by 30-40% (depending on content complexity, with higher gains in more complex content such as very long documents) 
+* *New preview-mode output.* The new CommonHTML output provides a (currently) rougher but 10x faster rendering.
+* *Improved Content MathML support.* Content MathML is now fully supported via a new extension
+* *Improved elementary math support* The experimental support for elementary math elements has improved. Numerous display bugs, line-breaking problems, and interface issues have been resolved; for a detailed listing please check the `release milestone <https://github.com/mathjax/MathJax/issues?milestone=2&state=closed>`__.
+
+Security
+--------
+
+*   `# <https://github.com/mathjax/MathJax/issues/>`__
+
+
+
+Interface
+---------
+
+Line-breaking
+-------------
+
+
+HTML-CSS/SVG/nativeMML display
+------------------------------
+
+TeX emulation
+-------------
+
+
+Asciimath
+---------
+
+MathML Handling
+---------------
+
+Fonts
+-----
+
+
+Localization
+------------
+
+
+
+Misc.
+-----
