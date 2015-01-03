@@ -72,9 +72,9 @@ TeX emulation
 *   `#906 <https://github.com/mathjax/MathJax/issues/906>`__ Allow comma separated parameters in ``\mmlToken``.
 *   `#913 <https://github.com/mathjax/MathJax/issues/913>`__ Allow attributes in ``\mmlToken`` whose defaults are false or blank.
 *   `#972 <https://github.com/mathjax/MathJax/issues/972>`__ Fix autoload of the ``color`` extension.
-*   `#375 <https://github.com/mathjax/MathJax/issues/475>`__ Add ``\{``,``\}``, and ``\\`` to macros working within ``\text{}`` etc.
+*   `#375 <https://github.com/mathjax/MathJax/issues/475>`__ Add ``\{``, ``\}``, and ``\\`` to macros working within ``\text{}`` etc.
 *   `#969 <https://github.com/mathjax/MathJax/issues/969>`__ Fix incorrect spacing with some ``\frac`` constructs.
-*   `#982 <https://github.com/mathjax/MathJax/issues/>982`__ Fix incorrect spacing in ``aligned`` environments.
+*   `#982 <https://github.com/mathjax/MathJax/issues/982>`__ Fix incorrect spacing in ``aligned`` environments.
 
 Asciimath
 ---------
