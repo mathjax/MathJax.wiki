@@ -54,8 +54,6 @@ HTML-CSS/SVG/nativeMML display
 *   `#931 <https://github.com/mathjax/MathJax/issues/931>`__ Fix baseline alignment in Safari 6.2/7.1/8.0.
 *   `#937 <https://github.com/mathjax/MathJax/issues/937>`__ Fix incorrect width in MathJax font data affecting underlining.
 *   `#966 <https://github.com/mathjax/MathJax/issues/966>`__ Fix SVG output overlapping when using prefix notation.
-*   `#975 <https://github.com/mathjax/MathJax/issues/975>`__ Fix preview not clearing with CHTML-preview extension.
-*   `#970 <https://github.com/mathjax/MathJax/issues/970>`__ Fix moveable limits for inline operators in ``CommonHTML`` output.
 
 TeX emulation
 -------------
