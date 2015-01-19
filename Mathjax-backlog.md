@@ -23,17 +23,17 @@ We collect potential future features. Note: This is not a discussion area but a 
     * use specific annotations as preview (image, TeX etc)
 * implement in-table alignments 
 
-## Seamless MathJax
+## API improvements
 
-Use ShadowDOM/webcomponents to make MathJax appear as a seamless polyfill.
-
-* Hide output in ShadowDOM
-* leave (author preferred) source in the LightDOM
-* use mutation observers to pickup rendering
-* CSS inheritance
-  * getComputedStyle
-  * remapping to SVG
+*  ShadowDOM/webcomponents aka make MathJax a seamless polyfill.
+  * Hide output in ShadowDOM
+  * leave (author configured) source in the LightDOM
+* use mutation observers to detect changes to LightDOM (for updates).
+* improve CSS inheritance
+  * e.g., use getComputedStyle to map MathML stylesheets to MathJax output
 * subexpression APIs
+* a method that accepts string input and returns a string containing output (a self-contained SVG, CommonHTML output etc.)
+  * useful for canvas rendering, see [this discussion on mathjax-users](https://groups.google.com/d/msg/mathjax-users/RhWayOM8t_A/gjuEuaX3cdwJ)
 
 ## Improved loading & typesetting behavior
 
