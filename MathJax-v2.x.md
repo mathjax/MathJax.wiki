@@ -1,6 +1,6 @@
 [As usual, rename this page once we have agreed on the version number]
 
-## Road map for 2.x, x>5
+## Road map for 2.x
 
 * Complete CommonHTML output
   * match MathML support of HTML-CSS / SVG
