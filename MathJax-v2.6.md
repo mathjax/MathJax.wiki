@@ -1,6 +1,6 @@
 ## Road map for 2.6
 
-See [the milestone](https://github.com/mathjax/MathJax/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22The+next+release%22)
+Cf. also [the milestone](https://github.com/mathjax/MathJax/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22The+next+release%22)
 
 * Complete CommonHTML output
   * match MathML support of HTML-CSS / SVG
