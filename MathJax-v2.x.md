@@ -11,4 +11,4 @@ See [the milestone](https://github.com/mathjax/MathJax/issues?q=is%3Aopen+is%3Ai
 * Accessibility improvements
   * Fix Menu
   * Expose MathML as data-* attributes (or similarly).
-* integrate first iteration of the [[Semantic Enrichment project]].
+* optional: integrate first iteration of the [[Semantic Enrichment project]].
