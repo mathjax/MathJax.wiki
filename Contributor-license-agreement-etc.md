@@ -4,6 +4,6 @@ Due to the modular structure of MathJax, contributions can come in two distinct 
 
 Contributions of type **(2)** do not require a [contributor license agreement (CLA)](https://en.wikipedia.org/wiki/Contributor_License_Agreement) or copyright assignment agreement (CAA). Such contributions only require the [Apache License 2.0](https://github.com/mathjax/MathJax/blob/master/LICENSE). Because of Section 5 of the [Apache License 2.0](https://github.com/mathjax/MathJax/blob/master/LICENSE)), the contributor’s active decision to submit code to MathJax (e.g., via a pull request) should be sufficient.
 
-If you want to contribute to the core of MathJax, please sign the CLA at http://www.mathjax.org/cla. You will receive a confirmation email after signing. If you are submitting code as an employee, we'll get in touch with you to sort out the details.
+If you want to contribute to the core of MathJax, please sign the CLA at http://www.mathjax.org/cla. You will receive a confirmation email after signing. If you are submitting code as an employee of another entity, we'll get in touch with you to sort out the details.
 
 Thank you for contributing to MathJax!
