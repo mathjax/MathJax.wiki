@@ -1,4 +1,4 @@
-**This proposal is in its very early stages and will change considerably"
+**This proposal is in its very early stages and will change considerably**
 
 Simple starting example: `a+b+c` which might be realized as
 
