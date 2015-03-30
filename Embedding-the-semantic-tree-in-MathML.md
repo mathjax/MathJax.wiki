@@ -1,6 +1,4 @@
-[OP on mathjax-dev](https://groups.google.com/forum/#!topic/mathjax-dev/BpP3bF-NvaY)
-
-Starting example: `a+b+c` which might be realized as
+Simple starting example: `a+b+c` which might be realized as
 
 ```html
 <math>
@@ -24,13 +22,13 @@ which would yield [a semantic tree](https://github.com/zorkow/speech-rule-engine
 which could be embedded as follows
 
 ```html
-<math>
-  <mrow data-math-semantic-parent="sum" data-math-semantic-children="3">
-     <mi data-math-semantic-child>a</mi>
-     <mo data-math-semantic-operator>+</mo>
-     <mi data-math-semantic-child>b</mi>
-     <mo data-math-semantic-operator>+</mo>
-     <mi data-math-semantic-child>c</mi>
+<math id=0>
+  <mrow id=1 data-math-semantic-parent="3,5" data-math-semantic-children="2,4,6">
+     <mi id=2 data-math-semantic-child>a</mi>
+     <mo id=3 data-math-semantic-operator="sum(meaning),+(type)">+</mo>
+     <mi id=4 data-math-semantic-child>b</mi>
+     <mo id=5 data-math-semantic-operator="sum,+">+</mo>
+     <mi id=6 data-math-semantic-child>c</mi>
   </mrow>
 </math>
 ```
@@ -38,8 +36,8 @@ which could be embedded as follows
 In other words, 
 
 * add mrows when necessary for semantic-tree-nodes with children
-* identify children
-* do some countin.
+* identify parent and children
+* use "standard" MathML tree numbering (IDs) (Texthelp/DSI/MathJax conversation but simplified).
 
 The hope is that this simple parent/child structure works well recursively, e.g.,
 
@@ -75,22 +73,22 @@ would lead to a semantic tree of
 and we simply start from the leafs adding an mrow for * etc. to get
 
 ```html
-<math>
-<mrow  data-math-semantic-parent="sum" data-math-semantic-children="3">
-  <mi  data-math-semantic-child> a</mi>
-  <mo  data-math-semantic-operator>+</mo>
-  <mrow  data-math-semantic-parent="product" data-math-semantic-children="2">
-    <mi data-math-semantic-child>b</mi>
-    <mo data-math-semantic-operator>&#x22C5;</mo>
-    <mi data-math-semantic-child>d</mi>
+<math id=0>
+<mrow id=1 data-math-semantic-parent="3,8" data-math-semantic-children="2,4,9">
+  <mi id=2 data-math-semantic-child>a</mi>
+  <mo id=3 data-math-semantic-operator="sum,+">+</mo>
+  <mrow id=4 data-math-semantic-child data-math-semantic-parent="6" data-math-semantic-children="5,7">
+    <mi id=5 data-math-semantic-child>b</mi>
+    <mo id=6 data-math-semantic-operator="product,⋅">&#x22C5;</mo>
+    <mi id=7 data-math-semantic-child>d</mi>
   </mrow>
-  <mo data-math-semantic-operator>+</mo>
-  <mi data-math-semantic-child>c</mi>
+  <mo id=8 data-math-semantic-operator="sum,+">+</mo>
+  <mi id=9 data-math-semantic-child>c</mi>
 </mrow>
 </math>
 ```
 
-This is assuming the MathML tree numbering (IDs) that Neil, Davide and the folks at Texthelp designed.
+
 
 Questions:
 
