@@ -20,11 +20,6 @@ Many projects use only a single master code line and don't maintain release bran
 
 The following is quoted from http://nvie.com/posts/a-successful-git-branching-model/, Published: January 05, 2010
 
-#### At a glance
-
-http://nvie.com/img/2009/12/Screen-shot-2009-12-24-at-11.32.03.png
-
-
 #### Decentralized but centralized
 
 The repository setup that we use and that works well with this branching
