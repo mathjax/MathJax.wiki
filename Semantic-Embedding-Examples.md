@@ -1,7 +1,10 @@
 Some simple examples of embedded semantic tree. Note that for readability the attributes have been abbreviated.
 
 A list of issues:
+* Currently I am rebuilding the MathML tree, by cloning the original node. Is that what we want?
+* What do we do with empty element or empty mrows. For illustration see below on Implicit multiplication.
 * 
+
 
 ## Single Operation
 
