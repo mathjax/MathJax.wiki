@@ -1,4 +1,7 @@
-Some simple examples of embedded semantic tree. Note that for readability the attributes have been abbreviated
+Some simple examples of embedded semantic tree. Note that for readability the attributes have been abbreviated.
+
+A list of issues:
+* 
 
 ## Single Operation
 
