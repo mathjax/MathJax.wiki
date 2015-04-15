@@ -7,6 +7,7 @@
         * [[Release Process Checklist]]
         * [[Documentation Update Process]]
         * [[Source Control Policies]]
+        * [[GitHub Policies]]
      * [[Design Documents]]
         * [[MathJax Roadmap]]
         * [[CDN Hosting]]
