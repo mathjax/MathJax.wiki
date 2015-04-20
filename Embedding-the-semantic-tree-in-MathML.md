@@ -90,8 +90,6 @@ and we simply start from the leafs adding an mrow for * etc. to get
 </math>
 ```
 
-Some automatically generated [examples](https://github.com/mathjax/MathJax/wiki/Semantic-Embedding-Examples).
-
 Questions:
 
 * Is this too simplistic?
