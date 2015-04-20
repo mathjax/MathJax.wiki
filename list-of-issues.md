@@ -8,5 +8,6 @@
     * Current solution: Turn them into explicit elements. E.g., mo with invisible times.
 * Usually the MathML does not change significantly. There are exceptions, though. 
     * [[Mmultiscripts example]]
+* [[Extra mrow within a math tag]]?
 * The [[msubsup issue]].
 
