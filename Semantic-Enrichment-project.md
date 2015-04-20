@@ -8,4 +8,6 @@ We will additionally create two applications to leverage the heuristics
 See also 
 
 * [[Embedding the semantic tree in MathML]]
-* [grammar](https://github.com/zorkow/speech-rule-engine/blob/sloan_branch/doc/grammar.tex)
+* Some automatically generated [[semantic embedding examples]].
+* A [[list of issues]] and points for discussion.
+* [Grammar](https://github.com/zorkow/speech-rule-engine/blob/sloan_branch/doc/grammar.tex) or transformation rules.
