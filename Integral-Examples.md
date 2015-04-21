@@ -1,3 +1,5 @@
+Example page. Back to [[Semantic Embedding Examples]].
+
 # Integral Examples
 
 ## Example 1
