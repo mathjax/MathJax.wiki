@@ -370,3 +370,4 @@ Semantically enriched MathML:
 
 ```
 
+[[Integral Examples]]
