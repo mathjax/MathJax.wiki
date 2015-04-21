@@ -6,6 +6,7 @@
     * We make shallow clones of all other nodes.
 * What do we do with empty elements. Examples are [[implicit multiplication]], [[function application]].
     * Current solution: Turn them into explicit elements. E.g., mo with invisible times.
+    * Have an option to switch on/off. Add extra attribute on inserted element.
 * Usually the MathML does not change significantly. There are exceptions, though. 
     * [[Mmultiscripts example]]
 * [[Extra mrow within a math tag]]?
