@@ -12,7 +12,7 @@ Simple starting example: `a+b+c` which might be realized as
 </math>
 ```
 
-which would yield [a semantic tree](https://github.com/zorkow/speech-rule-engine/blob/sloan_branch/doc/grammar.tex] looking like
+which would yield [a semantic tree](https://github.com/zorkow/speech-rule-engine/blob/sloan_branch/doc/grammar.tex) looking like
 
 ```
 + 
