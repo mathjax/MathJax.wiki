@@ -1,5 +1,8 @@
 Example page. Back to [[Semantic Embedding Examples]].
 
+(Outdated! Integrals have changed now!)
+
+
 # Integral Examples
 
 ## Example 1
