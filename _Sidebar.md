@@ -10,6 +10,7 @@
         * [[GitHub]]
      * [[Design Documents]]
         * [[MathJax Roadmap]]
+        * [[Semantic Enrichment project]]
         * [[CDN Hosting]]
             * [[CDN requirements]]
             * [[CDN Hosting at Google Cloud Storage]]
