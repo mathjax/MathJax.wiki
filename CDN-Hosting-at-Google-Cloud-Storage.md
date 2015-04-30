@@ -17,7 +17,7 @@ Notes:
 
 The basic recursive operation is
 
-        gsutil -m cp -vrz js latest gs://cdn.mathjax.org/mathjax/
+        gsutil -m cp -rz js latest gs://cdn.mathjax.org/mathjax/
 
 **Note: not all metadata is preserved by default**, especially when updating a bucket from local files. The previous sections take care of public access, caching, CORS; see below for mime-types.
 
