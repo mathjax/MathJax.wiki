@@ -9,5 +9,6 @@ See also
 
 * [[Embedding the semantic tree in MathML]]
 * Some automatically generated [[semantic embedding examples]].
+  * A live sample http://codepen.io/pkra/pen/RPPWdO
 * A [[list of issues]] and points for discussion.
 * [Grammar](https://github.com/zorkow/speech-rule-engine/blob/sloan_branch/doc/grammar.tex) or transformation rules.
