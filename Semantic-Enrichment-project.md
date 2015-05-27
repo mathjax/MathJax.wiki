@@ -13,3 +13,7 @@ See also
 * A [[list of issues]] and points for discussion.
 * [Grammar](https://github.com/zorkow/speech-rule-engine/blob/sloan_branch/doc/grammar.tex) or transformation rules.
 * [repository to organize and demo the responsive rendering](https://github.com/mathjax/MathJax-RespEq)
+* Applications
+  * accessibility component
+  * responsive rendering component
+    * https://github.com/mathjax/MathJax-RespEq
