@@ -1,4 +1,4 @@
-Thanks to generous support from the Sloan Foundation, we will develop semantic heuristics for Presentation MathML and develop an embedding of the semantic information to make it usable for other applications. 
+Thanks to generous support from the Alfred P. Sloan Foundation, we will develop semantic heuristics for Presentation MathML and develop an embedding of the semantic information to make it usable for other applications. 
 
 We will additionally create two applications to leverage the heuristics
 
