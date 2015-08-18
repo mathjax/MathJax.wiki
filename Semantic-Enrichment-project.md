@@ -2,17 +2,14 @@ Thanks to generous support from the Sloan Foundation, we will develop semantic h
 
 We will additionally create two applications to leverage the heuristics
 
-* an out-of-the-box accessibility solution 
-* "responsive equations", a new rendering mode for mobile devices
+* Responsive Equations, a new rendering mode for small screens
+    * [Repository incl. live demos](https://github.com/mathjax/MathJax-RespEq)
+* Out-of-the-box accessibility solution 
 
-See also 
-
-* [[Embedding the semantic tree in MathML]]
-* Some automatically generated [[semantic embedding examples]].
-  * A live sample http://codepen.io/pkra/pen/RPPWdO
-* A [[list of issues]] and points for discussion.
-* [Grammar](https://github.com/zorkow/speech-rule-engine/blob/sloan_branch/doc/grammar.tex) or transformation rules.
-* Applications
-  * accessibility component
-  * responsive rendering component
-    * [repo incl. demos](https://github.com/mathjax/MathJax-RespEq)
+* The core semantic work
+  * [[Embedding the semantic tree in MathML]]
+  * Some automatically generated [[semantic embedding examples]].
+    * A live sample http://codepen.io/pkra/pen/RPPWdO
+    * Also built into the demos in https://github.com/mathjax/MathJax-RespEq
+  * A [[list of issues]] and points for discussion.
+  * [Grammar](https://github.com/zorkow/speech-rule-engine/blob/sloan_branch/doc/grammar.tex) or transformation rules.
