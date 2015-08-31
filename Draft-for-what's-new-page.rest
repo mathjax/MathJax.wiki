@@ -27,6 +27,8 @@ Numerous display bugs, line-breaking problems, and interface issues have been re
 Interface
 ---------
 
+*   `#1088 <https://github.com/mathjax/MathJax/issues/1088>`__  MathJax Menu: drop PNG images in menu.
+
 Line-breaking
 -------------
 
