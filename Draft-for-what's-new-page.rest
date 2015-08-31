@@ -59,6 +59,7 @@ MathML Handling
 
 *   `#1072 <https://github.com/mathjax/MathJax/issues/1072>`__ Right-justify prescripts in ``mmultiscript`` elements (after clarification in MathML 3 editors' draft); cf. #956.
 *   `#1089  <https://github.com/mathjax/MathJax/issues/1089>`__ Fix ``toMathML`` changing ``<malignedgroup>`` to ``<malign>``
+*   `#1188  <https://github.com/mathjax/MathJax/issues/1188>`__ Fix ``mmultiscripts`` with odd number of post-scripts not rendering correctly.
 
 Fonts
 -----
