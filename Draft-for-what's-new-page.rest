@@ -73,3 +73,4 @@ Misc.
 -----
 
 *   `#1074 <https://github.com/mathjax/MathJax/issues/1074>`__  Fix regression in v2.5 regarding MathPlayer on IE9.
+*   `#1036  <https://github.com/mathjax/MathJax/issues/1036>`__  Improve CDN rollover behavior.
