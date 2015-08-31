@@ -33,7 +33,8 @@ Line-breaking
 HTML-CSS/SVG/nativeMML display
 ------------------------------
 
-*   `#596 <https://github.com/mathjax/MathJax/issues/596>`__ Fix overlapping equation labels in SVG output
+*   `#596 <https://github.com/mathjax/MathJax/issues/596>`__ SVG Output: Fix overlapping equation labels in SVG output
+*   `#994 <https://github.com/mathjax/MathJax/issues/994>`__ SVG Output: Change default `blacker` setting to `1`.
 
 TeX emulation
 -------------
