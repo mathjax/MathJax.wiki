@@ -79,6 +79,7 @@ Localization
 APIs
 -----
 
+*   `#1216 <https://github.com/mathjax/MathJax/issues/1216>`__ Add debugging tips to console output.
 
 Misc.
 -----
