@@ -33,6 +33,7 @@ Line-breaking
 HTML-CSS/SVG/nativeMML display
 ------------------------------
 
+*   `#596 <https://github.com/mathjax/MathJax/issues/596>`__ Fix overlapping equation labels in SVG output
 
 TeX emulation
 -------------
@@ -51,6 +52,8 @@ MathML Handling
 
 Fonts
 -----
+
+*   `#928 <https://github.com/mathjax/MathJax/issues/928>`__ Add data for stretchy U+2322 (FROWN), U+2323 (SMILE), and also U+2312 (ARC) to be aliases for the top and bottom parentheses. This enables stretchy `&frown;`; cf. also #567.
 
 
 Localization
