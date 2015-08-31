@@ -23,10 +23,6 @@ Features
 Numerous display bugs, line-breaking problems, and interface issues have been resolved; for a detailed listing please check the `release milestone <https://github.com/mathjax/MathJax/issues?q=milestone%3A%22MathJax+v2.6%22+is%3Aclosed>`__.
 
 
-SAMPLE
-
-*   `#834 <https://github.com/mathjax/MathJax/issues/834>`__ Fix incorrect line-width when zooming which can cause line-breaking problems.
-
 Interface
 ---------
 
@@ -41,6 +37,7 @@ HTML-CSS/SVG/nativeMML display
 TeX emulation
 -------------
 
+*   `#567 <https://github.com/mathjax/MathJax/issues/567>`__ Add macro for `overparen` and `underparen` to provide stretchy arcs above/below
 
 Asciimath
 ---------
