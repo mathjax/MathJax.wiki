@@ -19,6 +19,7 @@ Features
 
   * *Screenreader compatibility.* The new `AssistiveMML` extension enables compatibility with most MathML-capable screenreaders by inserting visually-hidden MathML alongside MathJax's visual output. See `some link`_ for details on the expected behavior as well as background on the limitations due to lack of web standards and browser/OS technology. 
   * *Accesssible UI.* We have improved the accessibility of the MathJax menu to enable assistive technology users to easily use access its features.
+* *Deprecated Feature: MMLorHTML extension.* We have deprecated the `MMLorHTML` extension. For a detailed guide on configuring MathJax to choose different outputs on different browsers, please see `some page `_
 
 Numerous display bugs, line-breaking problems, and interface issues have been resolved; for a detailed listing please check the `release milestone <https://github.com/mathjax/MathJax/issues?q=milestone%3A%22MathJax+v2.6%22+is%3Aclosed>`__.
 
@@ -74,3 +75,4 @@ Misc.
 
 *   `#1074 <https://github.com/mathjax/MathJax/issues/1074>`__  Fix regression in v2.5 regarding MathPlayer on IE9.
 *   `#1036  <https://github.com/mathjax/MathJax/issues/1036>`__  Improve CDN rollover behavior.
+*   `#1085 <https://github.com/mathjax/MathJax/issues/1085>`__  Fix detection of Windows Phone mobile IE.
