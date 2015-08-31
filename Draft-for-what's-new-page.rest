@@ -80,8 +80,9 @@ APIs
 Misc.
 -----
 
-*   `#1074 <https://github.com/mathjax/MathJax/issues/1074>`__  Fix regression in v2.5 regarding MathPlayer on IE9.
-*   `#1036  <https://github.com/mathjax/MathJax/issues/1036>`__  Improve CDN rollover behavior.
-*   `#1085 <https://github.com/mathjax/MathJax/issues/1085>`__  Fix detection of Windows Phone mobile IE.
-*   `#1155 <https://github.com/mathjax/MathJax/issues/1155>`__  Work around websites using user agent filtering
-*   `#1173 <https://github.com/mathjax/MathJax/issues/1173>`__   Avoid warning message in debug mode.
+*   `#1074 <https://github.com/mathjax/MathJax/issues/1074>`__ Fix regression in v2.5 regarding MathPlayer on IE9.
+*   `#1036  <https://github.com/mathjax/MathJax/issues/1036>`__ Improve CDN rollover behavior.
+*   `#1085 <https://github.com/mathjax/MathJax/issues/1085>`__ Fix detection of Windows Phone mobile IE.
+*   `#1155 <https://github.com/mathjax/MathJax/issues/1155>`__ Work around websites using user agent filtering
+*   `#1173 <https://github.com/mathjax/MathJax/issues/1173>`__ Avoid warning message in debug mode.
+*   `#1208 <https://github.com/mathjax/MathJax/issues/1208>`__ CHTML preview sets chunking parameters even when disabled. 
