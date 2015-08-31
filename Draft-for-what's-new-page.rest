@@ -72,3 +72,4 @@ APIs
 Misc.
 -----
 
+*   `#1074 <https://github.com/mathjax/MathJax/issues/1074>`__  Fix regression in v2.5 regarding MathPlayer on IE9.
