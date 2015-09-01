@@ -30,9 +30,6 @@ Interface
 
 *   `#1088 <https://github.com/mathjax/MathJax/issues/1088>`__  MathJax Menu: drop PNG images in menu.
 
-Line-breaking
--------------
-
 
 HTML-CSS/SVG/nativeMML display
 ------------------------------
@@ -59,6 +56,7 @@ TeX emulation
 Asciimath
 ---------
 
+* `asciimath/#31 <https://github.com/asciimath/asciimathml/issues/31>`__ Add support for ``overparen``, ``underparen`` to produce ``mover`` and ``munder`` constructs.
 
 
 MathML Handling
@@ -96,5 +94,5 @@ Misc.
 *   `#1085 <https://github.com/mathjax/MathJax/issues/1085>`__ Fix detection of Windows Phone mobile IE.
 *   `#1155 <https://github.com/mathjax/MathJax/issues/1155>`__ Work around websites using user agent filtering
 *   `#1173 <https://github.com/mathjax/MathJax/issues/1173>`__ Avoid warning message in debug mode.
-*   `#1208 <https://github.com/mathjax/MathJax/issues/1208>`__ CHTML preview sets chunking parameters even when disabled. 
+*   `#1208 <https://github.com/mathjax/MathJax/issues/1208>`__ Fix CHTML preview setting chunking parameters even when disabled. 
 *   `#1214 <https://github.com/mathjax/MathJax/issues/1214>`__ semi-slim official MathJax repository for bower; use ``bower install components/MathJax`` for a copy without PNG fonts. Thanks to `@minrk https://github.com/minrk`__!
