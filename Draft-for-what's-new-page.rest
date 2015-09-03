@@ -22,7 +22,7 @@ Features
 * *Deprecated Feature: MMLorHTML extension.* We have deprecated the ``MMLorHTML`` extension. For a detailed guide on configuring MathJax to choose different outputs on different browsers, please see `some page `_
 * *Semi-slim MathJax repository for bower*. You can now use ``bower install components/MathJax`` for a clean fork without PNG fonts. Thanks to `@minrk https://github.com/minrk`__ from the IPython/Jupyter team and `components https://github.com/components`__!
 
-Numerous display bugs, line-breaking problems, and interface issues have been resolved; for a detailed listing please check the `release milestone <https://github.com/mathjax/MathJax/issues?q=milestone%3A%22MathJax+v2.6%22+is%3Aclosed>`__.
+Numerous bugs and issues have also been resolved; for a detailed listing please check the `release milestone <https://github.com/mathjax/MathJax/issues?q=milestone%3A%22MathJax+v2.6%22+is%3Aclosed>`__.
 
 
 Interface
