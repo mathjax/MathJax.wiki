@@ -65,7 +65,7 @@ MathML Handling
 *   `#1072 <https://github.com/mathjax/MathJax/issues/1072>`__ Right-justify prescripts in ``mmultiscript`` elements (after clarification in MathML 3 editors' draft); cf. #956.
 *   `#1089  <https://github.com/mathjax/MathJax/issues/1089>`__ Fix ``toMathML`` from changing ``<maligngroup>`` to ``<malign>``
 *   `#1188  <https://github.com/mathjax/MathJax/issues/1188>`__ Fix ``mmultiscripts`` with odd number of post-scripts not rendering correctly.
-*   `#1231  <https://github.com/mathjax/MathJax/issues/1231>`__ Fix `<math>` element not being treated as an `<mrow>` for embellished operator spacing.
+*   `#1231  <https://github.com/mathjax/MathJax/issues/1231>`__ Fix ``<math>`` element not being treated as an ``<mrow>`` for embellished operator spacing.
 *   `#1233  <https://github.com/mathjax/MathJax/issues/1233>`__ Make maligngroup and malignmark be self-closing in MathML input.
 *   `#1238  <https://github.com/mathjax/MathJax/issues/1238>`__ Fix Content MathML extension not handling namespace prefixes.
 
