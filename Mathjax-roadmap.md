@@ -1,5 +1,6 @@
 [[MathJax Backlog]]
 
+* [[MathJax v3.0]]
 * [[MathJax v2.x]]
 * [[MathJax v2.6]]
 * [[MathJax v2.5]]
