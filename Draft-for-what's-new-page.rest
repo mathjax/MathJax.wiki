@@ -18,7 +18,7 @@ Features
 
   * *Responsive Equations.* An innovative responsive rendering of mathematical content through collapsing and exploration of subexpressions.
   * *Universal aural Rendering.* An aural rendering tool providing on-the-fly speech-text for mathematical content and its subexpressions using various rule sets.
-  * *Full Exploration.* An exploration tool, allowing for meaningful exploration of mathematical content including multiple highlighting features and synchronized aural rendering.
+  * *Full Exploration.* A fully accessible exploration tool, allowing for meaningful exploration of mathematical content including multiple highlighting features and synchronized aural rendering.
   * For more information check the `release announcement <https://www.mathjax.org/mathjax-accessibility-extensions-v1-now-available/>`__ and the dedicated repository at `github.com/mathjax/mathjax-a11y <https://github.com/mathjax/MathJax-a11y>`__.
 
 For a detailed listing please check the `release milestone <https://github.com/mathjax/MathJax/milestone/14?closed=1>`__.
