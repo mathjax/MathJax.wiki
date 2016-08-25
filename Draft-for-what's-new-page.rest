@@ -62,7 +62,7 @@ HTML/SVG/nativeMML display
 * `#1547 <https://github.com/mathjax/MathJax/issues/1547>`__ HTML-CSS output: improve line breaks within fractions.
 * `#1549 <https://github.com/mathjax/MathJax/issues/1549>`__ All outputs: Improve determination of line-breaking parent element.
 * `#1550 <https://github.com/mathjax/MathJax/issues/1550>`__ CommonHTML output: Improve vector arrow positioning.
-* `#1552 <https://github.com/mathjax/MathJax/issues/1552>`__ All outputs: Handle ``href``s correctly when line breaking.
+* `#1552 <https://github.com/mathjax/MathJax/issues/1552>`__ All outputs: Handle ``href`` correctly when line breaking.
 * `#1574 <https://github.com/mathjax/MathJax/issues/1574>`__ HTML-CSS and SVG output: Use ``currentColor`` for ``menclose`` with no ``mathcolor``.
 * `#1595 <https://github.com/mathjax/MathJax/issues/1595>`__ CommonHTML output: Properly scale elements with ``font-family`` specified.
 
