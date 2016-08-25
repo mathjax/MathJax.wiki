@@ -80,9 +80,9 @@ TeX emulation
 * `#1537 <https://github.com/mathjax/MathJax/issues/1537>`__ mhchem: add config parameter to select mhchem v3.0.
 * `#1596 <https://github.com/mathjax/MathJax/issues/1596>`__ Prevent ``\require{mhchem}`` to override one already loaded.
 * `#1551 <https://github.com/mathjax/MathJax/issues/1551>`__ Allow ``<wbr>`` in TeX code.
-* `#1565 <https://github.com/mathjax/MathJax/issues/1565>`__ Handle ``\\ `` in macro definitions.
+* `#1565 <https://github.com/mathjax/MathJax/issues/1565>`__ Handle ``\+SPACE`` in macro definitions.
 * `#1569 <https://github.com/mathjax/MathJax/issues/1569>`__ Treat control sequences as a unit when matching a macro template.
-* `#1587 <https://github.com/mathjax/MathJax/issues/1587>`__ Make sure ``trimSpaces()`` doesn't remove tailing space in ``\\ ``.
+* `#1587 <https://github.com/mathjax/MathJax/issues/1587>`__ Make sure ``trimSpaces()`` doesn't remove tailing space in ``\+SPACE``.
 * `#1602 <https://github.com/mathjax/MathJax/issues/>`__ Handle ``\ref`` properly when there is a ``<base>`` tag.
 
 
