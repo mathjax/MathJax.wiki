@@ -29,7 +29,7 @@ When you save your changes version, GitHub automatically creates a fork (if it d
      * Create a "What's new"-page for the new release.
      * Document all new features.
      * Note: The `master` branch will always be the one to keep up-to-date, being visible at docs.mathjax.org/en/latest.
-1. Upon release, merge `vN.m-latest` back into `master`.
+1. Upon a non-beta release, merge `vN.m-latest` back into `master`.
 1. Check if docs.mathjax.org has successfully built `vN.m-latest` and `master` at docs.mathjax.org
 
 ### Release process checklist -- git version
