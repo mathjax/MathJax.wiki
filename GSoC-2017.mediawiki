@@ -1,10 +1,14 @@
-We have submitted an application for GSoC 2017. This wiki page helps students get started with their proposals.
-
-
 ## Overview
 
-* Code of conduct
-* Get in touch 
+We have submitted an application for GSoC 2017. This wiki page helps students get started with their proposals.
+
+## Get in touch 
+
+## Code of Conduct
+
+We expect everyone working on MathJax to follow our [Code of Conduct](https://github.com/mathjax/MathJax/blob/master/CONTRIBUTING.md#conduct)
+
+When in doubt, please reach out to the team on the mathjax-dev list or even personally.
 
 ## Project ideas
 
