@@ -1,0 +1,32 @@
+We have submitted an application for GSoC 2017. This wiki page helps students get started with their proposals.
+
+
+## Overview
+
+* Code of conduct
+* Get in touch 
+* 
+
+## Project ideas
+
+Over its 7 years, MathJax has grown considerably, but its modular structure allows you to work on individual parts efficiently. 
+
+MathJax consists of several (main) projects: 
+
+* "core" [MathJax](mathjax/mathjax) (you're here!)
+  * [our backlog](https://github.com/mathjax/MathJax/milestone/10) which consists mainly of feature request
+  * some example from there:
+    * [meta issue for specific LaTeX packages](https://github.com/mathjax/MathJax/issues/1127)
+    * [better copy&paste](https://github.com/mathjax/MathJax/issues/1117)
+    * ["elementary math" support](https://github.com/mathjax/MathJax/issues/1101)
+    * [discoverable UI](https://github.com/mathjax/MathJax/issues/1114)
+* [mathjax-node](https://github.com/mathjax/MathJax-node), our NodeJS APIs
+  * in particular check [feature requests](https://github.com/mathjax/MathJax-node/issues?q=is%3Aissue+is%3Aopen+label%3A%22Feature+Request%22)
+* [mathjax-a11y](https://github.com/mathjax/MathJax-a11y), our full-fledged, client-side accessibility extensions
+  * Check also their sister project, [speech-rule-engine](https://github.com/zorkow/speech-rule-engine).
+* [mathjax-dev](https://github.com/mathjax/MathJax-dev), our build tools
+  * in particular [improving our font tool chain](https://github.com/mathjax/MathJax-dev/issues/13)
+* [mathjax-test](https://github.com/mathjax/MathJax-test), our test suite, which will be completely overhauled as part of our v3.0 work this year.
+* Many of our [third-party extensions](https://github.com/mathjax/MathJax-third-party-extensions) are also interesting.
+ 
+But most of all, we are very open to your own ideas for working on MathJax so get in touch and we'll take it from there.
