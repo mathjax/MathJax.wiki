@@ -5,7 +5,6 @@ We have submitted an application for GSoC 2017. This wiki page helps students ge
 
 * Code of conduct
 * Get in touch 
-* 
 
 ## Project ideas
 
