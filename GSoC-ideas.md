@@ -1,6 +1,8 @@
-## MathJax's Google Summer of Code 2017
+## MathJax's Google Summer of Code ideas
 
 We have submitted an application as an organization for GSoC 2017. This wiki page helps you get started with your proposals as student.
+
+**Update** MathJax didn't make the cut in its first application. We'll look forward to updating this next year.
 
 These ideas are suggestions that we think would make good GSoC projects. They are only meant to be a starting point. Check out our proposal template, and feel free to open an issue to ask questions or discuss other ideas.
 
