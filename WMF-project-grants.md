@@ -4,7 +4,7 @@
 ## backup application 
 
 
-## page 
+## Step 1
 
 ### proposal title 
 
@@ -28,7 +28,7 @@ We propose to implement two features in MathJax and its tool chain to enable bet
 
 For "elementary math" support, we similarly plan to implement a pre-processor for the relevant parts of the MathML specification as well as a set of TeX macros for authoring.
 
-## page
+## Step 2
 
 ### Applicant type
 
@@ -50,7 +50,7 @@ Better math support for non-Latin languages across Wikimedia communities.
 
 
 
-## page 
+## Step 3 
 
 ### How will you know if you have met your goals?
 
@@ -75,9 +75,9 @@ Total: XXX USD
 
 We have been in close contact with WMF developers and the volunteer developers of the MediaWiki Math Extension for several years. Both of these groups have offered to help with the interaction with the wider community.
 
-## page  
+## Step 4  
 
-Participants 
+### Participants 
 
 The main grantee should be the American Mathematical Society as managing partner of the MathJax Consortium. 
 
