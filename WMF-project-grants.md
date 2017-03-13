@@ -9,9 +9,9 @@ For MathJax:
     * improve dev tools for adding new fonts
     * add fonts for better Unicode coverage (in particular for the above)
     * better font-mixing / fallback behavior so that "non-math" fonts (e.g., the surrounding text font) can be used without losing functionality
-* elementary MathML support?
-  * rendering support
-  * TeX macro support
+  * elementary MathML support?
+    * rendering support
+    * TeX macro support
 * compatibility between mathoid and MathJax v3
   * new features (like the above) will very likely be v3-only
     * => ensure that the v3 design aligns with mathoid's requirements
