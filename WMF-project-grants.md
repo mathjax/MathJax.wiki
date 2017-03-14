@@ -1,5 +1,6 @@
 [WMF project grants](https://meta.wikimedia.org/wiki/Grants:Project)
 
+[Draft on wikimedia](https://meta.wikimedia.org/wiki/Grants:Project/Improve_internationalization_of_math_support)
 
 ## backup application 
 
