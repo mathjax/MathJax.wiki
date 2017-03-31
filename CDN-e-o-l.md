@@ -22,6 +22,7 @@
       * links to `/test` => link to GitHub source (or rawgit.com?)
   * maybe add a specialized page or warning on frontpage?
   * also point to slimmer downloads such as the NPM tarballs
+  * TODO handle `https://cdn.mathjax.org/mathjax/1.0-latest/zip/MathJax-v1.0.1a.zip` and `https://cdn.mathjax.org/mathjax/1.0-latest/zip/MathJax-Font-Update.zip`
 * update cdnjs 
    * add third party extensions
 * other tasks
