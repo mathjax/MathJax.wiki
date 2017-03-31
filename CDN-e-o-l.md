@@ -49,15 +49,13 @@ The MathJax Consortium and its team have come to the decision that our resources
 
 We are proud of what the MathJax CDN has accomplished for mathematics on the web and we are grateful for everyone who has made use of it. We hope we can help everyone migrate to a new setup quickly and efficiently over the coming weeks.
 
-We believe the loss to the community will be limited by the many good alternatives that exist - we outline several options below.
+We believe there will be no loss to the community thanks to the many good alternatives that exist - we outline several options below.
 
-## Transitioning from the MathJax CDN
+## Alternative CDN providers
 
-### Switch to another CDN
+The easiest way for most site owners will be to simply switch to another CDN provider. We recommend [cdnjs](https://cdnjs.com) which uses CloudFlare for delivery and thus provides the same level of quality as our own CDN. We have been in touch with cdnjs's maintainers and will help push future MathJax release to cdnjs.
 
-The easiest way for most site owners will be to simply switch to another CDN provider. We recommend [cdnjs](https://cdnjs.com) which uses CloudFlare for delivery and thus provides the same level of quality as our own CDN. We have been in touch with cdnjs's maintainers and will help push our future release to cdnjs.
-
-For example, if you have been using MathJax v2.7.0, change
+For example, if you have been using the latest MathJax version (v2.7.0) change
 
 ```
 <script type="text/javascript" async
@@ -73,7 +71,7 @@ to
 </script>
 ```
 
-**Note** If you have been using `https://cdn.mathjax.org/mathjax/latest/`, you have to switch to a dedicated version.
+**Note** If you have been using `https://cdn.mathjax.org/mathjax/latest/`, you have to switch to a dedicated version going forward.
 
 
 ## Install a local copy
