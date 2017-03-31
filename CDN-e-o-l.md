@@ -71,7 +71,7 @@ to
 </script>
 ```
 
-**Note** If you have been using `https://cdn.mathjax.org/mathjax/latest/`, you have to switch to a dedicated version going forward.  That is you will have to change the address manually to a higher number when new versions become available.  The automatic switching provided by `/mathjax/latest/` is no longer available.
+**Note** If you have been using `https://cdn.mathjax.org/mathjax/latest/`, you have to switch to a dedicated version going forward.  That is, you will have to change the address manually to a higher number when new versions become available; the automatic switching provided by `/mathjax/latest/` is not available on the cdnjs server.
 
 
 ## Install a local copy
@@ -80,7 +80,7 @@ to
 
 If you want to share your installation across (sub)domains, keep in mind that MathJax uses webfonts which are subject to same-origin restrictions; see our [notes about shared installations](http://docs.mathjax.org/en/latest/installation.html#notes-about-shared-installations) for more details. If you are looking into hosting MathJax via a cloud provider, you can also check our developer wiki [on how we we set up MathJax on Google Cloud Storage](https://github.com/mathjax/MathJax/wiki/CDN-Hosting-at-Google-Cloud-Storage).
 
-### optimization
+### Optimization
 
 A common concern with local installations is the size of a complete copy of MathJax, in particular the ~29,000 PNGs in `fonts/HTML-CSS/TeX/png/`. These so-called "image fonts" are only relevant for the HTML-CSS output and in browsers where webfonts fail. Nowadays, there are extremely few edge cases where the "image fonts" could provide a benefit (e.g., users blocking webfonts) so it is usually safe to remove them. We generally recommend switching to the CommonHTML and SVG outputs since the HTML-CSS output will be dropped from v3.0.
 
