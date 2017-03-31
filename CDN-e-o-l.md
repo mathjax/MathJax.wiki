@@ -71,7 +71,7 @@ to
 </script>
 ```
 
-**Note** If you have been using `https://cdn.mathjax.org/mathjax/latest/`, you have to switch to a dedicated version going forward.
+**Note** If you have been using `https://cdn.mathjax.org/mathjax/latest/`, you have to switch to a dedicated version going forward.  That is you will have to change the address manually to a higher number when new versions become available.  The automatic switching provided by `/mathjax/latest/` is no longer available.
 
 
 ## Install a local copy
