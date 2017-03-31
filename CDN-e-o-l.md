@@ -15,6 +15,7 @@
   * send out weekly reminders 
   * send out daily reminders in the last 10 days before shutting it down
 * update our documentation
+  * branch: https://github.com/mathjax/MathJax-docs/tree/cdneol
   * replace all links to CDN across all versions of the docs
     * use cases:
       * CDN references => point to cdnjs
