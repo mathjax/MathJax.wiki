@@ -1,25 +1,29 @@
 # Work plan
 
 * send word to our sponsors
-    * offer to help with the transition
-    * offer help for setting up their own copy or even a CDN service for MathJax.
+  * offer to help with the transition
+  * offer help for setting up their own copy or even a CDN service for MathJax.
 * post on mathjax.org
-    * describing the situation and explain our decision
-    * point to alternatives such as self-hosting and alternative CDN providers
-    * mention slimming-down methods
-    * mention third party extensions
+  * describing the situation and explain our decision
+  * point to alternatives such as self-hosting and alternative CDN providers
+  * mention slimming-down methods
+  * mention third party extensions
 * alert community
-    * add a banner to our homepage to alert to the post
-    * as usual, alert to post through mailing lists, social media
-    * create a GitHub issue with pointer
-    * send out weekly reminders 
-    * send out daily reminders in the last 10 days before shutting it down
+  * add a banner to our homepage to alert to the post
+  * as usual, alert to post through mailing lists, social media
+  * create a GitHub issue with pointer
+  * send out weekly reminders 
+  * send out daily reminders in the last 10 days before shutting it down
 * update our documentation
-    * replace all links to CDN with cdnjs -- across all versions of the docs
-    * maybe add a specialized page or warning on frontpage?
-    * also point to slimmer downloads such as the NPM tarballs
+  * replace all links to CDN across all versions of the docs
+    * use cases:
+      * CDN references => point to cdnjs
+      * configuration examples => change to `path/to/mathjax`
+      * links to `/test` => link to GitHub source (or rawgit.com?)
+  * maybe add a specialized page or warning on frontpage?
+  * also point to slimmer downloads such as the NPM tarballs
 * update cdnjs 
-     * figure out third party extensions
+   * add third party extensions
 * look into updating jsdelivr
 
 # Draft for blog announcement
