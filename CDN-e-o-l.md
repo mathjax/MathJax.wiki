@@ -24,7 +24,9 @@
   * also point to slimmer downloads such as the NPM tarballs
 * update cdnjs 
    * add third party extensions
-* look into updating jsdelivr
+* other tasks
+  * look into updating jsdelivr
+  * comment on stackoverflow mentions of cdn.mathjax.org (~450 posts), possibly other stackexchange sites.
 
 # Draft for blog announcement
 
