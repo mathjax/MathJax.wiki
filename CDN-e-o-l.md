@@ -31,4 +31,7 @@
 * other tasks
   * look into updating jsdelivr
   * comment on stackoverflow mentions of cdn.mathjax.org (~450 posts), possibly other stackexchange sites.
+  * tell xkcd 
+  * wordpress plugins
+  * :white_check_mark: drupal plugin
 
