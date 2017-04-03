@@ -32,6 +32,6 @@
   * look into updating jsdelivr
   * comment on stackoverflow mentions of cdn.mathjax.org (~450 posts), possibly other stackexchange sites.
   * tell xkcd 
-  * wordpress plugins
+  * wordpress plugins, e.g., https://github.com/phillord/mathjax-latex
   * :white_check_mark: drupal plugin
 
