@@ -1,5 +1,7 @@
 # Work plan
 
+## Open
+
 * alert community
   * send out weekly reminders 
   * send out daily reminders in the last 10 days before shutting it down
@@ -24,6 +26,7 @@
   * :white_check_mark: drupal plugin
   * inform xkcd whatif  :smile: whatif@xkcd.com
 
+## Complete 
 * :white_check_mark: send word to our sponsors
 * :white_check_mark: post on mathjax.org
   * :white_check_mark: add a banner to our homepage to alert to the post
