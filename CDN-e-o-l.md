@@ -21,7 +21,6 @@
 * other tasks
   * look into updating jsdelivr
   * comment on stackoverflow mentions of cdn.mathjax.org (~450 posts), possibly other stackexchange sites.
-  * wordpress plugins, e.g., https://github.com/phillord/mathjax-latex
   * inform xkcd whatif  :smile: whatif@xkcd.com
 
 ## Complete 
@@ -34,3 +33,4 @@
   * :white_check_mark: replace all links to CDN across all versions of the docs
 * other tasks
   * :white_check_mark: drupal plugin => https://www.drupal.org/node/2865834
+  * :white_check_mark:  wordpress plugins, e.g., https://github.com/phillord/mathjax-latex => https://github.com/phillord/mathjax-latex/issues/18
