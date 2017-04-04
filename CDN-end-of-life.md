@@ -6,7 +6,8 @@
   * send out weekly reminders 
   * send out daily reminders in the last 10 days before shutting it down
 * update our documentation
-  * maybe add a specialized page or warning on frontpage?
+  * update older versions
+  * add a specialized page or warning on frontpage? (akin to main website?)
 * move `https://cdn.mathjax.org/mathjax/1.0-latest/zip/MathJax-v1.0.1a.zip` and `https://cdn.mathjax.org/mathjax/1.0-latest/zip/MathJax-Font-Update.zip`
 * move badges and logos
 * [cdnjs] add third party extensions
