@@ -15,7 +15,6 @@
   * also point to slimmer downloads such as the NPM tarballs
   * TODO handle `https://cdn.mathjax.org/mathjax/1.0-latest/zip/MathJax-v1.0.1a.zip` and `https://cdn.mathjax.org/mathjax/1.0-latest/zip/MathJax-Font-Update.zip`
   * TODO handle badges and logos
-  * :white_check_mark: replace all links to CDN across all versions of the docs
 * [cdnjs] add third party extensions
 * update CDN ToS
   * prepped but should happen after shutdown
@@ -32,4 +31,5 @@
   * :white_check_mark: add a banner to our homepage to alert to the post
   * :white_check_mark: as usual, alert to post through mailing lists, social media
   * :white_check_mark: create a GitHub issue with pointer
-
+* update our documentation
+  * :white_check_mark: replace all links to CDN across all versions of the docs
