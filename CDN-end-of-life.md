@@ -8,6 +8,7 @@
 * update our documentation
   * update older versions
   * add a specialized page or warning on frontpage? (akin to main website?)
+  * document how to use the CDNJS API, e.g., https://codepen.io/pkra/pen/GWePxW
 * move `https://cdn.mathjax.org/mathjax/1.0-latest/zip/MathJax-v1.0.1a.zip` and `https://cdn.mathjax.org/mathjax/1.0-latest/zip/MathJax-Font-Update.zip`
 * move badges and logos
 * [cdnjs] add third party extensions
