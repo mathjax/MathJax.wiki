@@ -33,4 +33,4 @@
 * update our documentation
   * :white_check_mark: replace all links to CDN across all versions of the docs
 * other tasks
-  * :white_check_mark: drupal plugin
+  * :white_check_mark: drupal plugin => https://www.drupal.org/node/2865834
