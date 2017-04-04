@@ -22,7 +22,6 @@
   * look into updating jsdelivr
   * comment on stackoverflow mentions of cdn.mathjax.org (~450 posts), possibly other stackexchange sites.
   * wordpress plugins, e.g., https://github.com/phillord/mathjax-latex
-  * :white_check_mark: drupal plugin
   * inform xkcd whatif  :smile: whatif@xkcd.com
 
 ## Complete 
@@ -33,3 +32,5 @@
   * :white_check_mark: create a GitHub issue with pointer
 * update our documentation
   * :white_check_mark: replace all links to CDN across all versions of the docs
+* other tasks
+  * :white_check_mark: drupal plugin
