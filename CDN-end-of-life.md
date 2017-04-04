@@ -33,3 +33,4 @@
 * other tasks
   * :white_check_mark: drupal plugin => https://www.drupal.org/node/2865834
   * :white_check_mark:  wordpress plugins, e.g., https://github.com/phillord/mathjax-latex => https://github.com/phillord/mathjax-latex/issues/18
+  * :white_check_mark: LaTeXML https://github.com/brucemiller/LaTeXML/issues/834#issuecomment-291462057
