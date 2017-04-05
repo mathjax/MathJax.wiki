@@ -17,6 +17,7 @@
 * other tasks
   * look into updating jsdelivr
   * comment on stackoverflow mentions of cdn.mathjax.org (~450 posts), possibly other stackexchange sites.
+  * check https://github.com/search?q=topic%3Amathjax
   * inform xkcd whatif  :smile: whatif@xkcd.com
 
 ## Complete 
