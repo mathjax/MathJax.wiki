@@ -14,7 +14,6 @@
   * look into updating jsdelivr
   * comment on stackoverflow mentions of cdn.mathjax.org (~450 posts), possibly other stackexchange sites.
   * check https://github.com/search?q=topic%3Amathjax
-  * inform xkcd whatif  :smile: whatif@xkcd.com
 
 ## Complete 
 * :white_check_mark: send word to our sponsors
@@ -36,3 +35,4 @@
   * :white_check_mark:  wordpress plugins, e.g., https://github.com/phillord/mathjax-latex/issues/18, https://github.com/boolesrings/Simple-Mathjax-wordpress-plugin/pull/10
   * :white_check_mark: LaTeXML https://github.com/brucemiller/LaTeXML/issues/834#issuecomment-291462057
   * :white_check_mark: O'Reilly Media https://twitter.com/OReillyMedia/status/849997297429696513
+  * :white_check_mark: inform xkcd whatif  :smile: whatif@xkcd.com
