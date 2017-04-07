@@ -11,7 +11,6 @@
 * update CDN ToS
   * prepped but should happen after shutdown
 * other tasks
-  * look into updating jsdelivr
   * comment on stackoverflow mentions of cdn.mathjax.org (~450 posts), possibly other stackexchange sites.
   * check https://github.com/search?q=topic%3Amathjax
 
@@ -31,6 +30,7 @@
     * :white_check_mark: links to `/test` => link to GitHub source
 * :white_check_mark: move `https://cdn.mathjax.org/mathjax/1.0-latest/zip/MathJax-v1.0.1a.zip` and `https://cdn.mathjax.org/mathjax/1.0-latest/zip/MathJax-Font-Update.zip` (and update docs).
 * other tasks
+  * :white_check_mark: updated jsdelivr https://github.com/jsdelivr/jsdelivr/pull/17451
   * :white_check_mark: drupal plugin => https://www.drupal.org/node/2865834
   * :white_check_mark:  wordpress plugins, e.g., https://github.com/phillord/mathjax-latex/issues/18, https://github.com/boolesrings/Simple-Mathjax-wordpress-plugin/pull/10
   * :white_check_mark: LaTeXML https://github.com/brucemiller/LaTeXML/issues/834#issuecomment-291462057
