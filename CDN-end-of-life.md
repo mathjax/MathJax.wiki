@@ -7,7 +7,6 @@
   * send out daily reminders in the last 10 days before shutting it down
 * update our documentation
   * document how to use the CDNJS API, e.g., https://codepen.io/pkra/pen/GWePxW
-* move `https://cdn.mathjax.org/mathjax/1.0-latest/zip/MathJax-v1.0.1a.zip` and `https://cdn.mathjax.org/mathjax/1.0-latest/zip/MathJax-Font-Update.zip`
 * [cdnjs] add third party extensions
 * update CDN ToS
   * prepped but should happen after shutdown
@@ -31,6 +30,7 @@
     * :white_check_mark: CDN references => point to cdnjs
     * :white_check_mark: configuration examples => change to `path/to/mathjax`
     * :white_check_mark: links to `/test` => link to GitHub source
+* :white_check_mark: move `https://cdn.mathjax.org/mathjax/1.0-latest/zip/MathJax-v1.0.1a.zip` and `https://cdn.mathjax.org/mathjax/1.0-latest/zip/MathJax-Font-Update.zip` (and update docs).
 * other tasks
   * :white_check_mark: drupal plugin => https://www.drupal.org/node/2865834
   * :white_check_mark:  wordpress plugins, e.g., https://github.com/phillord/mathjax-latex/issues/18, https://github.com/boolesrings/Simple-Mathjax-wordpress-plugin/pull/10
