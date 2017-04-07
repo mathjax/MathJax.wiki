@@ -15,11 +15,12 @@
   * check https://github.com/search?q=topic%3Amathjax
 
 ## Complete 
-* :white_check_mark: send word to our sponsors
-* :white_check_mark: post on mathjax.org
-  * :white_check_mark: add a banner to our homepage to alert to the post
-  * :white_check_mark: as usual, alert to post through mailing lists, social media
-  * :white_check_mark: create a GitHub issue with pointer
+* alert community
+  * :white_check_mark: send word to our sponsors
+  * :white_check_mark: post on mathjax.org
+    * :white_check_mark: as usual, alert to post through mailing lists, social media
+    * :white_check_mark: add a banner to our homepage to alert to the post
+    * :white_check_mark: create a GitHub issue with pointer
 * :white_check_mark: move badges and logos
 * update our documentation
   * :white_check_mark: replace all links to CDN across all versions of the docs
