@@ -7,6 +7,7 @@
   * send out daily reminders in the last 10 days before shutting it down
 * update our documentation
   * document how to use the CDNJS API, e.g., https://codepen.io/pkra/pen/GWePxW
+  * document third party extensions changes
 * [cdnjs] add third party extensions
 * update CDN ToS
   * prepped but should happen after shutdown
