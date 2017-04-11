@@ -11,6 +11,7 @@
   * document how to use the CDNJS API, e.g., https://codepen.io/pkra/pen/GWePxW
   * document third party extensions changes
 * [cdnjs] add third party extensions
+  * started: https://github.com/mathjax/MathJax-third-party-extensions/issues/39
 * update CDN ToS
   * prepped but should happen after shutdown
 * other tasks
