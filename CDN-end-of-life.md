@@ -5,6 +5,8 @@
 * alert community
   * send out weekly reminders 
   * send out daily reminders in the last 10 days before shutting it down
+* implement redirect 
+* implement `latest` redirect
 * update our documentation
   * document how to use the CDNJS API, e.g., https://codepen.io/pkra/pen/GWePxW
   * document third party extensions changes
