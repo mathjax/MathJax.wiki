@@ -13,7 +13,6 @@
   * prepped but should happen after shutdown
 * other tasks
   * comment on stackoverflow mentions of cdn.mathjax.org (~450 posts), possibly other stackexchange sites.
-  * check https://github.com/search?q=topic%3Amathjax
 
 ## Complete 
 * alert community
@@ -39,3 +38,4 @@
   * :white_check_mark: O'Reilly Media https://twitter.com/OReillyMedia/status/849997297429696513
   * :white_check_mark: inform xkcd whatif  :smile: whatif@xkcd.com
   * :white_check_mark: quora (via twitter)
+  * :white_check_mark: check https://github.com/search?q=topic%3Amathjax and open issues
