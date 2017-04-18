@@ -2,11 +2,10 @@
 
 ## Open
 
+* update all the things re 2.7.1
 * alert community
   * send out weekly reminders 
   * send out daily reminders in the last 10 days before shutting it down
-* implement redirect 
-* implement `latest` redirect
 * update our documentation
   * document how to use the CDNJS API, e.g., https://codepen.io/pkra/pen/GWePxW
   * document third party extensions changes
@@ -25,6 +24,8 @@
     * :white_check_mark: add a banner to our homepage to alert to the post
     * :white_check_mark: create a GitHub issue with pointer
 * :white_check_mark: move badges and logos
+* :white_check_mark: implement redirect 
+* :white_check_mark: implement `latest` redirect
 * update our documentation
   * :white_check_mark: replace all links to CDN across all versions of the docs
     * :white_check_mark: update older versions
