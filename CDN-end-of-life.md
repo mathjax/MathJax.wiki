@@ -13,7 +13,6 @@
   * started: https://github.com/mathjax/MathJax-third-party-extensions/issues/39
 * update CDN ToS
   * prepped but should happen after shutdown
-* other tasks
 
 ## Complete 
 * alert community
@@ -42,4 +41,4 @@
   * :white_check_mark: inform xkcd whatif  :smile: whatif@xkcd.com
   * :white_check_mark: quora (via twitter)
   * :white_check_mark: check https://github.com/search?q=topic%3Amathjax (and open issues if necessary)
-  * :white_check_mark:   * comment on stackoverflow mentions of cdn.mathjax.org (~450 posts), possibly other stackexchange sites.
+  * :white_check_mark: comment on stackoverflow mentions of cdn.mathjax.org (~450 posts), possibly other stackexchange sites.
