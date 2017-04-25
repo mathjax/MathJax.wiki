@@ -2,7 +2,6 @@
 
 ## Open
 
-* update all the things re 2.7.1
 * alert community
   * send out weekly reminders 
   * send out daily reminders in the last 10 days before shutting it down
@@ -12,6 +11,8 @@
   * prepped but should happen after shutdown
 
 ## Complete 
+
+* :white_check_mark:  update all the things re 2.7.1
 * alert community
   * :white_check_mark: send word to our sponsors
   * :white_check_mark: post on mathjax.org
