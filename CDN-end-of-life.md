@@ -4,7 +4,7 @@
 
 * alert community
   * send out weekly reminders 
-  * send out daily reminders in the last 10 days before shutting it down
+  * send out daily reminders in the last 5 days before shutting it down
 * update our documentation
   * document how to use the CDNJS API, e.g., https://codepen.io/pkra/pen/GWePxW
 * update CDN ToS
