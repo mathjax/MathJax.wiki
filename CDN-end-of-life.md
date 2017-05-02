@@ -2,9 +2,6 @@
 
 ## Open
 
-* alert community
-  * send out weekly reminders 
-  * send out daily reminders in the last 5 days before shutting it down
 * update our documentation
   * document how to use the CDNJS API, e.g., https://codepen.io/pkra/pen/GWePxW
 * update CDN ToS
@@ -12,6 +9,9 @@
 
 ## Complete 
 
+* :white_check_mark: alert community
+  * :white_check_mark: send out weekly reminders 
+  * :white_check_mark: send out daily reminders in the last 5 days before shutting it down
 * :white_check_mark:  update all the things re 2.7.1
 * alert community
   * :white_check_mark: send word to our sponsors
