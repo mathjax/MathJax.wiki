@@ -12,8 +12,6 @@
         * [[MathJax Roadmap]]
         * [[Semantic Enrichment project]]
         * [[CDN Hosting]]
-            * [[CDN requirements]]
-            * [[CDN Hosting at Google Cloud Storage]]
         * [[Performance Discussion]]
         * [[Profiling and Diagnostics Tools]]
         * [[Documentation generation guide]]
